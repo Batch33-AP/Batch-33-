@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مدرّب الامتحان - Introduction to IS</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#02040a radial-gradient(circle at 50% 0%,#0b2a5b55,transparent 60%) no-repeat;color:#fff;font-family:Cairo,Tahoma,sans-serif;min-height:100vh;touch-action:manipulation}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;background:#02040af2;border-bottom:1px solid #6fb7ff22}
+.brand{font-weight:800;font-size:15px;line-height:1.3;flex:1}.brand small{display:block;font-weight:600;font-size:11px;color:#7fd6ff}
+#back{display:none;border:1px solid #ffffff30;background:#0a1424;color:#fff;border-radius:18px;padding:5px 12px;font:700 12px Cairo,sans-serif;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:12px 12px calc(30px + env(safe-area-inset-bottom,0px))}
+.card{border:1px solid #6fb7ff33;background:#0a1424cc;border-radius:14px;padding:12px 14px;margin:10px 0}
+.card p{margin:4px 0;font-size:14px;line-height:1.8;color:#dbe7f3}.card h2{margin:0 0 4px}
+.hero{background:linear-gradient(135deg,#0b2a5bcc,#0a1424cc)}.hero h2{font-size:22px}
+.sm{font-size:12px;color:#8fb0cc;line-height:1.8}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.row>*{flex:1;min-width:110px}.between>*{flex:none;min-width:0}.between{justify-content:space-between}
+.b{background:#55caff;color:#04111f;border:0;border-radius:10px;padding:11px 14px;font:800 14px Cairo,sans-serif;cursor:pointer;width:100%}
+.b.alt{background:none;color:#bfeaff;border:1px solid #55caff88}.b:disabled{opacity:.4}.b.mini{padding:6px 10px;font-size:12px;width:auto;flex:none;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.tile{border:1px solid #6fb7ff44;background:#0a1424;color:#fff;border-radius:14px;padding:14px 8px;font:800 14px Cairo,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}.tile span{font-size:26px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}.chip{border:1px solid #55caff66;background:none;color:#bfeaff;border-radius:18px;padding:6px 14px;font:700 13px Cairo,sans-serif;cursor:pointer}.chip.on{background:#55caff30;border-color:#55caff;color:#fff}
+.bar{height:6px;background:#12263f;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#55caff}
+.meta{font-size:12px;color:#7fd6ff;margin-bottom:4px}.q{font-size:17px!important;font-weight:700;color:#fff!important}
+.en{direction:ltr;text-align:left}
+.opt{display:block;width:100%;text-align:right;background:#06101f;color:#e6f0fb;border:1px solid #55caff44;border-radius:12px;padding:12px;margin:8px 0;font:600 14.5px/1.6 Cairo,sans-serif;cursor:pointer}
+.opt.en{text-align:left}
+.opt.sel{border-color:#ffc247;background:#ffc24716}.opt.okc{border-color:#3dff86;background:#3dff8618}.opt.bad{border-color:#ff5470;background:#ff547018}
+.fb{margin-top:8px;padding:8px 12px;border-radius:10px}.fb.g{background:#3dff8614;border:1px solid #3dff8666}.fb.r{background:#ff547014;border:1px solid #ff547088}
+.trow{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #ffffff12}.trow>div{flex:1}.trow b{display:block;font-size:14px}
+.tag{border-radius:10px;padding:2px 10px;font-size:12px;font-weight:800;color:#04111f;flex:none}
+.stars{color:#ffc247;letter-spacing:2px}
+.rv{padding:8px 0;border-bottom:1px solid #ffffff12}.rv p{font-size:13px}.g{color:#3dff86}.r{color:#ff8fa3}
+.big{font-size:26px;font-weight:800;text-align:center;padding:16px 8px;line-height:1.7}
+.pill{display:inline-block;margin:3px;padding:5px 10px;border-radius:10px;border:1px solid #55caff66;background:#55caff18;font-size:13px}
+.tip{border:1px dashed #ffc24788;background:#ffc2470f}
+#wl{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 38%,#0b2a5b 0%,#050c19 62%,#02040a 100%);display:flex;transition:opacity .7s,visibility .7s;cursor:pointer}
+#wl.out{opacity:0;visibility:hidden;pointer-events:none}
+#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.wl-in{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:calc(34px + env(safe-area-inset-top,0px)) 20px calc(34px + env(safe-area-inset-bottom,0px))}
+.wl-uni{direction:ltr;font:700 clamp(15px,4.6vw,22px) "Courier New",monospace;letter-spacing:2px;color:#bfeaff;text-shadow:0 0 14px #55caff99}
+.wl-b{direction:ltr;display:inline-block;margin-top:12px;padding:6px 22px;border:1px solid #55caffaa;border-radius:20px;background:#0a2a4acc;color:#fff;font:800 clamp(18px,5vw,24px) "Courier New",monospace;letter-spacing:4px;box-shadow:0 0 18px #2a80ff66}
+.wl-mid{position:relative;padding:30px 26px;max-width:92%}
+.wl-mid:before,.wl-mid:after{content:"";position:absolute;width:34px;height:34px;border:3px solid #55caff}
+.wl-mid:before{top:0;left:0;border-right:0;border-bottom:0}.wl-mid:after{bottom:0;right:0;border-left:0;border-top:0}
+.wl-cm{direction:ltr;font:600 14px "Courier New",monospace;color:#3dff86;margin-bottom:10px}
+.wl-mid h1{margin:0;font:800 clamp(34px,11vw,56px)/1.35 Cairo,Tahoma,sans-serif;color:#fff;text-shadow:0 0 22px #55caffcc,0 0 56px #2a80ff88}
+.wl-mid i{display:block;width:90px;height:3px;margin:12px auto 0;background:linear-gradient(90deg,transparent,#55caff,transparent)}
+.wl-sub{font:600 13px Cairo,sans-serif;color:#8fb0cc;margin-bottom:12px}
+.wl-btn{padding:12px 34px;border:1px solid #55caff;border-radius:26px;background:#28a0dc44;color:#fff;font:800 16px Cairo,sans-serif;cursor:pointer;box-shadow:0 0 18px #55caff55}
+</style>
+</head>
+<body>
+<div id="wl" data-a="enter"><canvas id="rain"></canvas><div class="wl-in">
+<div><div class="wl-uni">IUA - College of Computer Science</div><div class="wl-b">Batch 33</div></div>
+<div class="wl-mid"><div class="wl-cm">// committee.start();</div><h1>اللجنة الأكاديمية</h1><i></i></div>
+<div><div class="wl-sub">مدرّب الامتحان • Introduction to Information Systems</div><button class="wl-btn" data-a="enter">ابدأ التدريب ▶</button></div></div></div>
+<header class="top"><div class="brand">مدرّب الامتحان<small>Introduction to IS | المحاضرات 1 إلى 10</small></div><button id="back">الرئيسية</button></header>
+<main id="v"></main>
+<script>
+const LN=["","Data, Information & Knowledge","CBIS","Business Information Systems","IS in Organizations","BI & Analytics","Careers in IS","Hardware","Storage & Computer Types","Software","Software Issues"];
+const TP=[null,["Data & Information","Knowledge & KM","Valuable Information","IS & IS vs IT"],["Components of CBIS","Network & Internet","Types of CBIS"],["E-commerce & ERP","TPS, MIS, DSS","KMS & AI","Systems Development (SDLC)"],["Types of IS & Complements","Value Chain & SCM","Change, BPR & Innovation"],["Analytics vs BI","Benefits & Examples","Data Scientist & Tools"],["IS Functions & Roles","Skills & Certification"],["CPU & Registers","Memory & Speed","Multiprocessing"],["Secondary Storage","Enterprise Storage","Types of Computers"],["System Software","Application Software"],["Bugs","Licenses & Open Source"]];
+const STARS=[null,[3,3,3,3],[3,2,3],[3,3,2,3],[2,3,2],[3,3,2],[2,2],[3,3,2],[3,2,3],[3,3],[2,3]];
+// [lecture, topic, question, [correct, wrong, wrong, wrong], arabic explanation]
+const Q=[
+[1,0,"Raw facts such as an employee number or hours worked are called:",["Data","Information","Knowledge","Process"],"Data = حقائق خام (Raw facts)."],
+[1,0,"Information is best defined as:",["Data organized and processed so it has additional value","Raw facts only","A set of hardware devices","Experience gained over time"],"Information = بيانات معالَجة ومنظمة لها قيمة إضافية."],
+[1,0,"A set of logically related tasks performed to achieve a defined outcome is a:",["Process","Database","Network","Feedback"],"Process = مجموعة مهام مترابطة منطقياً لتحقيق نتيجة محددة."],
+[1,0,"Transforming data into information starts by:",["Selecting data, then organizing, then manipulating it","Manipulating, then selecting, then organizing","Storing it only","Printing it"],"الترتيب: Select ثم Organize ثم Manipulate."],
+[1,1,"Knowledge equals:",["Information + Understanding + Experience","Data + Hardware","Information + Network","Data only"],"المعرفة = معلومات + فهم + خبرة."],
+[1,1,"Knowledge workers (KWs) are people who:",["Create, use, and disseminate knowledge","Only repair computers","Only enter data","Only manage networks"],"KWs مثل المهندسين والعلماء: ينشئون المعرفة ويستخدمونها وينشرونها."],
+[1,1,"Knowledge management is:",["A strategy to gather, organize, store, analyze and share an organization's knowledge","Buying new computers","Typing documents","A type of hardware"],"KM استراتيجية منظمة لجمع المعرفة وتخزينها ومشاركتها."],
+[1,2,"Information that is error free is:",["Accurate","Flexible","Timely","Simple"],"Accurate = خالية من الأخطاء."],
+[1,2,"Information that can be used for a variety of purposes is:",["Flexible","Verifiable","Secure","Complete"],"Flexible = مرنة وتُستخدم لأغراض متعددة."],
+[1,2,"Information that you can check to make sure it is correct is:",["Verifiable","Reliable","Accessible","Simple"],"Verifiable = قابلة للتحقق. أما Reliable فمعناها يمكن الوثوق بها."],
+[1,2,"Which characteristic means information is delivered when it is needed?",["Timely","Complete","Accurate","Secure"],"Timely = في الوقت المناسب."],
+[1,3,"An information system provides:",["Input, processing, output and feedback","Only storage","Only hardware","Only software"],"IS = مدخلات + معالجة + مخرجات + تغذية راجعة (Feedback) لتحقيق هدف."],
+[1,3,"Feedback in an IS is used to:",["Make changes to input or processing activities","Store data","Buy hardware","Delete reports"],"Feedback معلومات من النظام لتعديل المدخلات أو المعالجة."],
+[1,3,"The five elements of an IS are:",["Hardware, Software, Data, People, Procedures","Input, Process, Output, Storage, Feedback","CPU, RAM, ROM, Disk, Bus","LAN, WAN, Web, Intranet, Extranet"],"احفظها: HW, SW, Data, People, Procedures."],
+[1,3,"Which statement about IT and IS is correct?",["IT (hardware, software, databases, networks) is used to build ISs","IS is used to build IT","They are identical","IT means people only"],"IT هي الأدوات، وIS هي الأنظمة المبنية بها مثل Payroll وInventory."],
+[2,0,"A CBIS is also called:",["Technology infrastructure","Value chain","Knowledge base","Data lake"],"CBIS = hardware + software + databases + telecom + people + procedures."],
+[2,0,"Which is NOT part of Information Technology (IT) as defined in Lecture 2?",["People","Hardware","Software","Telecommunications"],"IT = hardware, software, databases, telecommunications. أما People وProcedures فمن مكونات CBIS."],
+[2,0,"The most important element in a CBIS is:",["People","Hardware","Software","Databases"],"People أهم عنصر. ويدير قسم IS شخص يسمى CIO."],
+[2,0,"A database is:",["An organized collection of facts, typically two or more related data files","One single file","A type of network","A programming language"],"Database = مجموعة منظمة من الحقائق، عادة ملفين مرتبطين أو أكثر."],
+[2,0,"Procedures in a CBIS are:",["Strategies, policies, methods and rules for using the CBIS","Physical devices","Network cables","Types of data"],"Procedures = الخطوات والسياسات والقواعد لاستخدام النظام."],
+[2,1,"Which network allows selected outsiders such as partners and customers to access authorized resources?",["Extranet","Intranet","LAN","Bluetooth"],"Intranet داخلية للمؤسسة، وExtranet لجهات خارجية مختارة."],
+[2,1,"The Internet is:",["The world's largest computer network of interconnected networks","A single company network","A type of software","A database"],"Internet شبكة الشبكات. والـ WWW شبكة روابط لمستندات عليها."],
+[2,1,"In cloud computing, software and data storage are:",["Provided over the Internet on another organization's hardware","Stored only on your PC","Printed","Never shared"],"Cloud = خدمات عبر الإنترنت تعمل على أجهزة جهة أخرى."],
+[2,2,"Which system handles daily routine transactions such as payroll and billing?",["TPS","DSS","EIS","KMS"],"TPS = Transaction Processing System."],
+[2,2,"Which system gives top management access to strategic information?",["EIS","MIS","OAS","TPS"],"EIS للإدارة العليا. وMIS للإدارة الوسطى."],
+[2,2,"Email and word processing are examples of:",["Office Automation Systems (OAS)","TPS","DSS","EIS"],"OAS تسهّل التواصل وإدارة البيانات."],
+[3,0,"Business-to-consumer e-commerce is abbreviated:",["B2C","B2B","C2C","G2G"],"B2B شركة لشركة، B2C شركة لمستهلك، C2C مستهلك لمستهلك."],
+[3,0,"Mobile commerce (m-commerce) uses:",["Mobile wireless devices to place orders and do business","Only desktop PCs","Paper forms","Mainframes only"],"m-commerce تجارة عبر الأجهزة المحمولة."],
+[3,0,"E-business goes beyond e-commerce by:",["Using IS and the Internet for all business tasks such as accounting and HR","Selling only online","Only buying supplies","Only advertising"],"E-business يشمل كل الوظائف: محاسبة، تمويل، تسويق، موارد بشرية."],
+[3,0,"An ERP system is:",["Integrated programs managing vital operations of an entire multisite organization","A single payroll program","A hardware device","A search engine"],"ERP أنظمة متكاملة تدير عمليات المؤسسة كلها."],
+[3,1,"A transaction processing system was:",["The first computer application developed for most organizations","The newest system","Used only by executives","A type of hardware"],"معالجة المعاملات كانت أول تطبيق حاسوبي في أغلب المؤسسات."],
+[3,1,"An MIS helps an organization \"do things right\" while a DSS helps:",["Do the right thing","Store data","Print reports","Buy hardware"],"MIS تقارير روتينية، وDSS لدعم قرار محدد."],
+[3,1,"A DSS typically includes:",["Model base, database, and user interface","Only a printer","Only a network","Only a keyboard"],"مكونات DSS: Model base + Database + User interface. وMMS تدير الـ model base وDBMS تدير الـ database."],
+[3,1,"MIS standard reports draw data from:",["TPS or ERP","Social media","The user interface only","Hardware"],"MIS تعتمد على بيانات TPS/ERP."],
+[3,2,"A knowledge management system:",["Stores and retrieves knowledge and improves collaboration","Only handles payroll","Only prints","Designs chips"],"KMS تلتقط المعرفة وتحتفظ بها لاستخدامها لاحقاً."],
+[3,2,"Artificial Intelligence (AI) is a field where:",["A computer system takes on characteristics of human intelligence","A person types faster","Data is deleted","Networks are built"],"AI تحاكي الذكاء البشري."],
+[3,3,"The correct order of the systems development life cycle is:",["Investigation, Analysis, Design, Construction, Integration & Testing, Implementation, Operation & Maintenance, Disposition","Design, Analysis, Investigation, Testing","Construction, Disposition, Design","Testing, Investigation, Implementation"],"ثمان مراحل. لاحظ أن Disposition هي الأخيرة."],
+[3,3,"Systems analysis involves:",["Studying the existing system and defining system requirements","Installing hardware","Retiring the system","Writing the user manual"],"Analysis = دراسة النظام الحالي ومقابلة المستخدمين لتحديد المتطلبات."],
+[3,3,"Which SDLC phase links all components to show the system meets requirements?",["Integration and testing","Design","Disposition","Investigation"],"Integration & Testing = ربط كل المكونات والتحقق من تلبية المتطلبات."],
+[3,3,"Disposition refers to:",["Activities at the end of the system's useful life","Installing the system","Coding","Gathering requirements"],"Disposition = نهاية عمر النظام."],
+[4,0,"Word processing and spreadsheet software are examples of:",["Personal IS","Group IS","Enterprise IS","Supply chain"],"Personal IS ترفع إنتاجية الفرد."],
+[4,0,"Wikis and Web conferencing are examples of:",["Group IS","Personal IS","Enterprise IS","Reengineering"],"Group IS تدعم التعاون داخل فريق العمل."],
+[4,0,"Which is an organizational complement for IS success?",["Well-trained workers","Faster printers","Cheaper cables","Larger screens"],"المكملات: عاملون مدربون، دعم، عمل جماعي، عمليات معاد تصميمها، صلاحيات قرار جديدة."],
+[4,1,"Which is a PRIMARY activity in the value chain?",["Inbound logistics","Procurement","Human resource management","Accounting and finance"],"الأنشطة الرئيسية: Inbound logistics, Operations, Outbound logistics, Marketing & sales, Service. أما الدعم: technology infrastructure, HR, accounting & finance, procurement."],
+[4,1,"A supply chain is linked together through:",["Physical flows and information flows","Only physical flows","Only money","Only people"],"التدفق المادي والمعلوماتي."],
+[4,1,"The value chain:",["Transforms inputs into outputs while increasing value","Only stores goods","Is a type of network","Reduces value"],"Value chain سلسلة أنشطة تزيد قيمة المدخلات."],
+[4,2,"Business Process Reengineering (BPR) is:",["Radical redesign of business processes to achieve breakthrough results","Small gradual improvements","Buying new hardware","Training only"],"BPR تغيير جذري. أما Continuous improvement فتحسين مستمر تدريجي."],
+[4,2,"Innovation is:",["Applying new ideas to products, processes and activities to increase value","Copying competitors","Avoiding change","Reducing staff"],"Innovation = تطبيق أفكار جديدة لزيادة القيمة."],
+[4,2,"The \"soft side\" of implementing change focuses on:",["Helping employees embrace the new system","Buying software","Network cabling","Database design"],"الجانب الناعم يتعلق بتقبّل الناس للتغيير."],
+[5,0,"Business analytics is:",["Extensive use of data and quantitative analysis for fact-based decisions","Typing reports","Hardware repair","Network design"],"Analytics = تحليل كمي لدعم قرارات مبنية على الحقائق."],
+[5,0,"Large collections of data used in BI include:",["Data warehouses, data marts and data lakes","Keyboards","Operating systems","Compilers"],"مصادر بيانات BI: Data warehouses, marts, lakes."],
+[5,1,"Kroger's inventory system, which reduced out-of-stock prescriptions, is an example of benefit:",["Improve forecasting","Detect fraud","Increase sales through pricing","Reduce routing costs"],"Kroger = تحسين التنبؤ. DaimlerChrysler = زيادة المبيعات. Coca-Cola = خفض التكاليف."],
+[5,1,"Coca-Cola Enterprises saved $45 million a year using analytics for:",["Vehicle-routing optimization","Price-elasticity models","Fraud detection","Inventory visualization"],"تحسين مسارات المركبات قلّل الوقود وعدد السائقين."],
+[5,2,"First and foremost, effective BI requires:",["A solid data management program including data governance","More printers","Faster typing","Larger offices"],"أول مكوّن: إدارة بيانات سليمة وحوكمة بيانات."],
+[5,2,"Which is a BI and analytics tool?",["OLAP","BIOS","Kernel","RAID"],"الأدوات: Spreadsheets, Reporting & querying, Data visualization, OLAP, Data mining, Dashboards."],
+[6,0,"The three main functions of a typical IS organization are:",["Operations, development, support","Input, process, output","Plan, build, test","Sales, HR, finance"],"Operations وDevelopment وSupport."],
+[6,0,"Which group handles day-to-day running of IS hardware and capacity planning?",["Operations","Development","Support","Marketing"],"Operations تشغّل الأجهزة يومياً وتخطط للسعة."],
+[6,0,"Help desk personnel belong to:",["Support","Development","Operations","Senior management"],"Support تخدم المستخدمين وتحل مشاكلهم."],
+[6,1,"Certification such as CISSP is:",["A process confirming an individual can perform particular tasks","A programming language","A type of server","A database"],"Certification شهادة تثبت مهارات معينة."],
+[7,0,"The three primary elements of the CPU are:",["ALU, control unit, registers","RAM, ROM, disk","Bus, cache, monitor","Input, output, storage"],"CPU = ALU + Control Unit + Registers."],
+[7,0,"The ALU performs:",["Mathematical calculations and logical comparisons","Printing","Storage of files","Network routing"],"ALU وحدة الحساب والمنطق. وControl Unit تفك التعليمات وتنسق تدفق البيانات."],
+[7,0,"Registers are:",["High-speed storage areas inside the CPU","Network cables","Optical disks","Output devices"],"Registers تخزين فائق السرعة داخل CPU."],
+[7,0,"A bus is:",["A set of physical connections shared by hardware components","A memory chip","An operating system","A program"],"Bus = مسار اتصال مشترك بين المكونات."],
+[7,1,"Clock speed is measured in:",["Gigahertz (GHz)","Gigabytes","Megapixels","Watts"],"GHz = مليارات الدورات في الثانية."],
+[7,1,"Which memory is nonvolatile and keeps contents when power is removed?",["ROM","RAM","Registers","Cache"],"ROM دائمة، وRAM مؤقتة."],
+[7,1,"Primary storage is also called:",["Main memory","Secondary storage","Tape","Cloud"],"Primary storage = main memory = memory."],
+[7,2,"A microprocessor that combines two or more independent processors is:",["Multicore","Single-core","Register","Bus"],"Multicore يقسم العمل ويرفع الأداء."],
+[7,2,"Using many computers owned by different parties to solve one problem is:",["Grid computing","Parallel computing","Virtual server","Thin client"],"Grid = حاسبات متعددة، وهو أرخص أسلوب للمعالجة المتوازية."],
+[8,0,"Which access method requires data to be read in the order it is stored?",["Sequential access","Direct access","Random access","Parallel access"],"Sequential مثل الشريط المغناطيسي، وDirect مثل HDD."],
+[8,0,"Magnetic tape is now mainly used for:",["Backups of critical data","Fast random access","Gaming","Printing"],"الشريط للنسخ الاحتياطي وللتعافي من الكوارث."],
+[8,0,"RAID is used to:",["Rebuild lost data if a hard drive fails","Print faster","Connect to the Internet","Compile code"],"RAID تنشئ خريطة إعادة بناء للبيانات."],
+[8,0,"SSDs compared with HDDs:",["Use memory chips, less power and faster access","Use spinning disks","Are sequential","Are slower"],"SSD أسرع وأقل استهلاكاً للطاقة."],
+[8,1,"A Storage Area Network (SAN) is:",["A high-speed network integrating different storage devices into one system","A type of printer","An operating system","A laptop"],"SAN تدمج HDD وtape وSSD في نظام واحد."],
+[8,1,"Storage as a Service means:",["A provider rents storage space accessed via the Internet","Buying your own tape","Using only USB","Printing documents"],"تأجير مساحة تخزين عبر الإنترنت."],
+[8,2,"A thin client is:",["A low-cost, centrally managed computer with no local storage drives","A powerful workstation","A supercomputer","A server farm"],"Thin client تناسب بيئة cloud."],
+[8,2,"Which computers have the fastest processing speed and highest performance?",["Supercomputers","Mainframes","Laptops","Servers"],"Supercomputers الأقوى، وMainframe يخدم مئات المستخدمين."],
+[8,2,"A virtual server:",["Logically divides one physical server into multiple logical servers","Is a physical server farm","Is a mobile phone","Is a data center"],"Virtual server = تقسيم منطقي لخادم واحد."],
+[8,2,"Green computing is concerned with:",["Efficient and environmentally responsible design, use and disposal of IS products","Painting computers","Faster CPUs","Free software"],"Green computing = صديق للبيئة."],
+[9,0,"The kernel is:",["The heart of the operating system controlling critical processes","A utility","Middleware","An application"],"Kernel قلب نظام التشغيل."],
+[9,0,"Which software provides messaging so different applications can exchange data?",["Middleware","Utility","Compiler","Spreadsheet"],"Middleware أدّى لظهور SOA."],
+[9,0,"System software includes:",["Operating systems, utilities, middleware","Word and Excel","Games only","Websites"],"System software تنسق عمل الأجهزة والبرامج."],
+[9,1,"One-of-a-kind software designed for a specific application and owned by its user is:",["Proprietary software","Off-the-shelf software","Open-source","SaaS"],"Proprietary للاحتياجات الفريدة، وOff-the-shelf للاحتياجات المشتركة."],
+[9,1,"Software as a Service (SaaS) allows businesses to:",["Subscribe to Web-delivered application software","Buy source code","Build hardware","Repair bugs"],"SaaS = اشتراك في تطبيق عبر الويب."],
+[9,1,"Software supporting teamwork across locations is:",["Workgroup application software","Personal application software","Utility","Kernel"],"Workgroup = لدعم الفريق."],
+[10,0,"A software bug is:",["A defect keeping a program from performing as users expect","A virus only","A hardware part","A license"],"Bug = عيب في البرنامج. وهي حتمية ما دام البشر يبرمجون."],
+[10,0,"To reduce the impact of bugs you should:",["Register software and install the latest updates and patches","Never update","Ignore errors","Buy the newest release immediately"],"سجّل البرنامج وثبّت التحديثات. وقد يفيد الانتظار قبل شراء الإصدار الجديد."],
+[10,1,"When you buy software you usually:",["Receive a license to use it, not ownership","Own the source code","Can copy it freely","Can resell it"],"الترخيص يمنح حق الاستخدام فقط."],
+[10,1,"Open-source software is:",["Distributed with source code available to study and change","Always paid","Closed source","Only for banks"],"Open-source مفتوح المصدر، وعادة مجاني."],
+[10,1,"The biggest stumbling block for open-source in companies is:",["Software support","Cost","Speed","Source code"],"الرخصة التجارية تأتي بضمان ودعم، والمفتوح لا."]
+];
+const G=[["Data","Raw facts",1],["Information","Processed data with added value",1],["Knowledge","Information + Understanding + Experience",1],["CBIS","Hardware, software, databases, telecom, people, procedures",2],["Intranet","Internal network using Web technologies",2],["Extranet","Intranet access for selected outsiders",2],["TPS","Handles daily routine transactions",2],["MIS","Routine reports for managers",3],["DSS","Supports problem-specific decisions (model base, database, UI)",3],["ERP","Integrated programs managing whole-organization operations",3],["Value chain","Activities that increase the value of inputs",4],["SCM","Managing all activities to deliver the right product at the right time",4],["BPR","Radical redesign of business processes",4],["Business analytics","Quantitative analysis for fact-based decisions",5],["OLAP","Online analytical processing (BI tool)",5],["ALU","Calculations and logical comparisons",7],["Register","High-speed storage inside the CPU",7],["ROM","Nonvolatile memory with fixed contents",7],["RAID","Rebuilds data if a disk fails",8],["SAN","High-speed network integrating storage devices",8],["Thin client","Low-cost computer with no local storage",8],["Kernel","Heart of the operating system",9],["Middleware","Lets applications exchange data",9],["SaaS","Subscription to Web-delivered software",9],["Open-source","Free software with source code available",10]];
+const CMP=[["TPS vs MIS vs DSS",["TPS","MIS","DSS"],[["Records daily payroll and billing",0],["Standard reports for managers",1],["Supports problem-specific decisions",2],["Helps do the right thing",2],["Helps do things right",1],["First computer application in organizations",0]],"L2-3"],
+["Primary vs Support activity",["Primary","Support"],[["Inbound logistics",0],["Procurement",1],["Operations",0],["Human resource management",1],["Marketing and sales",0],["Accounting and finance",1],["Service",0],["Technology infrastructure",1]],"L4"],
+["RAM vs ROM",["RAM","ROM"],[["Temporary storage of instructions and data",0],["Nonvolatile, contents not lost without power",1],["Contents fixed",1],["Volatile",0]],"L7"],
+["Sequential vs Direct access",["Sequential","Direct"],[["Magnetic tape",0],["Hard disk drive",1],["Data read in stored order",0],["Retrieve without passing other data",1]],"L8"],
+["Proprietary vs Off-the-shelf",["Proprietary","Off-the-shelf"],[["Designed for one specific application",0],["Produced by vendors for common needs",1],["Gives competitive advantage",0],["Microsoft Office",1]],"L9"],
+["BPR vs Continuous improvement",["BPR","Continuous improvement"],[["Radical redesign",0],["Constantly seeking small improvements",1],["Breakthrough results",0],["Ongoing step-by-step",1]],"L4"],
+["System vs Application software",["System","Application"],[["Operating system",0],["Spreadsheet",1],["Utility programs",0],["Word processor",1],["Middleware",0],["Helps users solve particular problems",1]],"L9"]];
+const ORD=[["SDLC phases",["Investigation","Analysis","Design","Construction","Integration and testing","Implementation","Operation and maintenance","Disposition"],"L3"],["Data to information",["Select data","Organize data","Manipulate data"],"L1"],["IS activities",["Input","Processing","Output","Feedback"],"L1"],["Value chain primary activities",["Inbound logistics","Operations","Outbound logistics","Marketing and sales","Service"],"L4"]];
+const TIPS=["الفرق بين Data وInformation: الرقم 85 بيانات، أما \"متوسط الطالب 85\" فمعلومة.","IT أدوات (hardware, software, databases, networks)، وCBIS تضيف People وProcedures.","MIS = do things right، وDSS = do the right thing. حفظ هذه الجملة يحل أسئلة كثيرة.","Intranet داخلي، وExtranet لشركاء مختارين، وInternet عام للجميع.","في Value chain: الأنشطة الرئيسية 5 والداعمة 4. أسئلة \"أيها ليس رئيسياً؟\" شائعة.","BPR جذري وسريع، وContinuous improvement تدريجي ومستمر.","RAM مؤقتة (volatile)، وROM دائمة (nonvolatile).","Sequential مثل الشريط، وDirect مثل القرص الصلب وSSD.","في الامتحان الإنجليزي ركّز على الكلمة المفتاحية في السؤال مثل raw, routine, radical, nonvolatile.","جرّب محاكي الامتحان قبل الامتحان بيومين، وراجع مواضعك الضعيفة بعده."];
+const $=s=>document.querySelector(s),V=$('#v');
+const cnt={},QS=Q.map(r=>{cnt[r[0]]=(cnt[r[0]]||0)+1;return{id:r[0]+'-'+cnt[r[0]],l:r[0],t:r[1],q:r[2],o:r[3],e:r[4]}});
+const KEY='examTrainerIS1';let ST={q:{},c:{}};try{ST=Object.assign(ST,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
+const rec=(id,ok)=>{const s=ST.q[id]||(ST.q[id]={n:0,c:0});s.n++;if(ok)s.c++;save()};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const weight=q=>{const s=ST.q[q.id];return s?1+3*(1-s.c/s.n)+(s.n<2?.4:0):1.6};
+const sample=(pool,k,w)=>pool.map(q=>({q,key:Math.pow(Math.random(),1/(w?weight(q):1))})).sort((x,y)=>y.key-x.key).slice(0,k).map(x=>x.q);
+function stat(f){let n=0,c=0,k=0;QS.forEach(q=>{if(f(q)){k++;const s=ST.q[q.id];if(s){n+=s.n;c+=s.c}}});return{n,c,k,acc:n?c/n:null}}
+const tstat=(l,t)=>stat(q=>q.l===l&&q.t===t),lstat=l=>stat(q=>q.l===l);
+function lvl(s){if(s.n<2)return['جديد','#8fb0cc'];const a=s.c/s.n;return a>=.8?['قوي','#3dff86']:a>=.5?['متوسط','#ffc247']:['ضعيف','#ff5470']}
+const pct=a=>a===null?'—':Math.round(a*100)+'%';
+const LS=Array.from({length:10},(_,i)=>i+1);
+const R={},H={};let Z=null,C=null,O=null,F=null;
+const SEL={l:new Set(LS),n:10,focus:true,tm:false,mode:'practice'};
+function go(v,p){if(Z&&Z.tid&&v!=='quiz'&&v!=='res'){clearInterval(Z.tid);Z.tid=0}$('#back').style.display=v==='home'?'none':'inline-block';window.scrollTo(0,0);R[v](p)}
+$('#back').onclick=()=>go('home');
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-a]');if(!b)return;const f=H[b.dataset.a];if(f)f(b.dataset.p,b)});
+H.go=p=>{const[v,x]=p.split('|');go(v,x)};
+const tipHTML=()=>'<div class="card tip"><b>💡 هل تعلم؟</b><p>'+TIPS[Math.floor(Math.random()*TIPS.length)]+'</p></div>';
+
+R.home=()=>{let n=0,c=0;Object.values(ST.q).forEach(s=>{n+=s.n;c+=s.c});
+ const tiles=[['📝','تدريب','setup|practice'],['⏱','محاكي الامتحان','setup|exam'],['📊','قوتي وضعفي','stats'],['🎯','المواضع المتوقعة','expected'],['🎮','تمارين تفاعلية','games'],['🗂','بطاقات المصطلحات','cards'],['⚡','وضع الخطأ والصواب','tf'],['📚','ملخص ونصائح','tips']];
+ V.innerHTML='<div class="card hero"><h2>جاهز للامتحان؟</h2><p>'+QS.length+' سؤال MCQ بالإنجليزية من المحاضرات 1 إلى 10، مع شرح عربي لكل إجابة.</p><p class="sm">'+(n?'أجبت '+n+' مرة، ودقتك '+pct(c/n):'لم تبدأ بعد. ابدأ بتدريب سريع.')+'</p><button class="b" data-a="quick">⚡ تدريب سريع (10 أسئلة تركز على ضعفك)</button></div><div class="grid">'+tiles.map(t=>'<button class="tile" data-a="go" data-p="'+t[2]+'"><span>'+t[0]+'</span>'+t[1]+'</button>').join('')+'</div>'+tipHTML()};
+H.quick=()=>begin('practice',QS,10,true,false);
+
+R.setup=m=>{if(m)SEL.mode=m;const ex=SEL.mode==='exam';
+ V.innerHTML='<div class="card"><h2>'+(ex?'محاكي الامتحان':'تدريب')+'</h2><p class="sm">'+(ex?'تصحيح في النهاية فقط، بلا شرح أثناء الأسئلة.':'شرح فوري بعد كل إجابة.')+'</p><b>المحاضرات</b><div class="chips">'+LS.map(l=>'<button class="chip '+(SEL.l.has(l)?'on':'')+'" data-a="tl" data-p="'+l+'">L'+l+'</button>').join('')+'</div><b>عدد الأسئلة</b><div class="chips">'+[10,20,40,999].map(n=>'<button class="chip '+(SEL.n===n?'on':'')+'" data-a="tn" data-p="'+n+'">'+(n===999?'الكل':n)+'</button>').join('')+'</div>'+
+ (ex?'<label class="sm"><input type="checkbox" id="tmc" '+(SEL.tm?'checked':'')+'> مؤقّت (دقيقة لكل سؤال)</label>':'<label class="sm"><input type="checkbox" id="fcc" '+(SEL.focus?'checked':'')+'> ركّز على نقاط ضعفي</label>')+'<div style="margin-top:12px"><button class="b" data-a="start">ابدأ</button></div></div>'};
+H.tl=p=>{p=+p;if(SEL.l.has(p)){if(SEL.l.size>1)SEL.l.delete(p)}else SEL.l.add(p);R.setup()};
+H.tn=p=>{SEL.n=+p;R.setup()};
+H.start=()=>{const a=$('#tmc'),b=$('#fcc');if(a)SEL.tm=a.checked;if(b)SEL.focus=b.checked;begin(SEL.mode,QS.filter(q=>SEL.l.has(q.l)),SEL.n,SEL.focus,SEL.tm)};
+
+function begin(mode,pool,n,focus,tm){if(!pool.length)return;
+ const picked=mode==='exam'?shuffle(pool.slice()).slice(0,n):shuffle(sample(pool,n,focus));
+ const list=picked.map(q=>({q,o:shuffle(q.o.map((t,k)=>({t,ok:k===0}))),a:null}));
+ if(Z&&Z.tid)clearInterval(Z.tid);
+ Z={mode,list,i:0,tm,tid:0,done:false,cfg:{mode,pool,n,focus,tm}};
+ if(mode==='exam'&&tm){Z.end=Date.now()+list.length*60000;Z.tid=setInterval(tick,1000)}
+ go('quiz')}
+function tick(){const e=$('#clk');if(!Z||!Z.end||!e)return;const r=Math.max(0,Z.end-Date.now()),s=Math.floor(r/1000);e.textContent='⏱ '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(r<=0&&!Z.done)finish()}
+R.quiz=()=>renderQ();
+function renderQ(){const it=Z.list[Z.i],q=it.q,n=Z.list.length,last=Z.i===n-1,ex=Z.mode==='exam';
+ V.innerHTML='<div class="bar"><i style="width:'+(Z.i/n*100)+'%"></i></div><div class="row between"><span class="sm">سؤال '+(Z.i+1)+' من '+n+'</span><span id="clk" class="sm"></span></div><div class="card"><div class="meta en">L'+q.l+': '+LN[q.l]+' • '+TP[q.l][q.t]+'</div><p class="q en">'+q.q+'</p>'+it.o.map((o,k)=>'<button class="opt en" data-a="ans" data-p="'+k+'">'+o.t+'</button>').join('')+'<div id="fb"></div></div><div class="row"><button class="b alt" data-a="prev" '+(Z.i?'':'disabled')+'>◀ السابق</button><button class="b" id="nx" data-a="next" '+(!ex&&it.a===null?'disabled':'')+'>'+(last?(ex?'إنهاء وتصحيح':'النتيجة'):'التالي ▶')+'</button></div>'+(ex?'<button class="b alt" data-a="fin" style="margin-top:8px">إنهاء الامتحان الآن</button>':'');
+ paintQ();tick()}
+function paintQ(){const it=Z.list[Z.i];document.querySelectorAll('.opt').forEach((b,k)=>{b.classList.remove('sel','okc','bad');b.disabled=false;if(it.a===null)return;
+  if(Z.mode==='exam'){if(it.a===k)b.classList.add('sel')}else{b.disabled=true;if(it.o[k].ok)b.classList.add('okc');else if(it.a===k)b.classList.add('bad')}});
+ if(Z.mode==='practice'&&it.a!==null){const ok=it.o[it.a].ok;$('#fb').innerHTML='<div class="fb '+(ok?'g':'r')+'"><b>'+(ok?'✔ إجابة صحيحة':'✘ إجابة خاطئة')+'</b><p>'+it.q.e+'</p><p class="sm">المرجع: المحاضرة '+it.q.l+'</p></div>';const nx=$('#nx');if(nx)nx.disabled=false}}
+H.ans=k=>{const it=Z.list[Z.i];if(Z.done)return;if(Z.mode==='practice'&&it.a!==null)return;it.a=+k;if(Z.mode==='practice')rec(it.q.id,it.o[it.a].ok);paintQ()};
+H.next=()=>{if(Z.i>=Z.list.length-1)finish();else{Z.i++;renderQ()}};
+H.prev=()=>{if(Z.i>0){Z.i--;renderQ()}};
+H.fin=()=>{if(confirm('إنهاء الامتحان وتصحيحه الآن؟'))finish()};
+function finish(){if(Z.done)return;Z.done=true;if(Z.tid){clearInterval(Z.tid);Z.tid=0}
+ if(Z.mode==='exam')Z.list.forEach(it=>rec(it.q.id,it.a!==null&&it.o[it.a].ok));go('res')}
+R.res=()=>{const L=Z.list,n=L.length,ok=it=>it.a!==null&&it.o[it.a].ok,c=L.filter(ok).length,p=Math.round(c/n*100),wrong=L.filter(it=>!ok(it));
+ const msg=p>=85?'ممتاز! أنت جاهز لهذا الجزء.':p>=70?'جيد جداً. راجع الأخطاء وستصل.':p>=50?'جيد، لكن راجع نقاط الضعف أدناه.':'تحتاج مراجعة. ابدأ بالمواضع الحمراء.';
+ const byL={},byT={};L.forEach(it=>{const l=it.q.l,k=l+'|'+it.q.t;(byL[l]=byL[l]||[0,0]);byL[l][0]++;if(ok(it))byL[l][1]++;(byT[k]=byT[k]||[0,0]);byT[k][0]++;if(ok(it))byT[k][1]++});
+ const wt=Object.entries(byT).filter(([k,v])=>v[1]<v[0]).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).slice(0,5);
+ V.innerHTML='<div class="card hero"><div class="big">'+p+'%</div><p style="text-align:center">'+c+' صحيحة من '+n+'</p><p style="text-align:center">'+msg+'</p></div>'+
+ '<div class="card"><b>حسب المحاضرة</b>'+Object.keys(byL).map(l=>'<p>L'+l+' '+LN[l]+': '+byL[l][1]+' / '+byL[l][0]+'</p>').join('')+'</div>'+
+ (wt.length?'<div class="card"><b>مواضع تحتاج مراجعة</b>'+wt.map(([k,v])=>{const[l,t]=k.split('|');return '<div class="trow"><div><b class="en">'+TP[l][t]+'</b><span class="sm">L'+l+' • '+v[1]+' من '+v[0]+'</span></div><button class="b alt mini" data-a="tp" data-p="'+l+'|'+t+'">تدرّب</button></div>'}).join('')+'</div>':'')+
+ '<div class="card"><b>مراجعة الأخطاء ('+wrong.length+')</b>'+(wrong.length?wrong.map(it=>{const q=it.q;return '<div class="rv"><div class="meta en">L'+q.l+' • '+TP[q.l][q.t]+'</div><p class="en"><b>'+q.q+'</b></p><p class="r en">Your answer: '+(it.a===null?'(none)':it.o[it.a].t)+'</p><p class="g en">Correct: '+it.o.find(o=>o.ok).t+'</p><p class="sm">'+q.e+'</p></div>'}).join(''):'<p class="g">لا أخطاء. أحسنت!</p>')+'</div>'+
+ '<div class="row"><button class="b" data-a="again">🔁 إعادة</button>'+(wrong.length?'<button class="b alt" data-a="wrongs">🎯 تدرّب على أخطائي</button>':'')+'</div>';
+ Z.wrongQ=wrong.map(it=>it.q)};
+H.again=()=>{const c=Z.cfg;begin(c.mode,c.pool,c.n,c.focus,c.tm)};
+H.wrongs=()=>begin('practice',Z.wrongQ,Z.wrongQ.length,false,false);
+H.tp=p=>{const[l,t]=p.split('|').map(Number);begin('practice',QS.filter(q=>q.l===l&&q.t===t),999,false,false)};
+
+R.stats=()=>{let n=0,c=0;Object.values(ST.q).forEach(s=>{n+=s.n;c+=s.c});
+ const rows=[];for(let l=1;l<=10;l++)TP[l].forEach((_,t)=>{const s=tstat(l,t);rows.push({l,t,s,key:s.n?s.acc:.6})});rows.sort((a,b)=>a.key-b.key);
+ V.innerHTML='<div class="card hero"><h2>قوتي وضعفي</h2><p>'+(n?'إجمالي الإجابات: '+n+' • الدقة العامة: '+pct(c/n):'لا توجد بيانات بعد. تدرّب أولاً وستظهر هنا نقاط قوتك وضعفك.')+'</p></div>'+
+ '<div class="card"><b>حسب المحاضرة</b>'+LS.map(l=>{const s=lstat(l),v=lvl(s);return '<div class="trow"><div><b class="en">L'+l+': '+LN[l]+'</b><span class="sm">'+s.k+' سؤال • دقة '+pct(s.acc)+'</span></div><span class="tag" style="background:'+v[1]+'">'+v[0]+'</span></div>'}).join('')+'</div>'+
+ '<div class="card"><b>المواضع (الأضعف أولاً)</b>'+rows.map(r=>{const v=lvl(r.s);return '<div class="trow"><div><b class="en">'+TP[r.l][r.t]+'</b><span class="sm">L'+r.l+' • '+r.s.k+' سؤال • دقة '+pct(r.s.acc)+'</span></div><span class="tag" style="background:'+v[1]+'">'+v[0]+'</span><button class="b alt mini" data-a="tp" data-p="'+r.l+'|'+r.t+'">تدرّب</button></div>'}).join('')+'</div>'+
+ '<button class="b alt" data-a="reset">🗑 مسح بياناتي</button>'};
+H.reset=()=>{if(confirm('سيتم مسح كل نتائجك من هذا الجهاز. هل أنت متأكد؟')){ST={q:{},c:{}};save();R.stats()}};
+
+R.expected=()=>{let h='<div class="card hero"><h2>المواضع المتوقعة</h2><p>هذا <b>تقدير</b> مبني على شكل المحاضرات: التعريفات والقوائم والمقارنات والأمثلة غالباً ما تأتي في الاختبار. وهو ليس معلومة من الأستاذ، فراجع كل المنهج.</p><p class="sm">★★★ مرجّح جداً • ★★ مرجّح • ★ أقل ترجيحاً</p></div>';
+ LS.forEach(l=>{h+='<div class="card"><b class="en">L'+l+': '+LN[l]+'</b>'+TP[l].map((name,t)=>{const v=lvl(tstat(l,t));return '<div class="trow"><div><b class="en">'+name+'</b><span class="stars">'+'★'.repeat(STARS[l][t])+'</span> <span class="sm">'+v[0]+'</span></div><button class="b alt mini" data-a="tp" data-p="'+l+'|'+t+'">تدرّب</button></div>'}).join('')+'</div>'});
+ V.innerHTML=h};
+
+R.tips=()=>{V.innerHTML='<div class="card hero"><h2>ملخص ونصائح</h2><p>أهم الفروقات والقوائم التي تتكرر في الامتحان.</p></div>'+
+ [["IS Elements","Hardware, Software, Data, People, Procedures"],["Valuable info","Accessible, Accurate, Complete, Flexible, Reliable, Secure, Simple, Timely, Verifiable"],["CBIS types","TPS, MIS, DSS, EIS, OAS, KMS"],["SDLC","Investigation → Analysis → Design → Construction → Integration & Testing → Implementation → Operation & Maintenance → Disposition"],["3 types of IS","Personal, Group, Enterprise"],["Primary activities","Inbound logistics, Operations, Outbound logistics, Marketing & sales, Service"],["Support activities","Technology infrastructure, HR management, Accounting & finance, Procurement"],["CPU","ALU + Control unit + Registers"],["BI tools","Spreadsheets, Reporting & querying, Data visualization, OLAP, Data mining, Dashboards"],["IS functions","Operations, Development, Support"]].map(x=>'<div class="card"><b>'+x[0]+'</b><p class="en">'+x[1]+'</p></div>').join('')+TIPS.map(t=>'<div class="card tip"><p>💡 '+t+'</p></div>').join('')};
+
+R.games=()=>{V.innerHTML='<div class="card hero"><h2>تمارين تفاعلية</h2><p>ميّز المتشابهات ورتّب الخطوات، فهما أكثر ما يُنسى في الامتحان.</p></div><div class="card"><b>🔀 ميّز المتشابهات</b>'+CMP.map((s,i)=>'<button class="opt en" data-a="cmp" data-p="'+i+'">'+s[0]+'</button>').join('')+'</div><div class="card"><b>🔢 رتّب الخطوات</b>'+ORD.map((s,i)=>'<button class="opt en" data-a="ord" data-p="'+i+'">'+s[0]+'</button>').join('')+'</div>'};
+H.cmp=i=>{C={i,items:shuffle(CMP[i][2].slice()),k:0,sc:0,busy:0};go('cmp')};
+R.cmp=()=>{const s=CMP[C.i];if(C.k>=C.items.length){V.innerHTML='<div class="card hero"><div class="big">'+C.sc+' / '+C.items.length+'</div><p class="en" style="text-align:center">'+s[0]+'</p><p class="sm" style="text-align:center">المصدر: '+s[3]+'</p></div><div class="row"><button class="b" data-a="cmp" data-p="'+C.i+'">🔁 إعادة</button><button class="b alt" data-a="go" data-p="games">تمارين أخرى</button></div>';return}
+ const it=C.items[C.k];V.innerHTML='<div class="bar"><i style="width:'+(C.k/C.items.length*100)+'%"></i></div><div class="card"><div class="meta en">'+s[0]+' • '+(C.k+1)+'/'+C.items.length+'</div><div class="big en" style="text-align:center">'+it[0]+'</div><div id="cb">'+s[1].map((c,k)=>'<button class="opt en" data-a="cc" data-p="'+k+'">'+c+'</button>').join('')+'</div></div>'};
+H.cc=p=>{if(C.busy)return;C.busy=1;const it=C.items[C.k],ok=+p===it[1];if(ok)C.sc++;
+ document.querySelectorAll('#cb .opt').forEach((b,k)=>{b.disabled=true;if(k===it[1])b.classList.add('okc');else if(k===+p)b.classList.add('bad')});setTimeout(()=>{C.k++;C.busy=0;R.cmp()},900)};
+H.ord=i=>{const s=ORD[i];let sh;do{sh=shuffle(s[1].map((_,k)=>k))}while(sh.every((x,j)=>x===j));O={i,sh,p:[],res:null};go('ord')};
+R.ord=()=>{const s=ORD[O.i];
+ V.innerHTML='<div class="card"><b class="en">'+s[0]+'</b><p class="sm">اضغط الخطوات بالترتيب الصحيح. المصدر: '+s[2]+'</p><div id="ch" class="en">'+(O.p.length?O.p.map((k,j)=>'<span class="pill">'+(j+1)+'. '+s[1][k]+'</span>').join(''):'<span class="sm">—</span>')+'</div></div>'+
+ (O.res===null?'<div class="card">'+O.sh.filter(k=>!O.p.includes(k)).map(k=>'<button class="opt en" data-a="op" data-p="'+k+'">'+s[1][k]+'</button>').join('')+'</div><div class="row"><button class="b alt" data-a="undo" '+(O.p.length?'':'disabled')+'>↩ تراجع</button></div>':
+ '<div class="card hero"><div class="big">'+(O.res?'✔ ترتيب صحيح!':'✘ الترتيب غير صحيح')+'</div>'+(O.res?'':s[1].map((t,j)=>'<p class="g en">'+(j+1)+'. '+t+'</p>').join(''))+'</div><div class="row"><button class="b" data-a="ord" data-p="'+O.i+'">🔁 مرة أخرى</button><button class="b alt" data-a="go" data-p="games">تمارين أخرى</button></div>')};
+H.op=k=>{O.p.push(+k);if(O.p.length===ORD[O.i][1].length)O.res=O.p.every((x,j)=>x===j);R.ord()};
+H.undo=()=>{O.p.pop();R.ord()};
+
+// True/False speed mode built from the question bank
+R.tf=()=>{const list=shuffle(QS.slice()).slice(0,15).map(q=>{const t=Math.random()<.5;return{q,t,s:t?q.o[0]:q.o[1+Math.floor(Math.random()*3)],a:null}});window.TFS={list,i:0,sc:0};tfr()};
+function tfr(){const T=window.TFS;if(T.i>=T.list.length){V.innerHTML='<div class="card hero"><div class="big">'+T.sc+' / '+T.list.length+'</div></div><div class="row"><button class="b" data-a="go" data-p="tf">🔁 جولة جديدة</button><button class="b alt" data-a="go" data-p="home">الرئيسية</button></div>';return}
+ const it=T.list[T.i];V.innerHTML='<div class="bar"><i style="width:'+(T.i/T.list.length*100)+'%"></i></div><div class="card"><div class="meta">هل العبارة التالية صحيحة؟</div><p class="q en">'+it.q.q+'</p><p class="en" style="font-size:16px;color:#ffc247">→ '+it.s+'</p><div id="tb" class="row"><button class="b" data-a="tfa" data-p="1">✔ صح</button><button class="b alt" data-a="tfa" data-p="0">✘ خطأ</button></div><div id="tfb"></div></div>'}
+H.tfa=p=>{const T=window.TFS,it=T.list[T.i];if(it.a!==null)return;it.a=+p;const ok=(+p===1)===it.t;if(ok)T.sc++;rec(it.q.id,ok);
+ $('#tfb').innerHTML='<div class="fb '+(ok?'g':'r')+'"><b>'+(ok?'✔ أحسنت':'✘ خطأ')+'</b><p>'+(it.t?'العبارة صحيحة. ':'العبارة خاطئة، الصحيح: <span class="en" style="display:inline-block">'+it.q.o[0]+'</span>. ')+it.q.e+'</p></div><button class="b" style="margin-top:8px" data-a="tfn">التالي ▶</button>'};
+H.tfn=()=>{window.TFS.i++;tfr()};
+
+R.cards=()=>{const w=g=>{const c=ST.c['g'+g[0]];return c?(c.b===1?3:c.b===2?1.5:.5):2};
+ const list=G.map(g=>({g,key:Math.pow(Math.random(),1/w(g))})).sort((a,b)=>b.key-a.key).slice(0,12).map(x=>x.g);F={list,i:0,show:0,k:0};card()};
+function card(){if(F.i>=F.list.length){V.innerHTML='<div class="card hero"><div class="big">'+F.k+' / '+F.list.length+'</div><p style="text-align:center">عرفتها. والتي لم تعرفها ستظهر أكثر في الجولات القادمة.</p></div><div class="row"><button class="b" data-a="cards">🔁 جولة جديدة</button><button class="b alt" data-a="go" data-p="home">الرئيسية</button></div>';return}
+ const g=F.list[F.i];
+ V.innerHTML='<div class="bar"><i style="width:'+(F.i/F.list.length*100)+'%"></i></div><div class="card"><div class="meta">المحاضرة '+g[2]+' • ما تعريف:</div><p class="q en" style="text-align:center;font-size:24px!important">'+g[0]+'</p>'+(F.show?'<div class="fb g en"><p>'+g[1]+'</p></div>':'')+'</div>'+
+ (F.show?'<div class="row"><button class="b" data-a="kn" data-p="1">عرفتها ✅</button><button class="b alt" data-a="kn" data-p="0">لم أعرفها ❌</button></div>':'<button class="b" data-a="rv">اكشف التعريف</button>')}
+H.cards=()=>go('cards');
+H.rv=()=>{F.show=1;card()};
+H.kn=p=>{const g=F.list[F.i],k='g'+g[0],c=ST.c[k]||{b:1};c.b=+p?Math.min(3,c.b+1):1;ST.c[k]=c;save();if(+p)F.k++;F.i++;F.show=0;card()};
+
+(function(){const c=$('#rain');if(!c||!c.getContext)return;const x=c.getContext('2d'),ch='01{}<>/;=()[]10'.split('');let W,Hh,cols,drops,on=true,last=0;
+ function size(){W=c.width=innerWidth;Hh=c.height=innerHeight;cols=Math.floor(W/18);drops=Array.from({length:cols},()=>Math.random()*Hh/18)}
+ size();addEventListener('resize',size);
+ function f(t){if(!on)return;requestAnimationFrame(f);if(t-last<60)return;last=t;x.fillStyle='rgba(2,4,10,.2)';x.fillRect(0,0,W,Hh);x.font='14px "Courier New",monospace';
+  for(let i=0;i<cols;i++){x.fillStyle=Math.random()<.04?'#ffffff':(i%3?'#1f8fd4':'#2fd488');x.fillText(ch[Math.floor(Math.random()*ch.length)],i*18,drops[i]*18);if(drops[i]*18>Hh&&Math.random()>.975)drops[i]=0;drops[i]++}}
+ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))requestAnimationFrame(f);
+ window.stopRain=()=>{on=false}})();
+H.enter=()=>{const w=$('#wl');if(!w)return;w.classList.add('out');if(window.stopRain)window.stopRain();setTimeout(()=>w.remove(),750)};
+go('home');
+</script>
+</body>
+</html>
