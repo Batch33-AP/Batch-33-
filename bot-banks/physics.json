@@ -1,0 +1,5093 @@
+{
+ "course": "physics",
+ "course_ar": "الفيزياء",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "المجال الكهربائي",
+   "count": 33
+  },
+  {
+   "n": 2,
+   "title": "تطبيقات المجال الكهربائي والتدفق",
+   "count": 29
+  },
+  {
+   "n": 3,
+   "title": "قانون غاوس والموصلات",
+   "count": 44
+  },
+  {
+   "n": 4,
+   "title": "الجهد الكهربائي والطاقة الكامنة",
+   "count": 34
+  },
+  {
+   "n": 5,
+   "title": "المكثفات والعوازل",
+   "count": 36
+  },
+  {
+   "n": 6,
+   "title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "count": 20
+  },
+  {
+   "n": 7,
+   "title": "المجال المغناطيسي (2): المصادر والقوى",
+   "count": 28
+  },
+  {
+   "n": 8,
+   "title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "count": 20
+  },
+  {
+   "n": 9,
+   "title": "دوائر التيار المتردد وتطبيقاتها",
+   "count": 36
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-L01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال",
+   "question": "المجال الكهربائي عند نقطة تُوضع فيها شحنة اختبار موجبة صغيرة ⁦q₀⁩ يساوي:",
+   "options": [
+    "⁦E⃗=F⃗ q₀⁩",
+    "⁦E⃗=q₀/F⃗⁩",
+    "⁦E⃗=F⃗/q₀²⁩",
+    "⁦E⃗=F⃗/q₀⁩"
+   ],
+   "correct": 3,
+   "explanation": "المجال هو القوة المؤثرة على وحدة الشحنة الموجبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال",
+   "question": "وحدة قياس المجال الكهربائي:",
+   "options": [
+    "⁦N·C⁩",
+    "⁦N/C⁩",
+    "⁦C/m⁩",
+    "⁦J/s⁩"
+   ],
+   "correct": 1,
+   "explanation": "القوة بالنيوتن مقسومة على الشحنة بالكولوم.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال",
+   "question": "المجال الكهربائي يشبه مجال الجاذبية ⁦F⃗=mg⃗⁩ والذي تناظر فيه الشحنة ⁦q⁩:",
+   "options": [
+    "الكتلة ⁦m⁩",
+    "التسارع ⁦g⁩",
+    "الزمن",
+    "المسافة"
+   ],
+   "correct": 0,
+   "explanation": "الشحنة تناظر الكتلة، والمجال ⁦E⃗⁩ يناظر ⁦g⃗⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال",
+   "question": "يجب أن تكون شحنة الاختبار ⁦q₀⁩:",
+   "options": [
+    "سالبة وكبيرة",
+    "موجبة وكبيرة",
+    "معدومة",
+    "موجبة وصغيرة"
+   ],
+   "correct": 3,
+   "explanation": "صغيرة حتى لا تؤثر في توزيع الشحنات المولدة للمجال.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "مقدار المجال الكهربائي لشحنة نقطية ⁦q⁩ على بعد ⁦r⁩:",
+   "options": [
+    "⁦E=kₑ(|q|)/r²⁩",
+    "⁦E=kₑ(|q|)/r⁩",
+    "⁦E=kₑq²/r²⁩",
+    "⁦E=kₑ|q|r²⁩"
+   ],
+   "correct": 0,
+   "explanation": "وفيه ⁦kₑ=1/4πε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "اتجاه المجال الكهربائي الناتج عن شحنة نقطية سالبة:",
+   "options": [
+    "بعيداً عنها",
+    "نحو الشحنة (للداخل)",
+    "عمودي على الخط الواصل",
+    "لا اتجاه له"
+   ],
+   "correct": 1,
+   "explanation": "المجال يخرج من الموجبة ويدخل إلى السالبة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "إذا تضاعفت المسافة عن شحنة نقطية مرتين فإن المجال:",
+   "options": [
+    "يصبح نصف قيمته",
+    "يتضاعف",
+    "يصبح ربع قيمته",
+    "لا يتغير"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦E∝ 1/r²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "عند وجود عدة شحنات نوجد المجال الكلي بـ:",
+   "options": [
+    "الجمع العددي لمقادير المجالات دون مراعاة اتجاهاتها",
+    "ضرب المجالات",
+    "مبدأ التراكب بجمع المتجهات وتحليل المركبات",
+    "أخذ أكبر مجال"
+   ],
+   "correct": 2,
+   "explanation": "المجال كمية متجهة فيُجمع اتجاهياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "إذا كانت مركبتا المحصلة ⁦Eₓ⁩ و ⁦E_y⁩ فإن مقدارها:",
+   "options": [
+    "⁦E=Eₓ+E_y⁩",
+    "⁦E=EₓE_y⁩",
+    "⁦E=√(Eₓ+E_y)⁩",
+    "⁦E=√(Eₓ²+E_y²)⁩"
+   ],
+   "correct": 3,
+   "explanation": "والزاوية من ⁦ tan θ=E_y/Eₓ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "المجال لتوزيع متصل للشحنة يُحسب بـ:",
+   "options": [
+    "⁦E⃗=1/4πε₀∫dq/r²r̂⁩",
+    "⁦E⃗=∫ dq r²⁩",
+    "⁦E⃗=1/4πε₀∫dq/r⁩",
+    "⁦E⃗=∫dq/r³⁩"
+   ],
+   "correct": 0,
+   "explanation": "نقسم التوزيع إلى عناصر ⁦dq⁩ ونكامل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "الشحنات والتراكب",
+   "question": "قيمة ثابت كولوم ⁦kₑ⁩ تقريباً:",
+   "options": [
+    "⁦9×10⁻⁹ N·m²/C²⁩",
+    "⁦8.85×10⁻¹²⁩",
+    "⁦1.6×10⁻¹⁹⁩",
+    "⁦9×10⁹ N·m²/C²⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦kₑ=1/4πε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "خطوط المجال",
+   "question": "خطوط المجال الكهربائي تبدأ من الشحنة ... وتنتهي عند الشحنة ...:",
+   "options": [
+    "السالبة، الموجبة",
+    "الموجبة، السالبة",
+    "الموجبة، الموجبة",
+    "لا تبدأ ولا تنتهي"
+   ],
+   "correct": 1,
+   "explanation": "أو في اللانهاية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "خطوط المجال",
+   "question": "لا تتقاطع خطوط المجال لأن تقاطعها يعني:",
+   "options": [
+    "وجود اتجاهين للمجال عند نقطة واحدة",
+    "تساوي الشحنات",
+    "انعدام المجال",
+    "أن شدة المجال عند نقطة التقاطع تصبح صفراً"
+   ],
+   "correct": 0,
+   "explanation": "وهذا مستحيل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "خطوط المجال",
+   "question": "تتناسب شدة المجال طردياً مع:",
+   "options": [
+    "طول الخطوط",
+    "انحناء الخطوط",
+    "كثافة خطوط المجال",
+    "عدد الخطوط الكلي فقط"
+   ],
+   "correct": 2,
+   "explanation": "عدد الخطوط لوحدة المساحة العمودية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q015",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "خطوط المجال",
+   "question": "المماس لخط المجال عند نقطة يحدد:",
+   "options": [
+    "مقدار المجال",
+    "اتجاه ⁦E⃗⁩ عند تلك النقطة",
+    "نوع الشحنة",
+    "الجهد"
+   ],
+   "correct": 1,
+   "explanation": "اتجاه المجال هو اتجاه المماس.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q016",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "مثال الشحنات الثلاث",
+   "question": "ثلاث شحنات: ⁦q₁=+2 μC⁩ يسار و ⁦q₂=+12 μC⁩ يمين و ⁦q₃=−8 μC⁩ أعلى، كلها على ⁦0.5 m⁩ من ⁦P⁩. مجال ⁦q₁⁩ عند ⁦P⁩:",
+   "options": [
+    "⁦7.2×10⁴ N/C⁩ نحو ⁦+x⁩",
+    "⁦7.2×10⁴ N/C⁩ نحو ⁦−x⁩",
+    "⁦4.32×10⁵ N/C⁩ نحو ⁦+x⁩",
+    "⁦2.88×10⁵ N/C⁩ نحو ⁦+y⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦E₁=(9×10⁹×2×10⁻⁶)/((0.5)²)=7.2×10⁴⁩ ويبتعد عن الشحنة الموجبة (يمين).",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q017",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "مثال الشحنات الثلاث",
+   "question": "في المثال نفسه مجال ⁦q₃⁩ موجه إلى الأعلى لأن:",
+   "options": [
+    "⁦q₃⁩ موجبة",
+    "⁦q₃⁩ أقرب",
+    "⁦q₃⁩ أكبر",
+    "⁦q₃⁩ سالبة فتجذب شحنة الاختبار الموجبة"
+   ],
+   "correct": 3,
+   "explanation": "المجال يتجه نحو الشحنة السالبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q018",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "مثال الشحنات الثلاث",
+   "question": "محصلة المركبة السينية في المثال ⁦Eₓ=E₁−E₂⁩ تساوي:",
+   "options": [
+    "⁦+3.6×10⁵ N/C⁩",
+    "⁦−5.04×10⁵ N/C⁩",
+    "⁦+5.04×10⁵ N/C⁩",
+    "⁦−3.6×10⁵ N/C⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦E₂=4.32×10⁵⁩ نحو ⁦−x⁩ و ⁦E₁=7.2×10⁴⁩ نحو ⁦+x⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q019",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "مثال الشحنات الثلاث",
+   "question": "المحصلة ⁦E=√(Eₓ²+E_y²)⁩ في المثال تقارب:",
+   "options": [
+    "⁦6.5×10⁵ N/C⁩",
+    "⁦2.9×10⁵ N/C⁩",
+    "⁦4.6×10⁵ N/C⁩",
+    "⁦3.6×10⁵ N/C⁩"
+   ],
+   "correct": 2,
+   "explanation": "مع ⁦E_y=E₃=2.88×10⁵⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب",
+   "question": "عزم ثنائي القطب الكهربائي مقداره:",
+   "options": [
+    "⁦p=qa²⁩",
+    "⁦p=q/2a⁩",
+    "⁦p=2q/a⁩",
+    "⁦p=2qa⁩"
+   ],
+   "correct": 3,
+   "explanation": "وهو كمية متجهة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب",
+   "question": "اتجاه عزم ثنائي القطب ⁦p⃗⁩:",
+   "options": [
+    "من الموجبة إلى السالبة",
+    "عمودي على الخط الواصل بين الشحنتين",
+    "لا اتجاه له",
+    "من الشحنة السالبة إلى الموجبة"
+   ],
+   "correct": 3,
+   "explanation": "من ⁦−q⁩ إلى ⁦+q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب",
+   "question": "المجال على العمود المنصف لثنائي القطب على بعد ⁦r≫ a⁩:",
+   "options": [
+    "⁦E=1/4πε₀2p/r³⁩",
+    "⁦E=1/4πε₀p/r³⁩",
+    "⁦E=1/4πε₀p/r²⁩",
+    "⁦E=1/4πε₀q/r²⁩"
+   ],
+   "correct": 1,
+   "explanation": "من ⁦E=1/4πε₀2qa/((r²+a²)^(3/2))⁩ بإهمال ⁦a²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب",
+   "question": "المجال على امتداد محور ثنائي القطب على بعد ⁦r≫ a⁩:",
+   "options": [
+    "⁦E=1/4πε₀2p/r³⁩",
+    "⁦E=1/4πε₀p/r³⁩",
+    "⁦E=1/4πε₀2p/r²⁩",
+    "⁦E=1/4πε₀p/r²⁩"
+   ],
+   "correct": 0,
+   "explanation": "هو ضعف قيمته على العمود المنصف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب",
+   "question": "على العمود المنصف لثنائي القطب:",
+   "options": [
+    "تتلاشى المركبتان الموازيتان للمحور وتجمع المركبتان العموديتان",
+    "تتلاشى كل المركبات",
+    "تتلاشى المركبتان العموديتان على المحور وتجمع الموازيتان",
+    "لا تتلاشى أي مركبة"
+   ],
+   "correct": 2,
+   "explanation": "⁦E=2E₁ cos θ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "الحلقة المشحونة",
+   "question": "مجال حلقة نصف قطرها ⁦a⁩ وشحنتها ⁦q⁩ على محورها على بعد ⁦y⁩ من المركز:",
+   "options": [
+    "⁦E=1/4πε₀qy/((a²+y²)^(3/2))⁩",
+    "⁦E=1/4πε₀qy/(a²+y²)⁩",
+    "⁦E=1/4πε₀q/(a²+y²)⁩",
+    "⁦E=1/4πε₀qa/((a²+y²)^(3/2))⁩"
+   ],
+   "correct": 0,
+   "explanation": "نتج من ⁦∫ dE cos θ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "الحلقة المشحونة",
+   "question": "المجال في مركز حلقة مشحونة بانتظام (⁦y=0⁩):",
+   "options": [
+    "أكبر ما يمكن",
+    "⁦q/(4πε₀ a²)⁩",
+    "صفر",
+    "لا نهائي"
+   ],
+   "correct": 2,
+   "explanation": "التماثل يلغي المركبات.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "الحلقة المشحونة",
+   "question": "عند ⁦y≫ a⁩ تصبح الحلقة كأنها:",
+   "options": [
+    "شحنة نقطية ⁦E=1/4πε₀q/y²⁩",
+    "ثنائي قطب مجاله ⁦E=1/4πε₀2p/y³⁩",
+    "سلك لا نهائي",
+    "مستوى"
+   ],
+   "correct": 0,
+   "explanation": "لأن ⁦a²+y²≈ y²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "التدفق (الفيض)",
+   "question": "التدفق الكهربائي لمجال منتظم عبر سطح مستوٍ مساحته ⁦S⁩:",
+   "options": [
+    "⁦Φ_E=ES sin θ⁩",
+    "⁦Φ_E=E/S⁩",
+    "⁦Φ_E=ES cos θ⁩",
+    "⁦Φ_E=ES²⁩"
+   ],
+   "correct": 2,
+   "explanation": "أي ⁦Φ_E=E⃗·S⃗⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "التدفق (الفيض)",
+   "question": "الزاوية ⁦θ⁩ في ⁦Φ_E=ES cos θ⁩ هي بين ⁦E⃗⁩ و:",
+   "options": [
+    "المستوى الموازي للسطح نفسه",
+    "المحور الأفقي",
+    "العمودي على السطح ⁦S⃗⁩",
+    "المحور الرأسي"
+   ],
+   "correct": 2,
+   "explanation": "⁦S⃗⁩ متجه عمودي على السطح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "التدفق (الفيض)",
+   "question": "عندما يكون المجال موازياً لسطح فإن التدفق:",
+   "options": [
+    "⁦ES⁩",
+    "⁦ES/2⁩",
+    "⁦0⁩",
+    "سالب"
+   ],
+   "correct": 2,
+   "explanation": "⁦θ=90°⁩ و ⁦ cos 90°=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q012",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "التدفق (الفيض)",
+   "question": "إذا صنع المجال زاوية ⁦60°⁩ مع العمودي فإن:",
+   "options": [
+    "⁦Φ_E=ES⁩",
+    "⁦Φ_E=√3/2ES⁩",
+    "⁦Φ_E=0⁩",
+    "⁦Φ_E=1/2 ES⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦ cos 60°=1/2⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q013",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "التدفق (الفيض)",
+   "question": "التدفق عبر سطح كروي يحيط بشحنة نقطية ⁦q⁩ في مركزه:",
+   "options": [
+    "⁦Φ_E=q/ε₀⁩",
+    "⁦Φ_E=q/4πε₀r²⁩",
+    "⁦Φ_E=qε₀⁩",
+    "⁦Φ_E=q/r²⁩"
+   ],
+   "correct": 0,
+   "explanation": "لا يعتمد على نصف القطر ⁦r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الرموز والوحدات",
+   "question": "الرمز ⁦ρ⁩ يعبر عن:",
+   "options": [
+    "الكثافة الخطية",
+    "الكثافة السطحية للشحنة (⁦ρ=Q/A⁩)",
+    "الكثافة الحجمية للشحنة (⁦ρ=Q/V⁩)",
+    "التدفق"
+   ],
+   "correct": 2,
+   "explanation": "ووحدتها ⁦C/m³⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الرموز والوحدات",
+   "question": "وحدة الكثافة السطحية للشحنة ⁦σ⁩:",
+   "options": [
+    "⁦C/m⁩",
+    "⁦C/m²⁩",
+    "⁦C/m³⁩",
+    "⁦N/C⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦σ=Q/A⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الرموز والوحدات",
+   "question": "الكثافة الخطية للشحنة ⁦λ=Q/l⁩ وحدتها:",
+   "options": [
+    "⁦C/m²⁩",
+    "⁦C/m⁩",
+    "⁦C/m³⁩",
+    "⁦C⁩"
+   ],
+   "correct": 1,
+   "explanation": "شحنة لكل وحدة طول.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الرموز والوحدات",
+   "question": "وحدة سماحية الفراغ ⁦ε₀⁩:",
+   "options": [
+    "⁦N·m²/C²⁩",
+    "⁦C²/(N·m²)⁩",
+    "⁦N/C⁩",
+    "⁦C/m⁩"
+   ],
+   "correct": 1,
+   "explanation": "وقيمتها ⁦8.85×10⁻¹²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "نص قانون غاوس",
+   "question": "نص قانون غاوس:",
+   "options": [
+    "⁦∮E⃗· dA⃗=qᵢₙ/ε₀⁩",
+    "⁦∮E⃗· dA⃗=qᵢₙ ε₀⁩",
+    "⁦∮E⃗· dA⃗=qᵢₙ/4π⁩",
+    "⁦∮E⃗· dA⃗=ε₀/qᵢₙ⁩"
+   ],
+   "correct": 0,
+   "explanation": "صافي التدفق عبر سطح مغلق يساوي الشحنة المحتواة مقسومة على ⁦ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "نص قانون غاوس",
+   "question": "اتجاه ⁦dA⃗⁩ لسطح مغلق:",
+   "options": [
+    "نحو الداخل دائماً",
+    "نحو الخارج دائماً",
+    "مماس للسطح",
+    "اعتباطي"
+   ],
+   "correct": 1,
+   "explanation": "وبالتالي يكون التدفق الخارج موجباً.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "نص قانون غاوس",
+   "question": "إذا كانت ⁦θ<90°⁩ فإن التدفق عبر العنصر:",
+   "options": [
+    "موجب",
+    "سالب",
+    "صفر",
+    "لا نهائي"
+   ],
+   "correct": 0,
+   "explanation": "وإذا ⁦θ>90°⁩ فهو سالب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "نص قانون غاوس",
+   "question": "صافي التدفق عبر سطح مغلق لا يتأثر بـ:",
+   "options": [
+    "شكل السطح أو مساحته",
+    "مقدار الشحنة المحتواة داخله",
+    "وجود شحنات داخله",
+    "سماحية الوسط"
+   ],
+   "correct": 0,
+   "explanation": "المهم الشحنة المحتواة فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "نص قانون غاوس",
+   "question": "إذا كانت الشحنة خارج السطح المغلق (⁦qᵢₙ=0⁩) فإن صافي التدفق:",
+   "options": [
+    "⁦Φ_c>0⁩",
+    "⁦Φ_c=0⁩",
+    "⁦Φ_c<0⁩",
+    "يعتمد على المساحة"
+   ],
+   "correct": 1,
+   "explanation": "ما يدخل يخرج.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "المجال خارج كرة عازلة مشحونة بانتظام (⁦r>a⁩):",
+   "options": [
+    "⁦E=kₑQ/r²⁩",
+    "⁦E=kₑQ/a³r⁩",
+    "⁦E=0⁩",
+    "⁦E=kₑQ/a²⁩"
+   ],
+   "correct": 0,
+   "explanation": "كأن الشحنة كلها في المركز.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "المجال داخل كرة عازلة مشحونة بانتظام (⁦r<a⁩):",
+   "options": [
+    "⁦E=kₑQ/r²⁩",
+    "⁦E=kₑQ/a³r⁩",
+    "⁦E=0⁩",
+    "⁦E=kₑQ/a²⁩"
+   ],
+   "correct": 1,
+   "explanation": "وتساوي أيضاً ⁦ρ/3ε₀r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "المجال داخل قشرة كروية رقيقة (⁦r<R⁩):",
+   "options": [
+    "⁦E=0⁩ لأن ⁦qᵢₙ=0⁩",
+    "⁦kₑQ/R²⁩",
+    "⁦kₑQ/r²⁩",
+    "⁦kₑQr/R³⁩"
+   ],
+   "correct": 0,
+   "explanation": "لا شحنة داخل سطح غاوس.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "مجال سلك لا نهائي الطول كثافته الخطية ⁦λ⁩:",
+   "options": [
+    "⁦E=λ/2πε₀r⁩",
+    "⁦E=λ/4πε₀r²⁩",
+    "⁦E=λ/2ε₀⁩",
+    "⁦E=(λ r)/2πε₀⁩"
+   ],
+   "correct": 0,
+   "explanation": "وتساوي ⁦2kₑλ/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "مجال مستوى عازل لا نهائي كثافته السطحية ⁦σ⁩:",
+   "options": [
+    "⁦E=σ/ε₀⁩",
+    "⁦E=σ/2ε₀⁩",
+    "⁦E=σ/4πε₀⁩",
+    "⁦E=0⁩"
+   ],
+   "correct": 1,
+   "explanation": "في جميع النقاط خارج المستوى.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q015",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "مجال السلك اللانهائي يتناسب مع المسافة ⁦r⁩ بالقدرة:",
+   "options": [
+    "⁦r⁻¹⁩",
+    "⁦r⁻²⁩",
+    "⁦r⁰⁩",
+    "⁦r¹⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦E=λ/2πε₀r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q016",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "تطبيقات التماثل",
+   "question": "مجال المستوى اللانهائي المشحون:",
+   "options": [
+    "لا يعتمد على البعد عنه",
+    "يتناسب عكسياً مع البعد ⁦1/r⁩",
+    "يتناسب مع ⁦1/r²⁩",
+    "يتناسب مع ⁦r⁩"
+   ],
+   "correct": 0,
+   "explanation": "لأن ⁦E=σ/2ε₀⁩ ثابت.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q017",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "المجال داخل موصل في حالة الاتزان الكهروستاتيكي:",
+   "options": [
+    "أكبر ما يمكن",
+    "ثابت لا يساوي صفراً",
+    "يتناقص خطياً",
+    "⁦E=0⁩"
+   ],
+   "correct": 3,
+   "explanation": "الشحنات المستحثة تلغي المجال الخارجي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q018",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "الشحنة الزائدة على موصل معزول تستقر:",
+   "options": [
+    "في حجمه",
+    "في مركزه",
+    "على سطحه الخارجي",
+    "على سطحه الداخلي"
+   ],
+   "correct": 2,
+   "explanation": "لأن المجال داخله صفر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q019",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "تزداد الكثافة السطحية للشحنة عند:",
+   "options": [
+    "الأجزاء المدببة",
+    "الأجزاء المسطحة",
+    "داخل الموصل",
+    "المركز"
+   ],
+   "correct": 0,
+   "explanation": "فيزداد المجال قربها (تأثير الرؤوس المدببة).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q020",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "المجال خارج سطح موصل مباشرة:",
+   "options": [
+    "مواز للسطح دائماً ومقداره ⁦E=σ/ε₀⁩",
+    "عمودي ومقداره ⁦σ/2ε₀⁩",
+    "عمودي على السطح ومقداره ⁦E=σ/ε₀⁩",
+    "صفر"
+   ],
+   "correct": 2,
+   "explanation": "وهو ضعف مجال المستوى العازل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q021",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "بين صفيحتين موصلتين متوازيتين تحملان ⁦+σ⁩ و ⁦−σ⁩:",
+   "options": [
+    "⁦E=σ/2ε₀⁩",
+    "⁦E=σ/ε₀⁩",
+    "⁦E=0⁩",
+    "⁦E=2σ/ε₀⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦E=E₁+E₂=σ/2ε₀+σ/2ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q022",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات",
+   "question": "خارج الصفيحتين المتوازيتين المشحونتين بشحنتين متساويتين متضادتين:",
+   "options": [
+    "⁦E=σ/ε₀⁩",
+    "⁦E=σ/2ε₀⁩",
+    "⁦E=2σ/ε₀⁩",
+    "⁦E=0⁩"
+   ],
+   "correct": 3,
+   "explanation": "يلغي المجالان بعضهما.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q023",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "كرة عازلة ⁦a=0.4 m⁩ شحنتها ⁦Q=26 μC⁩، المجال عند مركزها:",
+   "options": [
+    "⁦365 kN/C⁩",
+    "⁦1.46 MN/C⁩",
+    "⁦0⁩",
+    "⁦649 kN/C⁩"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦E∝ r⁩ داخل الكرة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q024",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "للكرة نفسها عند ⁦r=10 cm⁩:",
+   "options": [
+    "⁦0⁩",
+    "⁦1.46 MN/C⁩",
+    "⁦365 kN/C⁩",
+    "⁦649 kN/C⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦E=kₑQr/a³⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q025",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "للكرة نفسها عند سطحها ⁦r=40 cm⁩:",
+   "options": [
+    "⁦365 kN/C⁩",
+    "⁦1.46 MN/C⁩",
+    "⁦649 kN/C⁩",
+    "⁦0⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦E=kₑQ/a²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q026",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "للكرة نفسها عند ⁦r=60 cm⁩:",
+   "options": [
+    "⁦649 kN/C⁩",
+    "⁦1.46 MN/C⁩",
+    "⁦365 kN/C⁩",
+    "⁦0⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦E=kₑQ/r²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q027",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "شحنات ⁦+5⁩ و ⁦−9⁩ و ⁦−27⁩ و ⁦−84 μC⁩ داخل سطح مغلق: التدفق الكلي:",
+   "options": [
+    "⁦≈+1.3×10⁷ N·m²/C⁩",
+    "⁦≈−1.3×10⁻⁷⁩",
+    "⁦0⁩",
+    "⁦≈−1.3×10⁷ N·m²/C⁩"
+   ],
+   "correct": 3,
+   "explanation": "الإشارة السالبة تعني أن الخطوط الداخلة أكثر من الخارجة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q028",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "أمثلة عددية",
+   "question": "مستوى غير موصل ⁦σ=9 μC/m²⁩: المجال:",
+   "options": [
+    "⁦≈1016 kN/C⁩",
+    "⁦≈254 kN/C⁩",
+    "⁦0⁩",
+    "⁦≈508 kN/C⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦E=σ/2ε₀=(9×10⁻⁶)/(2×8.85×10⁻¹²)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الجهد الكهربائي عند نقطة هو:",
+   "options": [
+    "القوة لوحدة الشحنة المؤثرة على شحنة اختبار موجبة صغيرة موضوعة عند تلك النقطة",
+    "الشحنة لوحدة الحجم",
+    "الشغل لوحدة الشحنة اللازم لنقل شحنة اختبار موجبة من اللانهاية دون تسارع",
+    "الطاقة لوحدة الزمن"
+   ],
+   "correct": 2,
+   "explanation": "⁦V=W/q₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الفولت يعادل:",
+   "options": [
+    "⁦J/C⁩",
+    "⁦N/C⁩",
+    "⁦C/J⁩",
+    "⁦N·m⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦Volt=Joule/Coulomb⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "فرق الجهد بين نقطتين ⁦A⁩ و ⁦B⁩:",
+   "options": [
+    "⁦V_B−V_A=+∫_A^BE⃗· dL⃗⁩",
+    "⁦V_B−V_A=−∫_A^BE⃗· dL⃗⁩",
+    "⁦V_B−V_A=∫ E dA⁩",
+    "⁦V_B−V_A=E/L⁩"
+   ],
+   "correct": 1,
+   "explanation": "وتساوي ⁦W_AB/q₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "جهد شحنة نقطية عند بعد ⁦r⁩ (مع ⁦V_(∞)=0⁩):",
+   "options": [
+    "⁦V=kₑq/r²⁩",
+    "⁦V=kₑqr⁩",
+    "⁦V=kₑq/r⁩",
+    "⁦V=kₑq²/r⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦V=1/4πε₀q/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "يُجمع جهد عدة شحنات:",
+   "options": [
+    "اتجاهياً بتحليل المركبات لأنه كمية متجهة",
+    "جبرياً بالإشارات لأنه كمية قياسية",
+    "بضرب القيم",
+    "لا يجمع"
+   ],
+   "correct": 1,
+   "explanation": "⁦V_P=Σ Vᵢ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الموصل الكروي وتساوي الجهد",
+   "question": "جهد موصل كروي مشحون داخله وعلى سطحه:",
+   "options": [
+    "صفر داخله ويساوي ⁦1/4πε₀q/R⁩ على سطحه",
+    "يزداد نحو المركز",
+    "ثابت ويساوي ⁦1/4πε₀q/R⁩",
+    "يتناقص نحو المركز"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦E=0⁩ بالداخل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الموصل الكروي وتساوي الجهد",
+   "question": "جهد موصل كروي مشحون خارجه (⁦r>R⁩):",
+   "options": [
+    "⁦V=1/4πε₀q/r²⁩",
+    "⁦V=1/4πε₀q/R⁩",
+    "⁦V=0⁩",
+    "⁦V=1/4πε₀q/r⁩"
+   ],
+   "correct": 3,
+   "explanation": "كشحنة نقطية في المركز.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الموصل الكروي وتساوي الجهد",
+   "question": "سطوح تساوي الجهد تكون دائماً:",
+   "options": [
+    "موازية لخطوط المجال",
+    "مائلة بزاوية ⁦45°⁩",
+    "لا علاقة لها بالمجال",
+    "عمودية على خطوط المجال"
+   ],
+   "correct": 3,
+   "explanation": "خطوط المجال تتجه نحو الجهد الأقل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الموصل الكروي وتساوي الجهد",
+   "question": "الشغل المبذول لتحريك شحنة على سطح تساوي الجهد:",
+   "options": [
+    "أكبر ما يمكن",
+    "⁦W=q₀Δ V=0⁩",
+    "سالب",
+    "يعتمد على المسار"
+   ],
+   "correct": 1,
+   "explanation": "لأن ⁦Δ V=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q010",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "العلاقة بين V و E",
+   "question": "في مجال منتظم عند التحرك مسافة ⁦d⁩ موازية لخطوطه:",
+   "options": [
+    "⁦Δ V=E/d⁩",
+    "⁦Δ V=Ed²⁩",
+    "⁦Δ V=d/E⁩",
+    "⁦Δ V=Ed⁩"
+   ],
+   "correct": 3,
+   "explanation": "أي ⁦E=V/d⁩ بوحدة ⁦V/m⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q011",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "العلاقة بين V و E",
+   "question": "المركبة ⁦Eₓ⁩ بدلالة الجهد:",
+   "options": [
+    "⁦Eₓ=−(∂ V)/(∂ x)⁩",
+    "⁦Eₓ=+(∂ V)/(∂ x)⁩",
+    "⁦Eₓ=−∫ V dx⁩",
+    "⁦Eₓ=(∂ V)/(∂ y)⁩"
+   ],
+   "correct": 0,
+   "explanation": "والمجال في الاتجاه الذي يتناقص فيه الجهد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q012",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "العلاقة بين V و E",
+   "question": "شدة المجال العظمى في الاتجاه الذي:",
+   "options": [
+    "يثبت فيه الجهد",
+    "يتغير فيه الجهد بأسرع ما يمكن",
+    "يزداد فيه الزمن",
+    "تقل فيه الشحنة"
+   ],
+   "correct": 1,
+   "explanation": "لأن ⁦E=−dV/dr⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q013",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "الطاقة الكامنة لشحنتين ⁦q₁,q₂⁩ تفصلهما مسافة ⁦r⁩:",
+   "options": [
+    "⁦U=1/4πε₀q₁q₂/r²⁩",
+    "⁦U=1/4πε₀q₁q₂/r⁩",
+    "⁦U=1/4πε₀q₁q₂r⁩",
+    "⁦U=1/4πε₀(q₁+q₂)/r⁩"
+   ],
+   "correct": 1,
+   "explanation": "هي الشغل اللازم لتجميع الشحنات من اللانهاية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q014",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "الطاقة الكامنة لثلاث شحنات:",
+   "options": [
+    "مجموع الشحنات ⁦q₁+q₂+q₃⁩ مقسوماً على مجموع المسافات ⁦r₁₂+r₁₃+r₂₃⁩ مضروباً في ⁦1/4πε₀⁩",
+    "مجموع طاقة الأزواج ⁦q₁q₂/r₁₂+q₁q₃/r₁₃+q₂q₃/r₂₃⁩ مضروباً في ⁦1/4πε₀⁩",
+    "حاصل ضرب الشحنات الثلاث",
+    "طاقة شحنتين فقط"
+   ],
+   "correct": 1,
+   "explanation": "ثلاثة أزواج مختلفة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q015",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "عند ربط موصلين بسلك رفيع تنتقل الشحنة حتى:",
+   "options": [
+    "تتساوى شحناتهما",
+    "تتساوى كثافتاهما السطحيتان",
+    "يتساوى جهداهما ⁦Vₐ=V_b⁩",
+    "تتساوى سعتاهما"
+   ],
+   "correct": 2,
+   "explanation": "وتكون ⁦σ⁩ أكبر على الكرة الأصغر نصف قطر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q016",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "تفسير ظاهرة الأسنة (هروب الشحنة من الرؤوس المدببة) أن ⁦σ⁩ تكون أكبر على:",
+   "options": [
+    "الجزء الأكبر نصف قطر",
+    "المنطقة المسطحة",
+    "الداخل",
+    "الجزء الأصغر نصف قطر"
+   ],
+   "correct": 3,
+   "explanation": "فتزداد شدة المجال قربها.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q017",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "مولد فان دي غراف صممه روبرت فان دي غراف عام:",
+   "options": [
+    "1892",
+    "1950",
+    "1929",
+    "1905"
+   ],
+   "correct": 2,
+   "explanation": "لتوليد جهود عالية جداً لتعجيل الجسيمات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q018",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الطاقة الكامنة وفان دي غراف",
+   "question": "يعتمد مولد فان دي غراف على:",
+   "options": [
+    "توصيل بالأرض",
+    "العازل",
+    "توليد مجال مغناطيسي قوي داخل كرة مجوفة موصلة يدفع الشحنة إلى سطحها الداخلي",
+    "انتقال كامل الشحنة من السطح الداخلي لكرة مجوفة موصلة إلى سطحها الخارجي"
+   ],
+   "correct": 3,
+   "explanation": "بسبب أن الشحنة تستقر على السطح الخارجي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "سعة المكثف:",
+   "options": [
+    "⁦C=QV⁩",
+    "⁦C=Q/V⁩",
+    "⁦C=V/Q⁩",
+    "⁦C=Q²/V⁩"
+   ],
+   "correct": 1,
+   "explanation": "النسبة بين الشحنة على أحد اللوحين وفرق الجهد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "وحدة السعة (الفاراد) تساوي:",
+   "options": [
+    "⁦V/C⁩",
+    "⁦C/V⁩",
+    "⁦J/C⁩",
+    "⁦C·V⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦Farad=Coulomb/Volt⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "سعة مكثف متوازي اللوحين في الفراغ:",
+   "options": [
+    "⁦C=ε₀d/A⁩",
+    "⁦C=ε₀A/d⁩",
+    "⁦C=ε₀Ad⁩",
+    "⁦C=A/ε₀d⁩"
+   ],
+   "correct": 1,
+   "explanation": "تتناسب طردياً مع المساحة وعكسياً مع المسافة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "سعة المكثف الكروي (نصفا القطرين ⁦a<b⁩):",
+   "options": [
+    "⁦C=4πε₀ab⁩",
+    "⁦C=4πε₀/(b−a)⁩",
+    "⁦C=4πε₀(b−a)/ab⁩",
+    "⁦C=4πε₀ab/(b−a)⁩"
+   ],
+   "correct": 3,
+   "explanation": "احفظ الصيغة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "سعة المكثف الأسطواني:",
+   "options": [
+    "⁦C=2πε₀L/( ln (b/a))⁩",
+    "⁦C=2πε₀L/(b−a)⁩",
+    "⁦C=2πε₀L ln b/a⁩",
+    "⁦C=ε₀L/( ln (b/a))⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦L⁩ الطول و ⁦a,b⁩ نصفا القطرين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة والأشكال",
+   "question": "سعة مكثف متعدد الألواح عددها ⁦N⁩:",
+   "options": [
+    "⁦C=Nε₀A/d⁩",
+    "⁦C=(N+1)ε₀A/d⁩",
+    "⁦C=ε₀A/Nd⁩",
+    "⁦C=(N−1)ε₀A/d⁩"
+   ],
+   "correct": 3,
+   "explanation": "عدد المكثفات الفعلية ⁦N−1⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q007",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "في التوصيل على التوالي يتساوى:",
+   "options": [
+    "الشحنة على كل مكثف",
+    "فرق الجهد على كل مكثف",
+    "السعة",
+    "الطاقة"
+   ],
+   "correct": 0,
+   "explanation": "⁦Q=Q₁=Q₂=Q₃⁩ ويتجزأ الجهد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q008",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "في التوصيل على التوازي يتساوى:",
+   "options": [
+    "فرق الجهد",
+    "الشحنة",
+    "السعة",
+    "الطاقة"
+   ],
+   "correct": 0,
+   "explanation": "⁦Δ V=Δ V₁=Δ V₂⁩ وتتجزأ الشحنة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q009",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "السعة المكافئة على التوالي:",
+   "options": [
+    "⁦C_eq=C₁+C₂+⋯⁩",
+    "⁦C_eq=C₁C₂⋯⁩",
+    "⁦1/C_eq=C₁+C₂⁩",
+    "⁦1/C_eq=1/C₁+1/C₂+⋯⁩"
+   ],
+   "correct": 3,
+   "explanation": "وتكون أقل من أصغر مكثف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q010",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "السعة المكافئة على التوازي:",
+   "options": [
+    "⁦C_eq=C₁+C₂+⋯⁩",
+    "⁦1/C_eq=1/C₁+1/C₂⁩",
+    "⁦C_eq=C₁C₂/(C₁+C₂)⁩",
+    "⁦C_eq=C₁C₂⁩"
+   ],
+   "correct": 0,
+   "explanation": "وتكون أكبر من أكبر مكثف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q011",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "مكثفان ⁦2 μF⁩ و ⁦4 μF⁩ على التوالي، السعة المكافئة:",
+   "options": [
+    "⁦6 μF⁩",
+    "⁦3/4 μF⁩",
+    "⁦8 μF⁩",
+    "⁦4/3 μF⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦1/C=1/2+1/4=3/4⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q012",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "التوصيل",
+   "question": "المكثفان نفسهما على التوازي:",
+   "options": [
+    "⁦4/3 μF⁩",
+    "⁦8 μF⁩",
+    "⁦2 μF⁩",
+    "⁦6 μF⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦C=2+4⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q013",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة والقوة والفقد",
+   "question": "الطاقة المخزنة في مكثف:",
+   "options": [
+    "⁦U=1/2CV⁩",
+    "⁦U=1/2CV²⁩",
+    "⁦U=CV²⁩",
+    "⁦U=1/2V²/C²⁩"
+   ],
+   "correct": 1,
+   "explanation": "وتساوي أيضاً ⁦1/2QV=1/2Q²/C⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q014",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة والقوة والفقد",
+   "question": "كثافة الطاقة (طاقة لكل وحدة حجم):",
+   "options": [
+    "⁦u=ε₀E²⁩",
+    "⁦u=1/2ε₀E²⁩",
+    "⁦u=1/2ε₀E⁩",
+    "⁦u=1/2E²/ε₀⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦u=U/Ad⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q015",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة والقوة والفقد",
+   "question": "قوة التجاذب بين لوحي المكثف:",
+   "options": [
+    "⁦F=Q²/ε₀A⁩",
+    "⁦F=Q/2ε₀A⁩",
+    "⁦F=Q²/2ε₀A⁩",
+    "⁦F=Q²/2ε₀⁩"
+   ],
+   "correct": 2,
+   "explanation": "وتساوي ⁦σ²A/2ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q016",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة والقوة والفقد",
+   "question": "الجهد المشترك بعد توصيل مكثفين مشحونين معاً:",
+   "options": [
+    "⁦V=(V₁+V₂)/2⁩",
+    "⁦V=C₁V₁/C₂V₂⁩",
+    "⁦V=(C₁V₁+C₂V₂)/(C₁+C₂)⁩",
+    "⁦V=V₁V₂⁩"
+   ],
+   "correct": 2,
+   "explanation": "لأن الشحنة الكلية محفوظة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q017",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة والقوة والفقد",
+   "question": "الطاقة المفقودة عند توصيل مكثفين مشحونين:",
+   "options": [
+    "⁦Δ U=(C₁C₂(V₁−V₂)²)/(2(C₁+C₂))⁩",
+    "⁦Δ U=(C₁C₂(V₁+V₂)²)/(2(C₁+C₂))⁩",
+    "⁦Δ U=1/2C₁C₂(V₁−V₂)²⁩",
+    "⁦Δ U=0⁩"
+   ],
+   "correct": 0,
+   "explanation": "وتتحول إلى حرارة أو شرارة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q018",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "العازل",
+   "question": "إدخال مادة عازلة ثابتها ⁦k>1⁩ بين لوحي المكثف:",
+   "options": [
+    "تزداد السعة بمقدار ⁦k⁩ (⁦C=kC₀⁩)",
+    "تقل السعة بمقدار ⁦k⁩ مرة (⁦C=C₀/k⁩)",
+    "لا تتغير",
+    "تنعدم"
+   ],
+   "correct": 0,
+   "explanation": "⁦C=kε₀A/d⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q019",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "العازل",
+   "question": "ثابت العزل:",
+   "options": [
+    "⁦k=C₀/C=V/V₀=E/E₀⁩",
+    "⁦k=V/V₀⁩",
+    "⁦k=E/E₀⁩",
+    "⁦k=C/C₀=V₀/V=E₀/E⁩"
+   ],
+   "correct": 3,
+   "explanation": "والمجال والجهد يقلان بالعازل مع بقاء الشحنة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q020",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "العازل",
+   "question": "أقصى جهد يتحمله المكثف:",
+   "options": [
+    "⁦V_max=E_max/d⁩",
+    "⁦V_max=E_maxd²⁩",
+    "⁦V_max=CE_max⁩",
+    "⁦V_max=E_max d⁩"
+   ],
+   "correct": 3,
+   "explanation": "حيث ⁦E_max⁩ شدة العزل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q021",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "العازل",
+   "question": "أقصى شحنة يخزنها المكثف:",
+   "options": [
+    "⁦Q_max=C/V_max⁩",
+    "⁦Q_max=V_max/C⁩",
+    "⁦Q_max=C²V_max⁩",
+    "⁦Q_max=CV_max⁩"
+   ],
+   "correct": 3,
+   "explanation": "من تعريف السعة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q022",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "العازل",
+   "question": "شدة العزل هي:",
+   "options": [
+    "أقل مجال كهربائي يلزم لبدء استقطاب جزيئات المادة العازلة",
+    "أقصى مجال تتحمله المادة العازلة قبل الانهيار الكهربائي",
+    "ثابت العزل",
+    "سعة المكثف"
+   ],
+   "correct": 1,
+   "explanation": "ويحدث عندها التفريغ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "أورستد وشدة المجال",
+   "question": "ماذا اكتشف أورستد في تجربته على الإبرة المغناطيسية؟",
+   "options": [
+    "المغناطيس الساكن يولّد تياراً كهربائياً",
+    "التيار الكهربائي يولّد مجالاً مغناطيسياً حوله",
+    "الشحنة الساكنة تولّد مجالاً مغناطيسياً",
+    "المجال الكهربائي يحرّف الإبرة المغناطيسية"
+   ],
+   "correct": 1,
+   "explanation": "انحرفت الإبرة عند مرور التيار في السلك، فالتيار يولّد مجالاً مغناطيسياً في المنطقة المحيطة به.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "أورستد وشدة المجال",
+   "question": "في تجربة أورستد، ماذا يحدث لانحراف الإبرة عندما ينتقل السلك من فوقها إلى تحتها؟",
+   "options": [
+    "ينعدم الانحراف",
+    "يتضاعف الانحراف",
+    "تنحرف الإبرة بعكس الاتجاه الأول",
+    "لا يتغير الانحراف"
+   ],
+   "correct": 2,
+   "explanation": "تغيير موضع السلك بالنسبة للإبرة يعكس اتجاه المجال عندها، فتنحرف بعكس الاتجاه الأول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "القوة المغناطيسية على شحنة ⁦q⁩ تتحرك بسرعة ⁦v⁩ في مجال ⁦B⁩ بزاوية ⁦θ⁩ بين ⁦v⃗⁩ و ⁦B⃗⁩:",
+   "options": [
+    "⁦F=qvB cos θ⁩",
+    "⁦F=qvB sin θ⁩",
+    "⁦F=qv/B sin θ⁩",
+    "⁦F=qB sin θ⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦F=qvB sin θ⁩ وبالصيغة المتجهة ⁦F⃗=q(v⃗×B⃗)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "متى تكون القوة المغناطيسية على شحنة متحركة صفراً؟",
+   "options": [
+    "عندما تتحرك عمودياً على المجال",
+    "عندما تتحرك موازية للمجال ⁦θ=0⁩",
+    "عندما تكون الشحنة موجبة",
+    "عندما يكون المجال منتظماً"
+   ],
+   "correct": 1,
+   "explanation": "عند ⁦θ=0⁩ أو ⁦180°⁩ يكون ⁦sin θ=0⁩ فتنعدم القوة، وأقصاها عند ⁦θ=90°⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q005",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "بروتون ⁦q=1.6×10⁻¹⁹C⁩ يتحرك بسرعة ⁦3×10⁶ m/s⁩ عمودياً على مجال ⁦0.5 T⁩. القوة المغناطيسية عليه:",
+   "options": [
+    "⁦4.8×10⁻¹³ N⁩",
+    "⁦2.4×10⁻¹³ N⁩",
+    "⁦1.2×10⁻¹³ N⁩",
+    "⁦2.4×10⁻¹⁹ N⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦F=qvB=(1.6×10⁻¹⁹)(3×10⁶)(0.5)=2.4×10⁻¹³ N⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q006",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "في قاعدة اليد اليسرى للقوة المغناطيسية، الإبهام يشير إلى اتجاه:",
+   "options": [
+    "المجال ⁦B⁩",
+    "السرعة ⁦v⁩",
+    "القوة ⁦F⁩",
+    "التيار المستحث"
+   ],
+   "correct": 2,
+   "explanation": "الإبهام للقوة ⁦F⁩، والسبابة للمجال ⁦B⁩، والوسطى لحركة الشحنة ⁦v⁩، وتُعكس القوة للشحنة السالبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q007",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "العلاقة بين التسلا والجاوس:",
+   "options": [
+    "⁦1 T=10⁻⁴ gauss⁩",
+    "⁦1 T=10⁴ gauss⁩",
+    "⁦1 T=10⁸ gauss⁩",
+    "⁦1 T=10² gauss⁩"
+   ],
+   "correct": 1,
+   "explanation": "وحدة ⁦B⁩ في SI هي التسلا، وفي cgs الجاوس، و ⁦1 T=10⁴ gauss⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q008",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "خطوط القوة والفيض المغناطيسي",
+   "question": "أي العبارات التالية صحيحة عن خطوط القوة المغناطيسية؟",
+   "options": [
+    "خطوط مفتوحة تبدأ من القطب الشمالي وتنتهي عنده",
+    "خطوط مغلقة لا تتقاطع لعدم وجود قطب مغناطيسي منفرد",
+    "تتقاطع عند الأقطاب",
+    "تخرج من القطب الجنوبي خارج المغناطيس"
+   ],
+   "correct": 1,
+   "explanation": "الخطوط تخرج من الشمالي إلى الجنوبي خارج المغناطيس وتعود داخله، فهي مغلقة ولا تتقاطع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q009",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "خطوط القوة والفيض المغناطيسي",
+   "question": "الفيض المغناطيسي عبر سطح مساحته ⁦S⁩ في مجال منتظم ⁦B⁩، و ⁦θ⁩ الزاوية بين العمودي على السطح والمجال:",
+   "options": [
+    "⁦Φ=BS sin θ⁩",
+    "⁦Φ=B/S cos θ⁩",
+    "⁦Φ=BS cos θ⁩",
+    "⁦Φ=BS² cos θ⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦Φ=BS cos θ⁩ ووحدته الويبر ⁦Wb⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q010",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "خطوط القوة والفيض المغناطيسي",
+   "question": "⁦B=0.4 T⁩ و ⁦S=0.05 m²⁩ والعمودي على السطح يصنع ⁦60°⁩ مع المجال. الفيض:",
+   "options": [
+    "⁦0.02 Wb⁩",
+    "⁦0.017 Wb⁩",
+    "⁦0.01 Wb⁩",
+    "⁦0.2 Wb⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦Φ=BS cos 60°=(0.4)(0.05)(0.5)=0.01 Wb⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q011",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "حركة جسيم مشحون في مجال منتظم",
+   "question": "نصف قطر المسار الدائري لجسيم كتلته ⁦m⁩ وشحنته ⁦q⁩ يُقذف بسرعة ⁦v⁩ عمودياً على مجال ⁦B⁩:",
+   "options": [
+    "⁦r=qB/mv⁩",
+    "⁦r=mv²/qB⁩",
+    "⁦r=mv/qB⁩",
+    "⁦r=m/qvB⁩"
+   ],
+   "correct": 2,
+   "explanation": "من ⁦mv²/r=qvB⁩ نحصل على ⁦r=mv/qB⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q012",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "حركة جسيم مشحون في مجال منتظم",
+   "question": "تردد دوران جسيم مشحون في مجال مغناطيسي منتظم:",
+   "options": [
+    "⁦f=qB/(2π m)⁩",
+    "⁦f=(2π m)/qB⁩",
+    "⁦f=mv/(2π qB)⁩",
+    "⁦f=qBv/(2π m)⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦ω=qB/m⁩ و ⁦f=ω/2π=qB/(2π m)⁩، ولا يعتمد على السرعة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q001",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير",
+   "question": "قانون بيوت-سافار:",
+   "options": [
+    "⁦dB⃗=μ₀/4π(I ds⃗·r̂)/r²⁩",
+    "⁦dB⃗=μ₀/4π(I ds)/r⁩",
+    "⁦dB⃗=μ₀I ds⃗ r²⁩",
+    "⁦dB⃗=μ₀/4π(I ds⃗×r̂)/r²⁩"
+   ],
+   "correct": 3,
+   "explanation": "مجال عنصر طوله ⁦ds⃗⁩ في سلك يحمل التيار ⁦I⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q002",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير",
+   "question": "مقدار ⁦dB⁩ في بيوت-سافار:",
+   "options": [
+    "⁦dB=μ₀/4π(I ds cos θ)/r²⁩",
+    "⁦dB=μ₀/4π(I ds sin θ)/r⁩",
+    "⁦dB=μ₀/4π(I ds sin θ)/r²⁩",
+    "⁦dB=μ₀/4πI ds r² sin θ⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦θ⁩ الزاوية بين ⁦ds⃗⁩ و ⁦r̂⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q003",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير",
+   "question": "نفاذية الفراغ المغناطيسية:",
+   "options": [
+    "⁦μ₀=4π×10⁻⁹ Wb/(A·m)⁩",
+    "⁦μ₀=8.85×10⁻¹²⁩",
+    "⁦μ₀=9×10⁹⁩",
+    "⁦μ₀=4π×10⁻⁷ Wb/(A·m)⁩"
+   ],
+   "correct": 3,
+   "explanation": "و ⁦k_m=μ₀/4π=10⁻⁷⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q004",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير",
+   "question": "قانون أمبير:",
+   "options": [
+    "⁦∮B⃗· dA⃗=μ₀I_enclosed⁩",
+    "⁦∮E⃗· dl⃗=μ₀I⁩",
+    "⁦∮B⃗· dl⃗=μ₀I_enclosed⁩",
+    "⁦∮B⃗ dl=I/μ₀⁩"
+   ],
+   "correct": 2,
+   "explanation": "يُستخدم في المسائل عالية التماثل عبر مسار مغلق.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q005",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "القوة بين سلكين",
+   "question": "المجال الناتج عن السلك الثاني عند موقع الأول:",
+   "options": [
+    "⁦B₂=μ₀I₂/(2π a²)⁩",
+    "⁦B₂=μ₀I₂/(2π a)⁩",
+    "⁦B₂=μ₀I₂a/2π⁩",
+    "⁦B₂=μ₀I₁I₂/(2π a)⁩"
+   ],
+   "correct": 1,
+   "explanation": "والقوة على السلك الأول ⁦F₁=I₁lB₂⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q006",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "القوة بين سلكين",
+   "question": "القوة لكل وحدة طول بين سلكين متوازيين:",
+   "options": [
+    "⁦F/l=μ₀I₁I₂/(2π a²)⁩",
+    "⁦F/l=μ₀I₁/(2π a)⁩",
+    "⁦F/l=μ₀I₁I₂a/2π⁩",
+    "⁦F/l=μ₀I₁I₂/(2π a)⁩"
+   ],
+   "correct": 3,
+   "explanation": "تتناسب طردياً مع حاصل ضرب التيارين وعكسياً مع البعد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q007",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "القوة بين سلكين",
+   "question": "تياران في سلكين متوازيين في نفس الاتجاه تنشأ قوة:",
+   "options": [
+    "تجاذب",
+    "تنافر",
+    "صفر",
+    "عزم فقط"
+   ],
+   "correct": 0,
+   "explanation": "وفي اتجاهين متعاكسين تنافر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q008",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "القوة بين سلكين",
+   "question": "تياران متعاكسا الاتجاه في سلكين متوازيين تنشأ قوة:",
+   "options": [
+    "تنافر",
+    "تجاذب",
+    "لا قوة",
+    "عمودية على السلكين فقط"
+   ],
+   "correct": 0,
+   "explanation": "عكس حالة نفس الاتجاه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q009",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "القوة بين سلكين",
+   "question": "تعريف الأمبير: تيار ثابت في سلكين طويلين متوازيين بينهما ⁦1 m⁩ في الفراغ ينشأ بينهما قوة لكل وحدة طول:",
+   "options": [
+    "⁦4π×10⁻⁷ N/m⁩",
+    "⁦1 N/m⁩",
+    "⁦2×10⁻⁷ N/m⁩",
+    "⁦10⁻⁷ N⁩"
+   ],
+   "correct": 2,
+   "explanation": "من ⁦μ₀I₁I₂/(2π a)⁩ مع ⁦I₁=I₂=1 A⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q010",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "قوة لورنتز على شحنة ⁦q⁩ تتحرك بسرعة ⁦v⃗⁩:",
+   "options": [
+    "⁦F⃗=qE⃗+q (v⃗·B⃗)⁩",
+    "⁦F⃗=qv⃗×E⃗⁩",
+    "⁦F⃗=qE⃗+q(v⃗×B⃗)⁩",
+    "⁦F⃗=qB⃗⁩"
+   ],
+   "correct": 2,
+   "explanation": "محصلة القوة الكهربائية والمغناطيسية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q011",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "في مرشح السرعة تمر الجسيمات دون انحراف عندما:",
+   "options": [
+    "⁦qE>qvB⁩",
+    "⁦qE=qvB⁩",
+    "⁦qE<qvB⁩",
+    "⁦E=B⁩"
+   ],
+   "correct": 1,
+   "explanation": "تتساوى القوتان في المقدار وتتعاكسان في الاتجاه.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q012",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "السرعة التي تمر بها الجسيمات دون انحراف في مرشح السرعة:",
+   "options": [
+    "⁦v=B/E⁩",
+    "⁦v=EB⁩",
+    "⁦v=E/B²⁩",
+    "⁦v=E/B⁩"
+   ],
+   "correct": 3,
+   "explanation": "من ⁦qE=qvB⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q013",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "في مرشح السرعة يكون المجالان:",
+   "options": [
+    "متعامدين",
+    "متوازيين",
+    "متعاكسين على نفس الخط",
+    "أحدهما صفر"
+   ],
+   "correct": 0,
+   "explanation": "المجال الكهربائي والمغناطيسي متعامدان.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q014",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "نصف قطر مسار الأيون في مطياف الكتلة:",
+   "options": [
+    "⁦r=qB₀/mv⁩",
+    "⁦r=mvB₀/q⁩",
+    "⁦r=mv/qB₀⁩",
+    "⁦r=m/qvB₀⁩"
+   ],
+   "correct": 2,
+   "explanation": "لأن القوة المغناطيسية هي قوة الجذب المركزي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q015",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "نسبة الكتلة إلى الشحنة في مطياف الكتلة:",
+   "options": [
+    "⁦m/q=rB₀B/E⁩",
+    "⁦m/q=rE/B₀B⁩",
+    "⁦m/q=B₀B/rE⁩",
+    "⁦m/q=rB₀E/B⁩"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض ⁦v=E/B⁩ في ⁦m/q=rB₀/v⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q016",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "لورنتز والمرشح والمطياف",
+   "question": "إذا زاد ⁦B₀⁩ مع ثبات ⁦m,v,q⁩ فإن نصف القطر ⁦r⁩:",
+   "options": [
+    "يزداد",
+    "يبقى ثابتاً",
+    "يقل",
+    "يتضاعف"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦r∝1/B₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q001",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "قانون فاراداي للحث لملف عدد لفاته ⁦N⁩:",
+   "options": [
+    "⁦ε=−NdΦ_m/dt⁩",
+    "⁦ε=−1/NdΦ_m/dt⁩",
+    "⁦ε=−NΦ_m⁩",
+    "⁦ε=−NdI/dt⁩"
+   ],
+   "correct": 0,
+   "explanation": "القوة الدافعة المستحثة تساوي سالب عدد اللفات مضروباً في معدل تغير الفيض.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q002",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "ملف ⁦100⁩ لفة يتغير الفيض خلاله من ⁦0.05 Wb⁩ إلى ⁦0.01 Wb⁩ في ⁦0.2 s⁩. مقدار القوة الدافعة المستحثة:",
+   "options": [
+    "⁦2 V⁩",
+    "⁦20 V⁩",
+    "⁦0.8 V⁩",
+    "⁦200 V⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦|ε|=N(|ΔΦ|)/Δt=100×0.04/0.2=20 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q003",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "ينص قانون لنز على أن اتجاه التيار المستحث:",
+   "options": [
+    "يكون بنفس اتجاه الفيض دائماً",
+    "يعاكس التغير في الفيض الذي أنشأه",
+    "لا يعتمد على تغير الفيض",
+    "يكون عمودياً على المجال الكهربائي"
+   ],
+   "correct": 1,
+   "explanation": "التيار المستحث يعاكس التغير في الفيض المسبب له، وهذا معنى الإشارة السالبة في قانون فاراداي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q004",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "أي مما يلي لا يولّد قوة دافعة مستحثة في حلقة؟",
+   "options": [
+    "تغيير شدة المجال ⁦B⁩",
+    "تغيير مساحة الحلقة",
+    "تغيير الزاوية بين العمودي والمجال",
+    "فيض كبير ثابت لا يتغير مع الزمن"
+   ],
+   "correct": 3,
+   "explanation": "القوة المستحثة تعتمد على معدل تغير الفيض، فالفيض الثابت لا يولّد قوة دافعة مهما كبر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q005",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "المجال الكهربائي المستحث",
+   "question": "الصورة العامة لقانون فاراداي بدلالة المجال الكهربائي المستحث:",
+   "options": [
+    "⁦∮E⃗· ds⃗=−dΦ_m/dt⁩",
+    "⁦∮B⃗· ds⃗=μ₀I⁩",
+    "⁦∮E⃗· dA⃗=q/ε₀⁩",
+    "⁦∮E⃗· ds⃗=0⁩"
+   ],
+   "correct": 0,
+   "explanation": "تغير الفيض يولّد مجالاً كهربائياً مستحثاً تكامله على مسار مغلق يساوي ⁦−dΦ_m/dt⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q006",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "المجال الكهربائي المستحث",
+   "question": "حلقة نصف قطرها ⁦0.1 m⁩ في مجال يتغير بمعدل ⁦0.4 T/s⁩. المجال الكهربائي المستحث على الحلقة:",
+   "options": [
+    "⁦0.04 V/m⁩",
+    "⁦0.02 V/m⁩",
+    "⁦0.2 V/m⁩",
+    "⁦0.0126 V/m⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦E=r/2dB/dt=0.1/2×0.4=0.02 V/m⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q007",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "القوة الدافعة المستحثة ذاتياً في ملف معامل حثه ⁦L⁩:",
+   "options": [
+    "⁦ε=−LI⁩",
+    "⁦ε=−LdI/dt⁩",
+    "⁦ε=−1/LdI/dt⁩",
+    "⁦ε=−L/2I²⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦ε=−LdI/dt⁩: تعاكس تغير التيار في الدائرة نفسها.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q008",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "وحدة معامل الحث الذاتي (الهنري) تساوي:",
+   "options": [
+    "⁦V·A/s⁩",
+    "⁦V·s/A⁩",
+    "⁦A·s/V⁩",
+    "⁦Wb·A⁩"
+   ],
+   "correct": 1,
+   "explanation": "من ⁦ε=LdI/dt⁩: ⁦1 H=1 V·s/A⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q009",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "معامل الحث الذاتي لملف لولبي طويل (⁦n=N/ℓ⁩):",
+   "options": [
+    "⁦L=μ₀nAℓ⁩",
+    "⁦L=μ₀n²Aℓ⁩",
+    "⁦L=(μ₀N A)/ℓ⁩",
+    "⁦L=μ₀n²I⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦L=μ₀N²A/ℓ=μ₀n²Aℓ⁩ ويعتمد على الأبعاد الهندسية فقط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q010",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "ملف ⁦L=0.2 H⁩ يتغير تياره بمعدل ⁦50 A/s⁩. مقدار القوة الدافعة المستحثة ذاتياً:",
+   "options": [
+    "⁦250 V⁩",
+    "⁦0.004 V⁩",
+    "⁦10 V⁩",
+    "⁦5 V⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦|ε|=LdI/dt=0.2×50=10 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q011",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الطاقة المغناطيسية والحث المتبادل",
+   "question": "الطاقة المخزنة في ملف ⁦L=0.5 H⁩ يمر فيه تيار ⁦4 A⁩:",
+   "options": [
+    "⁦1 J⁩",
+    "⁦2 J⁩",
+    "⁦4 J⁩",
+    "⁦8 J⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦U_m=1/2LI²=1/2(0.5)(16)=4 J⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q012",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الطاقة المغناطيسية والحث المتبادل",
+   "question": "القوة الدافعة المستحثة في ملف ثانٍ بسبب تغير التيار ⁦I₁⁩ في ملف أول مجاور:",
+   "options": [
+    "⁦ε₂=−MdI₁/dt⁩",
+    "⁦ε₂=−LdI₂/dt⁩",
+    "⁦ε₂=−MI₁⁩",
+    "⁦ε₂=−M/N₂dI₁/dt⁩"
+   ],
+   "correct": 0,
+   "explanation": "الحث المتبادل: ⁦ε₂=−M₂₁dI₁/dt⁩ و ⁦M₁₂=M₂₁=M⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q001",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات AC",
+   "question": "فرق جهد المصدر اللحظي:",
+   "options": [
+    "⁦v=V_m sin (ω t)⁩",
+    "⁦v=V_m cos ω⁩",
+    "⁦v=V_m ω t⁩",
+    "⁦v=V_m/( sin ω t)⁩"
+   ],
+   "correct": 0,
+   "explanation": "حيث ⁦V_m⁩ القيمة العظمى.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q002",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات AC",
+   "question": "التردد الزاوي:",
+   "options": [
+    "⁦ω=2π f=2π/T⁩",
+    "⁦ω=f/2π⁩",
+    "⁦ω=π f⁩",
+    "⁦ω=T/2π⁩"
+   ],
+   "correct": 0,
+   "explanation": "وحدته rad/s.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q003",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات AC",
+   "question": "القيمة الفعالة للتيار:",
+   "options": [
+    "⁦I_rms=I_m/√2≈0.707 I_m⁩",
+    "⁦I_rms=√2 I_m⁩",
+    "⁦I_rms=I_m/√3≈0.577 I_m⁩",
+    "⁦I_rms=I_m⁩"
+   ],
+   "correct": 0,
+   "explanation": "وكذلك ⁦V_rms=V_m/√2⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q004",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات AC",
+   "question": "القدرة المتوسطة:",
+   "options": [
+    "⁦Pₐᵥ=I_mR⁩",
+    "⁦Pₐᵥ=I_rms/R⁩",
+    "⁦Pₐᵥ=I_rms²R⁩",
+    "⁦Pₐᵥ=I_m²R⁩"
+   ],
+   "correct": 2,
+   "explanation": "باستخدام القيمة الفعالة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q005",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "في دائرة تحتوي مقاومة فقط، العلاقة بين الجهد والتيار:",
+   "options": [
+    "التيار يتأخر ⁦90°⁩",
+    "التيار يتقدم ⁦90°⁩",
+    "متفقان في الطور (⁦φ=0⁩)",
+    "الجهد يتأخر ⁦180°⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦I_m=V_m/R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q006",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "في دائرة تحتوي ملفاً حثياً فقط:",
+   "options": [
+    "التيار يتأخر عن الجهد بزاوية ⁦90°⁩",
+    "التيار يتقدم على الجهد بزاوية ⁦90°⁩",
+    "متفقان في الطور",
+    "لا علاقة"
+   ],
+   "correct": 0,
+   "explanation": "⁦X_L=ω L⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q007",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "في دائرة تحتوي مكثفاً فقط:",
+   "options": [
+    "التيار يتأخر",
+    "متفقان في الطور",
+    "لا علاقة",
+    "التيار يتقدم على الجهد بزاوية ⁦90°⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦X_C=1/(ω C)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q008",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "المفاعلة الحثية:",
+   "options": [
+    "⁦X_L=1/(ω L)⁩",
+    "⁦X_L=L/ω⁩",
+    "⁦X_L=2π L/f⁩",
+    "⁦X_L=ω L=2π fL⁩"
+   ],
+   "correct": 3,
+   "explanation": "وتزداد بزيادة التردد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q009",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "المفاعلة السعوية:",
+   "options": [
+    "⁦X_C=ω C⁩",
+    "⁦X_C=ω/C⁩",
+    "⁦X_C=1/(ω C)=1/(2π fC)⁩",
+    "⁦X_C=2π fC⁩"
+   ],
+   "correct": 2,
+   "explanation": "وتقل بزيادة التردد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q010",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "العناصر",
+   "question": "عند زيادة التردد:",
+   "options": [
+    "تقل ⁦X_L⁩ وتزداد ⁦X_C⁩",
+    "تزدادان معاً",
+    "تزداد ⁦X_L⁩ وتقل ⁦X_C⁩",
+    "تقلان معاً"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦X_L∝ f⁩ و ⁦X_C∝1/f⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q011",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "دائرة RLC",
+   "question": "المعاوقة الكلية لدائرة RLC على التوالي:",
+   "options": [
+    "⁦Z=R+X_L+X_C⁩",
+    "⁦Z=√(R²+X_L²+X_C²)⁩",
+    "⁦Z=√(R²+(X_L−X_C)²)⁩",
+    "⁦Z=√(R²−(X_L−X_C)²)⁩"
+   ],
+   "correct": 2,
+   "explanation": "ويكون ⁦V_m=I_mZ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q012",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "دائرة RLC",
+   "question": "زاوية الطور في دائرة RLC:",
+   "options": [
+    "⁦ tan φ=R/(X_L−X_C)⁩",
+    "⁦ sin φ=R/Z⁩",
+    "⁦ tan φ=(X_L−X_C)/R⁩",
+    "⁦ tan φ=(X_C−X_L)/R⁩"
+   ],
+   "correct": 2,
+   "explanation": "وتحدد إشارتها طبيعة الدائرة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q013",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "دائرة RLC",
+   "question": "إذا كان ⁦X_L>X_C⁩ فإن الدائرة:",
+   "options": [
+    "سعوية ويتقدم التيار على الجهد (⁦φ<0⁩)",
+    "حثية ويتأخر التيار عن الجهد (⁦φ>0⁩)",
+    "في رنين",
+    "مقاومة فقط"
+   ],
+   "correct": 1,
+   "explanation": "ترددات عالية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q014",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "دائرة RLC",
+   "question": "إذا كان ⁦X_L<X_C⁩ فإن الدائرة:",
+   "options": [
+    "حثية",
+    "سعوية ويتقدم التيار على الجهد (⁦φ<0⁩)",
+    "في رنين",
+    "لا تتأثر"
+   ],
+   "correct": 1,
+   "explanation": "ترددات منخفضة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q015",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "دائرة RLC",
+   "question": "القيمة العظمى للتيار في RLC:",
+   "options": [
+    "⁦I_m=V_m/R⁩",
+    "⁦I_m=V_m/(√(R²+(X_L−X_C)²))⁩",
+    "⁦I_m=V_m/(√(R²+(X_L+X_C)²))⁩",
+    "⁦I_m=V_mZ⁩"
+   ],
+   "correct": 1,
+   "explanation": "قانون أوم العام.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q016",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "يحدث الرنين الكهربائي عندما:",
+   "options": [
+    "⁦X_L=R⁩",
+    "⁦X_C=R⁩",
+    "⁦X_L=X_C⁩",
+    "⁦Z=0⁩"
+   ],
+   "correct": 2,
+   "explanation": "فتصبح المعاوقة أقل ما يمكن.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q017",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "عند الرنين تكون المعاوقة والتيار:",
+   "options": [
+    "⁦Z⁩ تكون أكبر ما يمكن والتيار أقل ما يمكن",
+    "⁦Z=R⁩ أقل ما يمكن والتيار أكبر ما يمكن",
+    "⁦Z=0⁩",
+    "التيار صفر"
+   ],
+   "correct": 1,
+   "explanation": "⁦I_rms=V_rms/R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q018",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "تردد الرنين الزاوي:",
+   "options": [
+    "⁦ω₀=√LC⁩",
+    "⁦ω₀=1/LC⁩",
+    "⁦ω₀=2π√LC⁩",
+    "⁦ω₀=1/√LC⁩"
+   ],
+   "correct": 3,
+   "explanation": "من ⁦ω₀L=1/ω₀C⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q019",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "تردد الرنين:",
+   "options": [
+    "⁦f₀=1/√LC⁩",
+    "⁦f₀=2π√LC⁩",
+    "⁦f₀=2π/√LC⁩",
+    "⁦f₀=1/2π√LC⁩"
+   ],
+   "correct": 3,
+   "explanation": "ويساوي ⁦ω₀/2π⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q020",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "مرشح الترددات العالية تؤخذ إشارة الخرج فيه من طرفي:",
+   "options": [
+    "المكثف ⁦C⁩",
+    "المقاومة ⁦R⁩",
+    "الملف ⁦L⁩",
+    "المصدر"
+   ],
+   "correct": 1,
+   "explanation": "⁦Vₒᵤₜ/Vᵢₙ=R/(√(R²+(1/ω C)²))⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q021",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "مرشح الترددات المنخفضة تؤخذ إشارة الخرج فيه من طرفي:",
+   "options": [
+    "المقاومة ⁦R⁩",
+    "المكثف ⁦C⁩",
+    "الملف ⁦L⁩",
+    "المصدر"
+   ],
+   "correct": 1,
+   "explanation": "ويمرر الترددات المنخفضة ويحجب العالية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q022",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "نسبة الجهدين في المحول المثالي:",
+   "options": [
+    "⁦V₂/V₁=N₁/N₂⁩",
+    "⁦V₂/V₁=N₂/N₁⁩",
+    "⁦V₁V₂=N₁N₂⁩",
+    "⁦V₂−V₁=N₂−N₁⁩"
+   ],
+   "correct": 1,
+   "explanation": "مع ثبات القدرة ⁦I₁V₁=I₂V₂⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q023",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "المحول الرافع للجهد (Step-up) تكون فيه:",
+   "options": [
+    "⁦N₂<N₁⁩",
+    "⁦N₂=N₁⁩",
+    "⁦I₂>I₁⁩ دائماً",
+    "⁦N₂>N₁⁩"
+   ],
+   "correct": 3,
+   "explanation": "أما الخافض فـ ⁦N₂<N₁⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q024",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "في المحول المثالي إذا ارتفع الجهد فإن التيار:",
+   "options": [
+    "يزداد",
+    "يبقى ثابتاً",
+    "يقل",
+    "ينعدم"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦I₁V₁=I₂V₂⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "ما الصيغة الرياضية لتعريف المجال الكهربائي ⁦E⃗⁩ عند نقطة P بدلالة القوة ⁦F⃗⁩ على شحنة الاختبار ⁦q₀⁩؟",
+   "options": [
+    "⁦E⃗=F⃗·q₀⁩",
+    "⁦E⃗=q₀/F⃗⁩",
+    "⁦E⃗=F⃗/q₀²⁩",
+    "⁦E⃗=F⃗/q₀⁩"
+   ],
+   "correct": 3,
+   "explanation": "المجال الكهربائي هو القوة المؤثرة على وحدة الشحنة الموجبة: ⁦E⃗=F⃗/q₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "ما وحدة قياس المجال الكهربائي؟",
+   "options": [
+    "نيوتن·كولوم",
+    "كولوم/نيوتن",
+    "جول/كولوم (J/C)",
+    "نيوتن/كولوم (N/C)"
+   ],
+   "correct": 3,
+   "explanation": "لأن ⁦E=F/q₀⁩ فوحدته نيوتن/كولوم. أما جول/كولوم فهي وحدة الجهد (فولت).",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "وفق تعريف الدرس، أي شحنة تُوضع عند النقطة لتعريف المجال؟",
+   "options": [
+    "شحنة اختبار سالبة وكبيرة",
+    "شحنة اختبار موجبة وصغيرة",
+    "شحنة موجبة كبيرة جداً",
+    "جسم متعادل"
+   ],
+   "correct": 1,
+   "explanation": "يعرّف الدرس المجال بوضع شحنة اختبار موجبة صغيرة (⁦q₀>0⁩) عند النقطة P وقياس القوة المؤثرة عليها.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "يشبه المجال الكهربائي مجال الجاذبية (⁦F⃗=mg⃗⁩). ما الكمية التي تناظر الشحنة q؟",
+   "options": [
+    "التسارع g",
+    "الكتلة m",
+    "القوة F",
+    "المسافة r"
+   ],
+   "correct": 1,
+   "explanation": "في التشبيه المذكور في الدرس تناظر الشحنة الكهربائية q الكتلة m.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "ما اتجاه المجال الكهربائي لشحنة نقطية سالبة (⁦q<0⁩)؟",
+   "options": [
+    "خارجاً من الشحنة",
+    "مماساً لدائرة حول الشحنة",
+    "عمودياً على الخط الواصل إلى النقطة",
+    "داخلاً نحو الشحنة"
+   ],
+   "correct": 3,
+   "explanation": "اتجاه المجال خارجاً من الشحنة الموجبة وداخلاً نحو الشحنة السالبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "شدة المجال لشحنة نقطية ⁦q=2 μC⁩ عند نقطة تبعد ⁦0.3 m⁩ تساوي تقريباً (⁦kₑ=9×10⁹⁩):",
+   "options": [
+    "⁦2×10⁵ N/C⁩",
+    "⁦6×10⁴ N/C⁩",
+    "⁦1.8×10⁴ N/C⁩",
+    "⁦6×10⁵ N/C⁩"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦E=(kₑ q)/r²=(9×10⁹×2×10^(−6))/((0.3)²)=2×10⁵ N/C⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "تعريف المجال والشحنة النقطية",
+   "question": "إذا تضاعفت المسافة عن شحنة نقطية إلى مثليها فإن شدة مجالها:",
+   "options": [
+    "تقل إلى النصف",
+    "تتضاعف",
+    "تقل إلى الربع",
+    "تتضاعف أربع مرات"
+   ],
+   "correct": 2,
+   "explanation": "لأن ⁦E∝1/r²⁩ فتصبح ⁦1/4⁩ من قيمتها.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "كيف يُحسب المجال الكهربائي المحصل لعدة شحنات نقطية؟",
+   "options": [
+    "بجمع مقاديرها جمعاً عددياً فقط",
+    "بجمع مجالاتها جمعاً اتجاهياً بتحليل المركبات",
+    "بضرب مقاديرها",
+    "بأخذ أكبر مجال منها فقط"
+   ],
+   "correct": 1,
+   "explanation": "مبدأ التراكب: ⁦E⃗=ΣE⃗ᵢ⁩ ويتم الجمع اتجاهياً بتحليل المركبات ⁦Eₓ⁩ و ⁦E_y⁩ ثم حساب المحصلة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "إذا عُلمت المركبتان ⁦Eₓ⁩ و ⁦E_y⁩ للمجال، فإن مقدار المحصلة يساوي:",
+   "options": [
+    "⁦E=√(Eₓ²+E_y²)⁩",
+    "⁦E=Eₓ+E_y⁩",
+    "⁦E=Eₓ·E_y⁩",
+    "⁦E=√(Eₓ²−E_y²)⁩"
+   ],
+   "correct": 0,
+   "explanation": "المحصلة ⁦E=√(Eₓ²+E_y²)⁩ والزاوية من ⁦tanθ=E_y/Eₓ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "من أين تبدأ خطوط المجال الكهربائي وأين تنتهي؟",
+   "options": [
+    "تبدأ من الشحنة السالبة وتنتهي عند الموجبة",
+    "تكون حلقات مغلقة دائماً",
+    "تبدأ من الشحنة الموجبة وتنتهي عند الشحنة السالبة أو في اللانهاية",
+    "تبدأ وتنتهي عند الشحنة نفسها"
+   ],
+   "correct": 2,
+   "explanation": "خطوط المجال خطوط وهمية تبدأ من الشحنة الموجبة وتنتهي عند السالبة (أو في اللانهاية).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q011",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "لماذا لا يمكن أن تتقاطع خطوط المجال الكهربائي؟",
+   "options": [
+    "لأن الخطوط تتنافر دائماً",
+    "لأن شدة المجال تنعدم عند التقاطع",
+    "لأن التقاطع يعني وجود اتجاهين للمجال عند نقطة واحدة",
+    "لأن الشحنات متساوية دائماً"
+   ],
+   "correct": 2,
+   "explanation": "مماس خط المجال يحدد اتجاه المجال عند النقطة، والتقاطع يعني اتجاهين عند نقطة واحدة وهذا مستحيل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q012",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "تتناسب شدة المجال الكهربائي طردياً مع:",
+   "options": [
+    "كثافة الخطوط (عدد الخطوط لوحدة المساحة العمودية)",
+    "طول خطوط المجال",
+    "عدد الشحنات الخارجية فقط",
+    "انحناء الخطوط فقط"
+   ],
+   "correct": 0,
+   "explanation": "من خصائص خطوط المجال أن شدة المجال تتناسب طردياً مع كثافتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q013",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "في المثال المحلول، الشحنة ⁦q₁=+2 μC⁩ على يسار النقطة P. ما اتجاه ⁦E⃗₁⁩ عند P؟",
+   "options": [
+    "نحو اليمين (⁦+x⁩)",
+    "نحو اليسار (⁦−x⁩)",
+    "نحو الأعلى (⁦+y⁩)",
+    "نحو الأسفل (⁦−y⁩)"
+   ],
+   "correct": 0,
+   "explanation": "المجال لشحنة موجبة يتجه بعيداً عنها، وهي على اليسار فيتجه المجال نحو اليمين (⁦+x⁩).",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q014",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "المجال الكهربائي",
+   "topic": "التراكب وخطوط المجال والمثال",
+   "question": "إذا كان ⁦Eₓ=−3.6×10⁵⁩ و ⁦E_y=+2.88×10⁵ N/C⁩ فإن مقدار المجال المحصل تقريباً:",
+   "options": [
+    "⁦6.48×10⁵ N/C⁩",
+    "⁦4.61×10⁵ N/C⁩",
+    "⁦7.2×10⁴ N/C⁩",
+    "⁦3.6×10⁵ N/C⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦E=√((3.6×10⁵)²+(2.88×10⁵)²)≈4.61×10⁵ N/C⁩، وهي نتيجة المثال المحلول.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "ما مقدار عزم ثنائي القطب ⁦p⁩ لشحنتين ⁦+q⁩ و ⁦−q⁩ تفصلهما مسافة ⁦2a⁩؟",
+   "options": [
+    "⁦p=2qa⁩",
+    "⁦p=qa⁩",
+    "⁦p=2q/a⁩",
+    "⁦p=q/2a⁩"
+   ],
+   "correct": 0,
+   "explanation": "عزم ثنائي القطب كمية متجهة مقدارها ⁦p=2qa⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "ما اتجاه متجه عزم ثنائي القطب ⁦p⃗⁩؟",
+   "options": [
+    "من الشحنة الموجبة إلى الشحنة السالبة",
+    "من الشحنة السالبة إلى الشحنة الموجبة",
+    "عمودي على الخط الواصل بين الشحنتين",
+    "لا اتجاه له لأنه كمية قياسية"
+   ],
+   "correct": 1,
+   "explanation": "اتجاه العزم من ⁦−q⁩ إلى ⁦+q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "عند نقطة على العمود المنصف لمحور ثنائي القطب، ماذا يحدث لمركبات المجال الناتج عن الشحنتين وفق الدرس؟",
+   "options": [
+    "تلغي المركبتان الموازيتان للمحور بعضهما",
+    "تلغي المركبتان العموديتان بعضهما وتُجمع المركبتان الموازيتان للمحور",
+    "تُجمع جميع المركبات",
+    "تنعدم جميع المركبات"
+   ],
+   "correct": 1,
+   "explanation": "كما في الدرس: ⁦E=2E₁cosθ=1/4πε₀2qa/((r²+a²)^(3/2))⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "لنقطة على العمود المنصف على بعد كبير (⁦r≫a⁩) يصبح المجال ⁦E=1/4πε₀×(?)⁩ حيث (?) تساوي:",
+   "options": [
+    "⁦2p/r³⁩",
+    "⁦p/r³⁩",
+    "⁦p/r²⁩",
+    "⁦2p/r²⁩"
+   ],
+   "correct": 1,
+   "explanation": "نهمل ⁦a²⁩ أمام ⁦r²⁩ فيصبح ⁦E=1/4πε₀2qa/r³=1/4πε₀p/r³⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "لنقطة على امتداد محور ثنائي القطب على بعد كبير (⁦r≫a⁩) يصبح المجال ⁦E=1/4πε₀×(?)⁩ حيث (?) تساوي:",
+   "options": [
+    "⁦p/r³⁩",
+    "⁦2p/r²⁩",
+    "⁦2p/r³⁩",
+    "⁦p/r²⁩"
+   ],
+   "correct": 2,
+   "explanation": "على امتداد المحور ⁦E=1/4πε₀4aq/r³=1/4πε₀2p/r³⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "عند البعد الكبير نفسه r، ما نسبة المجال على امتداد المحور إلى المجال على العمود المنصف؟",
+   "options": [
+    "2",
+    "1",
+    "⁦1/2⁩",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "المجال المحوري ⁦2p/r³⁩ والمجال على العمود المنصف ⁦p/r³⁩ (كلاهما مضروب في ⁦1/4πε₀⁩)، فالنسبة 2.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "ما قيمة المجال الكهربائي في مركز حلقة مشحونة بانتظام (⁦y=0⁩)؟",
+   "options": [
+    "⁦1/4πε₀q/a²⁩",
+    "⁦1/4πε₀q/a⁩",
+    "صفر",
+    "أكبر قيمة للمجال على المحور"
+   ],
+   "correct": 2,
+   "explanation": "ينعدم المجال في المركز (⁦E=0⁩)، وهو حالة خاصة من ⁦E=1/4πε₀qy/((a²+y²)^(3/2))⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "ثنائي القطب والحلقة المشحونة",
+   "question": "عند نقطة على محور الحلقة تبعد مسافة كبيرة جداً (⁦y≫a⁩) يؤول المجال إلى:",
+   "options": [
+    "صفر",
+    "⁦1/4πε₀q/y³⁩",
+    "مجال شحنة نقطية ⁦1/4πε₀q/y²⁩",
+    "مجال ثنائي قطب"
+   ],
+   "correct": 2,
+   "explanation": "عن بعد كبير يصبح ⁦(a²+y²)^(3/2)≈y³⁩ فيؤول المجال إلى ⁦1/4πε₀q/y²⁩ أي مجال شحنة نقطية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "ما المقصود بفيض (تدفق) المجال الكهربائي عبر سطح؟",
+   "options": [
+    "شدة المجال عند مركز السطح فقط",
+    "مساحة السطح مضروبة في الشحنة",
+    "العدد الكلي لخطوط المجال التي تخترق السطح باتجاه عمودي عليه",
+    "الشغل المبذول لتحريك شحنة عبر السطح"
+   ],
+   "correct": 2,
+   "explanation": "هذا هو تعريف الفيض ⁦Φ_E⁩ في الدرس.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "في العلاقة ⁦Φ_E=EScosθ⁩ ما معنى θ؟",
+   "options": [
+    "الزاوية بين متجه المجال ⁦E⃗⁩ ومتجه العمودي على السطح ⁦S⃗⁩",
+    "الزاوية بين المجال والسطح نفسه",
+    "الزاوية بين الشحنة والسطح",
+    "زاوية ميل خطوط المجال عن الأفق"
+   ],
+   "correct": 0,
+   "explanation": "θ هي الزاوية بين متجه المجال ومتجه العمودي على السطح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q011",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "إذا كان المجال عمودياً على السطح (⁦θ=0°⁩) فإن الفيض:",
+   "options": [
+    "⁦Φ_E=0⁩",
+    "⁦Φ_E=1/2ES⁩",
+    "⁦Φ_E=ES⁩ وهو أكبر ما يمكن",
+    "⁦Φ_E=−ES⁩"
+   ],
+   "correct": 2,
+   "explanation": "عند ⁦θ=0°⁩ يكون ⁦cosθ=1⁩ فيكون الفيض أكبر ما يمكن.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q012",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "إذا كان المجال موازياً للسطح (⁦θ=90°⁩) فإن الفيض:",
+   "options": [
+    "⁦Φ_E=ES⁩",
+    "⁦Φ_E=1/2ES⁩",
+    "⁦Φ_E=0⁩",
+    "⁦Φ_E=−ES⁩"
+   ],
+   "correct": 2,
+   "explanation": "عند ⁦θ=90°⁩ يكون ⁦cosθ=0⁩ فينعدم الفيض.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q013",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "عندما يصنع المجال زاوية ⁦θ=60°⁩ مع العمودي على السطح يكون الفيض:",
+   "options": [
+    "⁦1/2ES⁩",
+    "⁦ES⁩",
+    "⁦√3/2ES⁩",
+    "صفراً"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦Φ_E=EScos60°=1/2ES⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q014",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "عند مجال غير منتظم أو سطح غير مستوٍ يُحسب الفيض من العلاقة:",
+   "options": [
+    "⁦Φ_E=E·S⁩ فقط",
+    "⁦Φ_E=∫E⃗·dS⃗⁩",
+    "⁦Φ_E=E/S⁩",
+    "⁦Φ_E=∫E dS sinθ⁩"
+   ],
+   "correct": 1,
+   "explanation": "في الحالة العامة ⁦Φ_E=∫E⃗·dS⃗=∫E dScosθ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q015",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "الفيض عبر سطح كروي يحيط بشحنة نقطية q في مركزه يساوي:",
+   "options": [
+    "⁦q/(4πε₀ r²)⁩",
+    "⁦q·ε₀⁩",
+    "⁦q/ε₀⁩",
+    "صفراً"
+   ],
+   "correct": 2,
+   "explanation": "بالتعويض في القانون: ⁦Φ_E=1/4πε₀q/r²×4πr²=q/ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q016",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "تطبيقات المجال الكهربائي والتدفق",
+   "topic": "فيض المجال الكهربائي",
+   "question": "إذا تضاعف نصف قطر السطح الكروي المحيط بالشحنة فإن الفيض:",
+   "options": [
+    "يتضاعف",
+    "ينقص إلى النصف",
+    "يزداد أربع مرات",
+    "لا يتغير"
+   ],
+   "correct": 3,
+   "explanation": "الفيض ⁦q/ε₀⁩ لا يعتمد على نصف قطر الكرة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "ما نص قانون غاوس بالرموز؟",
+   "options": [
+    "⁦∮E⃗·dA⃗=qᵢₙ·ε₀⁩",
+    "⁦∮E⃗·dA⃗=ε₀/qᵢₙ⁩",
+    "⁦∮E⃗·dA⃗=qᵢₙ/ε₀²⁩",
+    "⁦∮E⃗·dA⃗=qᵢₙ/ε₀⁩"
+   ],
+   "correct": 3,
+   "explanation": "صافي الفيض عبر سطح مغلق يساوي الشحنة المحتواة داخله مقسومة على سماحية الفراغ.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "ما اتجاه العمودي ⁦dA⃗⁩ على السطح المغلق؟",
+   "options": [
+    "دائماً نحو الداخل",
+    "مماس للسطح",
+    "دائماً نحو الخارج",
+    "يتغير بحسب إشارة الشحنة"
+   ],
+   "correct": 2,
+   "explanation": "اتجاه العمودي على السطح المغلق يكون دائماً نحو الخارج.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "إذا كانت الزاوية ⁦θ<90°⁩ بين المجال والعمودي على السطح فإن الفيض:",
+   "options": [
+    "سالب",
+    "صفر",
+    "لا يمكن تحديده",
+    "موجب"
+   ],
+   "correct": 3,
+   "explanation": "إذا كانت ⁦θ<90°⁩ فالفيض موجب، وإذا كانت ⁦θ>90°⁩ فالفيض سالب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "إذا كانت الشحنة خارج السطح المغلق فإن صافي الفيض عبره:",
+   "options": [
+    "يساوي ⁦q/ε₀⁩",
+    "سالب دائماً",
+    "موجب دائماً",
+    "يساوي صفراً"
+   ],
+   "correct": 3,
+   "explanation": "الشحنة خارج السطح تعني ⁦qᵢₙ=0⁩ فيكون صافي الفيض ⁦Φ_c=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "ما الذي يعتمد عليه الفيض الكلي عبر سطح مغلق؟",
+   "options": [
+    "شكل السطح",
+    "مساحة السطح",
+    "موقع الشحنات الخارجية",
+    "الشحنة المحتواة داخل السطح فقط"
+   ],
+   "correct": 3,
+   "explanation": "الفيض لا يتأثر بشكل السطح أو مساحته، وإنما بالشحنة المحتواة داخله.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "المجال داخل كرة عازلة مشحونة بانتظام (نصف قطرها a وشحنتها Q) عند ⁦r<a⁩ هو:",
+   "options": [
+    "⁦E=kₑQ/r²⁩",
+    "⁦E=kₑQ/a³r⁩",
+    "⁦E=0⁩",
+    "⁦E=kₑQ/a²⁩"
+   ],
+   "correct": 1,
+   "explanation": "داخل الكرة العازلة يزداد المجال خطياً مع r (⁦E=kₑQ/a³r=ρ/3ε₀r⁩) وينعدم عند المركز.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "ما المجال داخل قشرة كروية رقيقة مشحونة (⁦r<R⁩)؟",
+   "options": [
+    "⁦kₑQ/R²⁩",
+    "صفر لأن الشحنة المحتواة داخل سطح غاوس تساوي صفراً",
+    "⁦kₑQ/r²⁩",
+    "يتزايد خطياً مع r"
+   ],
+   "correct": 1,
+   "explanation": "الشحنة موزعة على السطح فقط، فداخل القشرة ⁦qᵢₙ=0⁩ و ⁦E=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "قانون غاوس وتطبيقاته",
+   "question": "المجال خارج سلك لا نهائي الطول كثافته الخطية λ على مسافة r منه:",
+   "options": [
+    "⁦λ/(4πε₀ r²)⁩",
+    "⁦λ/(2πε₀ r)⁩",
+    "⁦λ/(2πε₀ r²)⁩",
+    "⁦σ/2ε₀⁩"
+   ],
+   "correct": 1,
+   "explanation": "للسلك اللانهائي (سطح غاوس أسطواني) ⁦E=λ/(2πε₀ r)=2kₑλ/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "ما المجال الكهربائي داخل موصل في حالة الاتزان الكهروستاتيكي؟",
+   "options": [
+    "صفر",
+    "⁦σ/ε₀⁩",
+    "⁦σ/2ε₀⁩",
+    "يساوي المجال الخارجي"
+   ],
+   "correct": 0,
+   "explanation": "تتولد شحنات مستحثة على السطح تعاكس المجال الخارجي وتلغيه بالداخل فيكون ⁦E=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "أين تستقر الشحنات الزائدة على موصل معزول؟",
+   "options": [
+    "على السطح الخارجي فقط",
+    "داخل الموصل بانتظام",
+    "عند المركز",
+    "على السطحين الداخلي والخارجي بالتساوي"
+   ],
+   "correct": 0,
+   "explanation": "تستقر الشحنات الزائدة على السطح الخارجي للموصل المعزول فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q011",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "عند الأجزاء المدببة من سطح موصل غير منتظم:",
+   "options": [
+    "تنعدم الكثافة السطحية",
+    "تقل شدة المجال",
+    "تتساوى الكثافة السطحية مع باقي السطح",
+    "تزداد الكثافة السطحية σ وتزداد شدة المجال بالقرب منها"
+   ],
+   "correct": 3,
+   "explanation": "تتراكم الشحنات عند الرؤوس المدببة فتزداد σ وشدة المجال قربها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q012",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "المجال خارج سطح موصل مباشرةً يكون:",
+   "options": [
+    "مماساً للسطح ومقداره ⁦σ/ε₀⁩",
+    "عمودياً على السطح ومقداره ⁦σ/ε₀⁩",
+    "عمودياً ومقداره ⁦σ/2ε₀⁩",
+    "صفراً"
+   ],
+   "correct": 1,
+   "explanation": "المجال خارج سطح الموصل مباشرة عمودي على السطح ومقداره ⁦E=σ/ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q013",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "المجال بين صفيحتين موصلتين متوازيتين مشحونتين بـ ⁦+σ⁩ و ⁦−σ⁩:",
+   "options": [
+    "⁦σ/2ε₀⁩ بين الصفيحتين",
+    "صفر بين الصفيحتين و ⁦σ/ε₀⁩ خارجهما",
+    "⁦σ/ε₀⁩ بين الصفيحتين وصفر خارجهما",
+    "⁦2σ/ε₀⁩ بين الصفيحتين"
+   ],
+   "correct": 2,
+   "explanation": "بين الصفيحتين ⁦E=E₁+E₂=σ/2ε₀+σ/2ε₀=σ/ε₀⁩، وخارجهما ⁦E=0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q014",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "كرة عازلة نصف قطرها ⁦40 cm⁩ وشحنتها ⁦26 μC⁩. المجال عند ⁦r=10 cm⁩ يساوي تقريباً:",
+   "options": [
+    "⁦1.46 MN/C⁩",
+    "⁦649 kN/C⁩",
+    "⁦365 kN/C⁩",
+    "صفر"
+   ],
+   "correct": 2,
+   "explanation": "⁦E=(kₑ Q r)/a³=((8.99×10⁹)(26×10^(−6))(0.100))/((0.400)³)=365 kN/C⁩. والقيمة ⁦1.46 MN/C⁩ هي المجال على السطح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q015",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "داخل سطح مغلق شحنات ⁦+5⁩ و ⁦−9⁩ و ⁦−27⁩ و ⁦−84 μC⁩. الفيض الكلي تقريباً:",
+   "options": [
+    "⁦+1.3×10⁷ N·m²/C⁩",
+    "⁦−1.15×10^(−4) N·m²/C⁩",
+    "⁦−1.3×10⁷ N·m²/C⁩",
+    "صفر"
+   ],
+   "correct": 2,
+   "explanation": "⁦Φ_c=qᵢₙ/ε₀=((5−9−27−84)×10^(−6))/(8.85×10^(−12))≈−1.3×10⁷⁩. الإشارة السالبة تعني أن خطوط المجال الداخلة أكبر من الخارجة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q016",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "قانون غاوس والموصلات",
+   "topic": "الموصلات والأمثلة المحلولة",
+   "question": "صفيحة مسطحة غير موصلة كثافتها السطحية ⁦σ=9 μC/m²⁩. المجال خارجها يساوي تقريباً:",
+   "options": [
+    "⁦1.02 MN/C⁩",
+    "⁦254 kN/C⁩",
+    "صفر",
+    "⁦508 kN/C⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦E=σ/2ε₀=(9×10^(−6))/(2×8.85×10^(−12))≈508 kN/C⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "ما تعريف الجهد الكهربائي V عند نقطة؟",
+   "options": [
+    "القوة المؤثرة على وحدة الشحنة عند النقطة",
+    "الشغل الكلي لنقل أي شحنة بين نقطتين",
+    "الطاقة المخزنة بين لوحين",
+    "الشغل لوحدة الشحنة اللازم لنقل شحنة اختبار موجبة من اللانهاية إلى النقطة دون تسارع"
+   ],
+   "correct": 3,
+   "explanation": "⁦V=W/q₀⁩ حيث W الشغل اللازم لنقل شحنة الاختبار من اللانهاية إلى النقطة دون تسارع.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "وحدة الجهد الكهربائي (Volt) تكافئ:",
+   "options": [
+    "جول/كولوم",
+    "نيوتن/كولوم",
+    "كولوم/جول",
+    "جول·كولوم"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦Volt=Joule/Coulomb⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "فرق الجهد ⁦V_B−V_A⁩ بين النقطتين A و B يساوي:",
+   "options": [
+    "⁦+∫[A→B]E⃗·dL⃗⁩",
+    "⁦−∫[A→B]E⃗·dL⃗⁩",
+    "⁦∫[A→B]E² dL⁩",
+    "⁦W_AB/q₀²⁩"
+   ],
+   "correct": 1,
+   "explanation": "بالتعويض في القانون: ⁦V_BA=V_B−V_A=W_AB/q₀=−∫[A→B]E⃗·dL⃗⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الجهد لشحنة نقطية q على مسافة r (باعتبار ⁦V_(∞)=0⁩) يساوي:",
+   "options": [
+    "⁦kₑq/r⁩",
+    "⁦kₑq/r²⁩",
+    "⁦kₑ q r⁩",
+    "⁦kₑq²/r⁩"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦V=1/4πε₀q/r=kₑq/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "كيف يُحسب الجهد الناتج عن عدة شحنات نقطية عند نقطة؟",
+   "options": [
+    "جمعاً اتجاهياً بتحليل المركبات",
+    "بضرب الجهود",
+    "بجمع مربعات الجهود",
+    "جمعاً جبرياً مع الإشارات لأنه كمية قياسية"
+   ],
+   "correct": 3,
+   "explanation": "الجهد كمية قياسية فيُجمع جمعاً جبرياً بالإشارات: ⁦V_P=Σ(kₑ qᵢ)/rᵢ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الجهد عند نقطة تبعد ⁦3 m⁩ عن شحنة نقطية ⁦4 nC⁩ يساوي (⁦kₑ=9×10⁹⁩):",
+   "options": [
+    "⁦36 V⁩",
+    "⁦4 V⁩",
+    "⁦12 V⁩",
+    "⁦108 V⁩"
+   ],
+   "correct": 2,
+   "explanation": "بالتعويض في القانون: ⁦V=(9×10⁹×4×10^(−9))/3=12 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الجهد داخل كرة موصلة مشحونة (⁦r≤R⁩):",
+   "options": [
+    "صفر",
+    "ثابت ويساوي جهد السطح ⁦kₑq/R⁩",
+    "يزداد مع r",
+    "يساوي ⁦kₑq/r⁩"
+   ],
+   "correct": 1,
+   "explanation": "المجال داخل الموصل ⁦E=0⁩ فلا فرق جهد بين نقاطه، فالجهد ثابت ومساوٍ لجهد السطح ⁦1/4πε₀q/R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "الجهد وفرق الجهد",
+   "question": "الجهد عند نقطة خارج كرة موصلة مشحونة (⁦r>R⁩):",
+   "options": [
+    "⁦kₑq/R⁩",
+    "صفر",
+    "⁦kₑq/r⁩ كشحنة نقطية في المركز",
+    "⁦kₑq/r²⁩"
+   ],
+   "correct": 2,
+   "explanation": "خارج الكرة ⁦V=1/4πε₀q/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "سطوح تساوي الجهد تكون دائماً:",
+   "options": [
+    "عمودية على خطوط المجال الكهربائي",
+    "موازية لخطوط المجال",
+    "مماسة لخطوط المجال",
+    "متقاطعة"
+   ],
+   "correct": 0,
+   "explanation": "سطوح تساوي الجهد عمودية دائماً على خطوط المجال الكهربائي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "الشغل المبذول لتحريك شحنة على سطح تساوي الجهد يساوي:",
+   "options": [
+    "صفراً",
+    "⁦q₀ E d⁩",
+    "⁦q₀ V⁩",
+    "⁦V/q₀⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦W=q₀ΔV=0⁩ لأن الجهد ثابت على السطح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q011",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "في مجال منتظم، فرق الجهد بين نقطتين تبعدان ⁦0.04 m⁩ على خط موازٍ للمجال يساوي ⁦120 V⁩. شدة المجال:",
+   "options": [
+    "⁦4.8 V/m⁩",
+    "⁦3000 V/m⁩",
+    "⁦30 V/m⁩",
+    "⁦0.0003 V/m⁩"
+   ],
+   "correct": 1,
+   "explanation": "بالتعويض في القانون: ⁦E=V/d=120/0.04=3000 V/m⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q012",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "العلاقة العامة بين المجال والجهد في الاتجاه x:",
+   "options": [
+    "⁦Eₓ=−(∂V)/(∂x)⁩",
+    "⁦Eₓ=+(∂V)/(∂x)⁩",
+    "⁦Eₓ=−V·x⁩",
+    "⁦Eₓ=−(∂x)/(∂V)⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦Eₓ=−(∂V)/(∂x)⁩ وكذلك ⁦E_y⁩ و ⁦E_z⁩ و ⁦Eᵣ=−dV/dr⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q013",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "الطاقة الكامنة لشحنتين ⁦q₁⁩ و ⁦q₂⁩ تفصلهما مسافة r:",
+   "options": [
+    "⁦U=1/4πε₀(q₁ q₂)/r²⁩",
+    "⁦U=1/4πε₀(q₁ q₂)/r⁩",
+    "⁦U=1/4πε₀(q₁+q₂)/r⁩",
+    "⁦U=(q₁ q₂)/r⁩"
+   ],
+   "correct": 1,
+   "explanation": "هي الشغل اللازم لتجميع الشحنتين من اللانهاية: ⁦U=1/4πε₀(q₁ q₂)/r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q014",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "شحنتان ⁦+2 μC⁩ و ⁦+3 μC⁩ تفصلهما مسافة ⁦0.3 m⁩. الطاقة الكامنة تساوي (⁦kₑ=9×10⁹⁩):",
+   "options": [
+    "⁦0.054 J⁩",
+    "⁦0.18 J⁩",
+    "⁦0.6 J⁩",
+    "⁦1.8 J⁩"
+   ],
+   "correct": 1,
+   "explanation": "بالتعويض في القانون: ⁦U=(9×10⁹×2×10^(−6)×3×10^(−6))/0.3=0.18 J⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q015",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "عند ربط موصلين مشحونين بسلك رفيع تنتقل الشحنة بينهما حتى:",
+   "options": [
+    "يتساوى جهداهما (⁦Vₐ=V_b⁩)",
+    "تتساوى شحنتاهما",
+    "تتساوى كثافتاهما السطحيتان",
+    "تنعدم شحنة أحدهما"
+   ],
+   "correct": 0,
+   "explanation": "تنتقل الشحنة حتى يتساوى جهد الموصلين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q016",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجهد الكهربائي والطاقة الكامنة",
+   "topic": "سطوح تساوي الجهد والطاقة الكامنة",
+   "question": "بعد ربط كرتين موصلتين بسلك رفيع، على أي كرة تكون الكثافة السطحية σ أكبر؟",
+   "options": [
+    "على الكرة الأكبر نصف قطر",
+    "تتساوى على الكرتين",
+    "على الكرة الأصغر نصف قطر",
+    "لا يمكن تحديدها"
+   ],
+   "correct": 2,
+   "explanation": "تكون σ أكبر على الكرة الأصغر نصف قطر، وهذا يفسر ظاهرة الأسنة وهروب الشحنة من الرؤوس المدببة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "ما قانون سعة المكثف C؟",
+   "options": [
+    "⁦C=Q/V⁩",
+    "⁦C=QV⁩",
+    "⁦C=V/Q⁩",
+    "⁦C=Q/V²⁩"
+   ],
+   "correct": 0,
+   "explanation": "سعة المكثف هي النسبة بين شحنة أحد اللوحين وفرق الجهد بينهما، ووحدتها فاراد = كولوم/فولت.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "سعة المكثف متوازي اللوحين (مساحة اللوح A والمسافة بينهما d) في الفراغ:",
+   "options": [
+    "⁦C=(ε₀ d)/A⁩",
+    "⁦C=A/(ε₀ d)⁩",
+    "⁦C=(ε₀ A)/d⁩",
+    "⁦C=ε₀ A d⁩"
+   ],
+   "correct": 2,
+   "explanation": "بالتعويض في القانون: ⁦C=(ε₀ A)/d⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "سعة المكثف الكروي (نصف القطر الداخلي a والخارجي b):",
+   "options": [
+    "⁦C=4πε₀ab/(b−a)⁩",
+    "⁦C=4πε₀ab/(b+a)⁩",
+    "⁦C=4πε₀(b−a)/ab⁩",
+    "⁦C=4πε₀ ab⁩"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦C=4πε₀ab/(b−a)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "سعة المكثف الأسطواني (الطول L ونصفا القطر الداخلي a والخارجي b):",
+   "options": [
+    "⁦C=(2πε₀ L)/(b−a)⁩",
+    "⁦C=2πε₀ L ln(b/a)⁩",
+    "⁦C=(4πε₀ L)/(ln(b/a))⁩",
+    "⁦C=(2πε₀ L)/(ln(b/a))⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦C=(2πε₀ L)/(ln(b/a))⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "عند توصيل المكثفات على التوالي، ما الكمية المتساوية على جميعها؟",
+   "options": [
+    "فرق الجهد",
+    "السعة",
+    "الشحنة",
+    "الطاقة المخزنة"
+   ],
+   "correct": 2,
+   "explanation": "في التوالي ⁦Q=Q₁=Q₂=Q₃⁩ وفرق الجهد الكلي يتجزأ: ⁦ΔV=ΔV₁+ΔV₂+ΔV₃⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "مكثفان ⁦6 μF⁩ و3 μF موصولان على التوالي. السعة المكافئة:",
+   "options": [
+    "⁦9 μF⁩",
+    "⁦4.5 μF⁩",
+    "⁦18 μF⁩",
+    "⁦2 μF⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦1/C_eq=1/6+1/3=1/2⁩ فـ ⁦C_eq=2 μF⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "السعة وتوصيل المكثفات",
+   "question": "مكثفان ⁦6 μF⁩ و3 μF موصولان على التوازي. السعة المكافئة:",
+   "options": [
+    "⁦2 μF⁩",
+    "⁦4.5 μF⁩",
+    "⁦18 μF⁩",
+    "⁦9 μF⁩"
+   ],
+   "correct": 3,
+   "explanation": "على التوازي ⁦C_eq=C₁+C₂=6+3=9 μF⁩، وفرق الجهد متساوٍ على المكثفين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "الطاقة المخزنة في مكثف سعته C وفرق جهده V:",
+   "options": [
+    "⁦U=CV²⁩",
+    "⁦U=1/2C²V⁩",
+    "⁦U=1/2V²/C⁩",
+    "⁦U=1/2CV²⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦U=1/2Q²/C=1/2QV=1/2CV²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "كثافة الطاقة (الطاقة لكل وحدة حجم) في المكثف:",
+   "options": [
+    "⁦u=ε₀E²⁩",
+    "⁦u=1/2ε₀E⁩",
+    "⁦u=1/2E²/ε₀⁩",
+    "⁦u=1/2ε₀E²⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦u=U/Ad=1/2ε₀E²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "قوة التجاذب بين لوحي المكثف:",
+   "options": [
+    "⁦F=Q²/2ε₀A⁩",
+    "⁦F=Q²/ε₀A⁩",
+    "⁦F=Q/2ε₀A⁩",
+    "⁦F=2Q²/ε₀A⁩"
+   ],
+   "correct": 0,
+   "explanation": "بالتعويض في القانون: ⁦F=Q²/2ε₀A=σ²A/2ε₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q011",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "مكثف ⁦20 μF⁩ مشحون إلى ⁦1000 V⁩ وُصل بمكثف ⁦10 μF⁩ مشحون إلى ⁦100 V⁩ (موجب بموجب). الجهد المشترك:",
+   "options": [
+    "⁦550 V⁩",
+    "⁦1100 V⁩",
+    "⁦367 V⁩",
+    "⁦700 V⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦V=(C₁V₁+C₂V₂)/(C₁+C₂)=(20×1000+10×100)/30=700 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q012",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "في المسألة السابقة يحوَّل جزء من الطاقة إلى حرارة أو شرارة: ⁦ΔU=(C₁C₂(V₁−V₂)²)/(2(C₁+C₂))⁩ يساوي:",
+   "options": [
+    "⁦10.05 J⁩",
+    "⁦7.35 J⁩",
+    "⁦2.7 J⁩",
+    "⁦0.9 J⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦ΔU=((20×10^(−6))(10×10^(−6))(900)²)/(2(30×10^(−6)))=2.7 J⁩. (الطاقة قبل التوصيل ⁦10.05 J⁩ وبعده ⁦7.35 J⁩.)",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q013",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "عند إدخال مادة عازلة ثابت عزلها ⁦k>1⁩ بين لوحي مكثف تصبح سعته:",
+   "options": [
+    "⁦C=C₀/k⁩",
+    "⁦C=C₀+k⁩",
+    "⁦C=kC₀⁩",
+    "⁦C=C₀ k²⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦k=C/C₀=V₀/V=E₀/E=ε/ε₀⁩ ومنه ⁦C=kC₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q014",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المكثفات والعوازل",
+   "topic": "الطاقة المخزنة والمادة العازلة",
+   "question": "مادة عازلة شدة عزلها ⁦E_max=3×10⁶ V/m⁩ وسماكتها ⁦2 mm⁩ بين لوحي مكثف. أقصى جهد يتحمله المكثف:",
+   "options": [
+    "⁦1.5×10⁹ V⁩",
+    "⁦6 V⁩",
+    "⁦600 V⁩",
+    "⁦6000 V⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦V_max=E_max·d=3×10⁶×2×10^(−3)=6000 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "أورستد وشدة المجال",
+   "question": "يتولد المجال المغناطيسي حول السلك في تجربة أورستد بسبب:",
+   "options": [
+    "وجود شحنات ساكنة على السلك",
+    "مرور التيار الكهربائي في السلك",
+    "مقاومة السلك",
+    "المجال الكهربائي الأرضي"
+   ],
+   "correct": 1,
+   "explanation": "مرور التيار في السلك يسبب نشوء مجال مغناطيسي في المنطقة المحيطة به.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "شحنة ⁦2 μC⁩ تتحرك بسرعة ⁦4×10⁴ m/s⁩ في مجال ⁦0.2 T⁩ بزاوية ⁦30°⁩ مع المجال. القوة:",
+   "options": [
+    "⁦1.6×10⁻² N⁩",
+    "⁦8×10⁻³ N⁩",
+    "⁦1.39×10⁻² N⁩",
+    "⁦4×10⁻³ N⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦F=qvB sin 30°=(2×10⁻⁶)(4×10⁴)(0.2)(0.5)=8×10⁻³ N⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "عند تطبيق قاعدة اليد اليسرى على شحنة سالبة متحركة:",
+   "options": [
+    "تُطبق كما هي",
+    "يُعكس اتجاه القوة",
+    "يُعكس اتجاه المجال فقط",
+    "لا تنطبق القاعدة إطلاقاً"
+   ],
+   "correct": 1,
+   "explanation": "القاعدة للشحنات الموجبة، وللسالبة يُعكس اتجاه القوة الناتجة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "القوة واليد اليسرى والوحدات",
+   "question": "أقصى قيمة للقوة المغناطيسية على شحنة متحركة تكون عندما:",
+   "options": [
+    "⁦θ=0°⁩",
+    "⁦θ=45°⁩",
+    "⁦θ=90°⁩",
+    "⁦θ=180°⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦F=qvB sin θ⁩ أكبر ما يمكن عند ⁦sin θ=1⁩ أي ⁦θ=90°⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "خطوط القوة والفيض المغناطيسي",
+   "question": "العلاقة بين الويبر والماكسويل:",
+   "options": [
+    "⁦1 Wb=10⁴ maxwell⁩",
+    "⁦1 Wb=10⁸ maxwell⁩",
+    "⁦1 Wb=10⁻⁸ maxwell⁩",
+    "⁦1 Wb=10⁶ maxwell⁩"
+   ],
+   "correct": 1,
+   "explanation": "في النظام الكهرومغناطيسي يُقاس الفيض بالماكسويل و ⁦1 Wb=10⁸ maxwell⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "خطوط القوة والفيض المغناطيسي",
+   "question": "يكون الفيض المغناطيسي عبر سطح صفراً عندما يكون:",
+   "options": [
+    "العمودي على السطح موازياً للمجال",
+    "المجال موازياً للسطح نفسه (العمودي ⊥ المجال)",
+    "المجال منتظماً",
+    "السطح مغلقاً بأي شكل"
+   ],
+   "correct": 1,
+   "explanation": "عند ⁦θ=90°⁩ بين العمودي والمجال ⁦cos θ=0⁩ فلا تخترق الخطوط السطح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "حركة جسيم مشحون في مجال منتظم",
+   "question": "بروتون ⁦m=1.67×10⁻²⁷kg⁩ بسرعة ⁦2×10⁶ m/s⁩ عمودياً على مجال ⁦0.5 T⁩. نصف قطر مساره تقريباً:",
+   "options": [
+    "⁦0.42 m⁩",
+    "⁦4.2 cm⁩",
+    "⁦4.2 mm⁩",
+    "⁦0.84 m⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦r=mv/qB=((1.67×10⁻²⁷)(2×10⁶))/((1.6×10⁻¹⁹)(0.5))≈0.042 m⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "المجال المغناطيسي (1): الأساسيات والفيض",
+   "topic": "حركة جسيم مشحون في مجال منتظم",
+   "question": "السرعة الزاوية لجسيم مشحون يدور في مجال مغناطيسي منتظم:",
+   "options": [
+    "⁦ω=qB/m⁩",
+    "⁦ω=m/qB⁩",
+    "⁦ω=qBv/m⁩",
+    "⁦ω=qB/mv⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦ω=v/r=qB/m⁩ واتجاهها عمودي على مستوى الحركة بقاعدة الكف الأيمن.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q001",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "المقدار الصحيح للمجال ⁦dB⁩ الناتج عن عنصر تيار ⁦I ds⁩ عند نقطة تبعد r:",
+   "options": [
+    "⁦dB=μ₀/4π(I ds sinθ)/r⁩",
+    "⁦dB=μ₀/4π(I ds cosθ)/r²⁩",
+    "⁦dB=μ₀/4π(I ds sinθ)/r²⁩",
+    "⁦dB=μ₀/2π(I ds sinθ)/r³⁩"
+   ],
+   "correct": 2,
+   "explanation": "قانون بيوت-سافار: ⁦dB=μ₀/4π(I ds sinθ)/r²⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q002",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "ما قيمة نفاذية الفراغ المغناطيسية ⁦μ₀⁩؟",
+   "options": [
+    "⁦4π×10^(−12) Wb/(A·m)⁩",
+    "⁦8.85×10^(−12) Wb/(A·m)⁩",
+    "⁦9×10⁹ Wb/(A·m)⁩",
+    "⁦4π×10^(−7) Wb/(A·m)⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦μ₀=4π×10^(−7) Wb/(A·m)⁩ وثابت المغناطيسية ⁦k_m=μ₀/4π=10^(−7)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q003",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "ينص قانون أمبير على أن:",
+   "options": [
+    "⁦∮B⃗·dl⃗=μ₀ I_enclosed⁩",
+    "⁦∮B⃗·dl⃗=I_enclosed/μ₀⁩",
+    "⁦∮B⃗·dl⃗=0⁩ دائماً",
+    "⁦∮B⃗·dA⃗=μ₀ I⁩"
+   ],
+   "correct": 0,
+   "explanation": "يُستخدم قانون أمبير في المسائل عالية التماثل عبر مسار مغلق يحيط بالتيار.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q004",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "القوة لكل وحدة طول بين سلكين متوازيين يمر فيهما ⁦I₁⁩ و ⁦I₂⁩ ويبعدان مسافة a:",
+   "options": [
+    "⁦F/l=μ₀I₁I₂/2πa²⁩",
+    "⁦F/l=μ₀I₁I₂/4πa⁩",
+    "⁦F/l=μ₀I₁I₂/2πa⁩",
+    "⁦F/l=2πa/μ₀I₁I₂⁩"
+   ],
+   "correct": 2,
+   "explanation": "المجال الناتج عن السلك الثاني ⁦B₂=μ₀I₂/2πa⁩ والقوة على السلك الأول ⁦F₁=I₁lB₂⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q005",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "ما نوع القوة بين سلكين متوازيين يمر فيهما تياران في الاتجاه نفسه؟",
+   "options": [
+    "تنافر",
+    "تجاذب",
+    "صفر",
+    "تجاذب إذا كان البعد كبيراً فقط"
+   ],
+   "correct": 1,
+   "explanation": "تياران في نفس الاتجاه تجاذب، وفي اتجاهين متعاكسين تنافر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q006",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "بيوت-سافار وأمبير والقوة بين السلكين",
+   "question": "يُعرَّف الأمبير بأنه التيار الذي يولّد بين سلكين طويلين متوازيين في الفراغ يبعد أحدهما عن الآخر ⁦1 m⁩ قوة لكل متر مقدارها:",
+   "options": [
+    "⁦4π×10^(−7) N/m⁩",
+    "⁦2×10^(−7) N/m⁩",
+    "⁦10^(−7) N/m⁩",
+    "⁦2π×10^(−7) N/m⁩"
+   ],
+   "correct": 1,
+   "explanation": "هذا هو تعريف الأمبير في الدرس: ⁦2×10^(−7) N/m⁩ عند بعد ⁦1 m⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q007",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "قوة لورنتز على شحنة q تتحرك بسرعة ⁦v⃗⁩ في مجالين كهربائي ⁦E⃗⁩ ومغناطيسي ⁦B⃗⁩:",
+   "options": [
+    "⁦F⃗=qE⃗+q(v⃗×B⃗)⁩",
+    "⁦F⃗=qE⃗−q(v⃗×B⃗)⁩",
+    "⁦F⃗=q(v⃗·B⃗)⁩",
+    "⁦F⃗=qE⃗·qB⃗⁩"
+   ],
+   "correct": 0,
+   "explanation": "قوة لورنتز هي محصلة القوتين الكهربائية والمغناطيسية: ⁦F⃗=F⃗_E+F⃗_B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q008",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "في مرشح السرعة تمر الجسيمات دون انحراف عندما:",
+   "options": [
+    "تتساوى القوتان الكهربائية والمغناطيسية في المقدار وتتعاكسان في الاتجاه",
+    "تكون القوة المغناطيسية صفراً فقط",
+    "تكون القوة الكهربائية صفراً فقط",
+    "تتساوى القوتان وتتفقان في الاتجاه"
+   ],
+   "correct": 0,
+   "explanation": "يتعامد المجالان، وتمر الجسيمات مستقيمة عندما ⁦qE=qvB⁩ أي ⁦v=E/B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q009",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "في مرشح سرعة شدة المجال الكهربائي ⁦E=3×10⁵ V/m⁩ والمغناطيسي ⁦B=0.5 T⁩. سرعة الجسيمات التي تعبره:",
+   "options": [
+    "⁦1.5×10⁵ m/s⁩",
+    "⁦1.5×10⁶ m/s⁩",
+    "⁦6×10⁵ m/s⁩",
+    "⁦6×10^(−6) m/s⁩"
+   ],
+   "correct": 2,
+   "explanation": "بالتعويض في القانون: ⁦v=E/B=(3×10⁵)/0.5=6×10⁵ m/s⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q010",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "نصف قطر المسار الدائري لأيون سرعته v في مجال مغناطيسي منتظم ⁦B₀⁩ داخل المطياف:",
+   "options": [
+    "⁦r=qB₀/mv⁩",
+    "⁦r=m/vqB₀⁩",
+    "⁦r=mv²/qB₀⁩",
+    "⁦r=mv/qB₀⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦r=mv/qB₀⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q011",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "نسبة الكتلة إلى الشحنة ⁦m/q⁩ في المطياف (مع ⁦v=E/B⁩):",
+   "options": [
+    "⁦rB₀E/B⁩",
+    "⁦rB₀B/E⁩",
+    "⁦E/rB₀B⁩",
+    "⁦rB₀BE⁩"
+   ],
+   "correct": 1,
+   "explanation": "بالتعويض في القانون: ⁦m/q=rB₀/v=rB₀B/E⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q012",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "المجال المغناطيسي (2): المصادر والقوى",
+   "topic": "قوة لورنتز ومرشح السرعة والمطياف",
+   "question": "إذا تضاعفت كتلة الأيون مع ثبات q و v و ⁦B₀⁩ فإن نصف قطر المسار:",
+   "options": [
+    "يتضاعف",
+    "ينقص إلى النصف",
+    "لا يتغير",
+    "يتضاعف أربع مرات"
+   ],
+   "correct": 0,
+   "explanation": "لأن ⁦r=mv/qB₀⁩ يتناسب طردياً مع الكتلة m.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q001",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "اكتشف فاراداي قانون الحث الكهرومغناطيسي عام:",
+   "options": [
+    "1820",
+    "1831",
+    "1865",
+    "1900"
+   ],
+   "correct": 1,
+   "explanation": "اكتشف فاراداي (ومعه هنري) قانون الحث عام 1831 بعد تجارب متشابهة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q002",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "عند تثبيت المغناطيس قرب الدائرة بعد تقريبه منها، مؤشر الجلفانومتر:",
+   "options": [
+    "ينحرف لأقصى قيمة",
+    "يعود إلى الصفر",
+    "يهتز باستمرار",
+    "ينحرف بعكس الاتجاه دائماً"
+   ],
+   "correct": 1,
+   "explanation": "لا يتغير الفيض عند ثبات المغناطيس فلا تتولد قوة دافعة ويعود المؤشر للصفر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q003",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "قانون فاراداي ولنز",
+   "question": "الإشارة السالبة في قانون فاراداي ⁦ε=−NdΦ_m/dt⁩ تعبّر عن:",
+   "options": [
+    "قانون أمبير",
+    "قانون لنز",
+    "قانون كولوم",
+    "قانون غاوس"
+   ],
+   "correct": 1,
+   "explanation": "الإشارة السالبة تعني أن التيار المستحث يعاكس التغير في الفيض (قانون لنز).",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q004",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "معامل الحث الذاتي لدائرة بدلالة الفيض:",
+   "options": [
+    "⁦L=I/NΦ_m⁩",
+    "⁦L=NΦ_m/I⁩",
+    "⁦L=NΦ_mI⁩",
+    "⁦L=Φ_m/NI⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦L=NΦ_m/I⁩، وبالمقارنة: المكثف ⁦C=Q/V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q005",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الحث الذاتي وحث الملف",
+   "question": "ملف ⁦500⁩ لفة طوله ⁦0.25 m⁩ ومساحة مقطعه ⁦4×10⁻⁴ m²⁩. معامل حثه الذاتي تقريباً:",
+   "options": [
+    "⁦5×10⁻⁴ H⁩",
+    "⁦1.26×10⁻⁴ H⁩",
+    "⁦0.5 H⁩",
+    "⁦5×10⁻² H⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦L=μ₀N²A/ℓ=((4π×10⁻⁷)(250000)(4×10⁻⁴))/0.25≈5×10⁻⁴ H⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q006",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الطاقة المغناطيسية والحث المتبادل",
+   "question": "كثافة الطاقة المخزنة في مجال مغناطيسي ⁦B⁩:",
+   "options": [
+    "⁦u_m=1/2ε₀E²⁩",
+    "⁦u_m=B²/2μ₀⁩",
+    "⁦u_m=μ₀B²/2⁩",
+    "⁦u_m=B/2μ₀⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦u_m=U_m/Aℓ=B²/2μ₀⁩، أما ⁦1/2ε₀E²⁩ فهي كثافة طاقة المجال الكهربائي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q007",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الطاقة المغناطيسية والحث المتبادل",
+   "question": "ملفان متجاوران ⁦M=0.1 H⁩ والتيار في الأول يتغير بمعدل ⁦30 A/s⁩. مقدار القوة الدافعة المستحثة في الثاني:",
+   "options": [
+    "⁦300 V⁩",
+    "⁦0.3 V⁩",
+    "⁦3 V⁩",
+    "⁦30 V⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦|ε₂|=MdI₁/dt=0.1×30=3 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q008",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "الحث: قانون فاراداي والحث الذاتي والمتبادل",
+   "topic": "الطاقة المغناطيسية والحث المتبادل",
+   "question": "عند غلق مفتاح دائرة فيها ملف، لا يصل التيار لقيمته العظمى فوراً بسبب:",
+   "options": [
+    "الحث المتبادل",
+    "الحث الذاتي الذي يعاكس زيادة التيار",
+    "مقاومة البطارية الداخلية فقط",
+    "سعة الملف"
+   ],
+   "correct": 1,
+   "explanation": "زيادة التيار تزيد الفيض فتتولد قوة دافعة ذاتية تعاكس الزيادة (لنز) فيستغرق التيار وقتاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q001",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "ما العلاقة بين التردد الزاوي ω والتردد f والزمن الدوري T؟",
+   "options": [
+    "⁦ω=f/2π⁩",
+    "⁦ω=πf⁩",
+    "⁦ω=2πf=2π/T⁩",
+    "⁦ω=2π/f²⁩"
+   ],
+   "correct": 2,
+   "explanation": "التردد الزاوي ⁦ω=2πf=2π/T⁩ في ⁦v=V_m sin(ωt)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q002",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "مصدر متردد قيمته العظمى ⁦V_m=100 V⁩. القيمة الفعالة ⁦V_rms⁩ تساوي تقريباً:",
+   "options": [
+    "⁦141 V⁩",
+    "⁦70.7 V⁩",
+    "⁦50 V⁩",
+    "⁦100 V⁩"
+   ],
+   "correct": 1,
+   "explanation": "بالتعويض في القانون: ⁦V_rms=V_m/√2=0.707V_m≈70.7 V⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q003",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "في دائرة تحتوي مقاومة فقط، العلاقة بين الجهد والتيار:",
+   "options": [
+    "التيار يتأخر عن الجهد بزاوية 90°",
+    "التيار يتقدم على الجهد بزاوية 90°",
+    "الجهد صفر دائماً",
+    "متفقان في الطور"
+   ],
+   "correct": 3,
+   "explanation": "في المقاومة الجهد والتيار متفقان في الطور (⁦φ=0⁩) و ⁦I_m=V_m/R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q004",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "ما خصائص الملف الحثي في دائرة تيار متردد؟",
+   "options": [
+    "التيار يتقدم على الجهد بزاوية 90°",
+    "التيار والجهد متفقان في الطور",
+    "المفاعلة ⁦X_L=1/ωL⁩",
+    "التيار يتأخر عن الجهد بزاوية 90° والمفاعلة ⁦X_L=ωL⁩"
+   ],
+   "correct": 3,
+   "explanation": "في الملف ⁦X_L=ωL=2πfL⁩ والتيار يتأخر عن الجهد بزاوية 90° (⁦π/2⁩).",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q005",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "ما خصائص المكثف في دائرة تيار متردد؟",
+   "options": [
+    "التيار يتقدم على الجهد بزاوية 90° والمفاعلة ⁦X_C=1/ωC⁩",
+    "التيار يتأخر عن الجهد بزاوية 90°",
+    "التيار والجهد متفقان في الطور",
+    "المفاعلة ⁦X_C=ωC⁩"
+   ],
+   "correct": 0,
+   "explanation": "في المكثف ⁦X_C=1/ωC⁩ والتيار يتقدم على الجهد بزاوية 90°.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q006",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "أساسيات التيار المتردد وسلوك العناصر",
+   "question": "المفاعلة الحثية لملف ⁦L=0.1 H⁩ عند تردد ⁦f=50 Hz⁩ تساوي تقريباً:",
+   "options": [
+    "⁦5 Ω⁩",
+    "⁦314 Ω⁩",
+    "⁦0.5 Ω⁩",
+    "⁦31.4 Ω⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦X_L=2πfL=2π×50×0.1≈31.4 Ω⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q007",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "المعاوقة الكلية Z لدائرة RLC على التوالي:",
+   "options": [
+    "⁦Z=R+X_L+X_C⁩",
+    "⁦Z=√(R²+(X_L−X_C)²)⁩",
+    "⁦Z=√(R²+X_L²+X_C²)⁩",
+    "⁦Z=R+X_L−X_C⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦Z=√(R²+(X_L−X_C)²)⁩ ويكون ⁦V_m=I_mZ⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q008",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "دائرة توالٍ فيها ⁦R=3 Ω⁩ و ⁦X_L=8 Ω⁩ و ⁦X_C=4 Ω⁩. المعاوقة Z تساوي:",
+   "options": [
+    "⁦7 Ω⁩",
+    "⁦11 Ω⁩",
+    "⁦15 Ω⁩",
+    "⁦5 Ω⁩"
+   ],
+   "correct": 3,
+   "explanation": "بالتعويض في القانون: ⁦Z=√(3²+(8−4)²)=√25=5 Ω⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q009",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "إذا كان ⁦X_L>X_C⁩ في دائرة RLC على التوالي فإن:",
+   "options": [
+    "⁦φ<0⁩ والتيار يتأخر عن الجهد",
+    "⁦φ>0⁩ والتيار يتأخر عن الجهد (خواص حثية)",
+    "⁦φ>0⁩ والتيار يتقدم على الجهد",
+    "⁦φ=0⁩ والدائرة في حالة رنين"
+   ],
+   "correct": 1,
+   "explanation": "⁦tanφ=(X_L−X_C)/R⁩ فإذا كان ⁦X_L>X_C⁩ كانت ⁦φ>0⁩ والتيار متأخراً عن الجهد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q010",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "ما تردد الرنين ⁦f₀⁩ لدائرة RLC على التوالي؟",
+   "options": [
+    "⁦f₀=1/2π√LC⁩",
+    "⁦f₀=1/√LC⁩",
+    "⁦f₀=2π√LC⁩",
+    "⁦f₀=1/2πLC⁩"
+   ],
+   "correct": 0,
+   "explanation": "عند الرنين ⁦X_L=X_C⁩ فتكون المعاوقة ⁦Z=R⁩ أقل ما يمكن ويمر أكبر تيار، و ⁦ω₀=1/√LC⁩ ومنه ⁦f₀=1/2π√LC⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q011",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "من أين يؤخذ خرج مرشح الترددات المنخفضة (Low-Pass) في دائرة RC؟",
+   "options": [
+    "من طرفي المقاومة R",
+    "من طرفي المكثف C",
+    "من طرفي المصدر",
+    "من طرفي المقاومة والمكثف معاً"
+   ],
+   "correct": 1,
+   "explanation": "مرشح الترددات المنخفضة خرجه من طرفي المكثف ويمرر الترددات المنخفضة. أما المرشح العالي (High-Pass) فخرجه من طرفي المقاومة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q012",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "دوائر التيار المتردد وتطبيقاتها",
+   "topic": "الرنين والمرشحات والمحول",
+   "question": "محول ملفه الابتدائي ⁦N₁=100⁩ لفة وثانويه ⁦N₂=500⁩ لفة والجهد الابتدائي ⁦V₁=12 V⁩. الجهد الثانوي (محول مثالي):",
+   "options": [
+    "⁦2.4 V⁩",
+    "⁦60 V⁩",
+    "⁦12 V⁩",
+    "⁦600 V⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦V₂/V₁=N₂/N₁⁩ فـ ⁦V₂=12×500/100=60 V⁩، وهو محول رافع (Step-up) لأن ⁦N₂>N₁⁩.",
+   "had_math": true,
+   "fits_poll": true
+  }
+ ]
+}

@@ -1,0 +1,3460 @@
+{
+ "course": "information-systems",
+ "course_ar": "مبادئ نظام المعلومات (Introduction to IS)",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "Data, Information & Knowledge",
+   "count": 27
+  },
+  {
+   "n": 2,
+   "title": "CBIS",
+   "count": 23
+  },
+  {
+   "n": 3,
+   "title": "Business Information Systems",
+   "count": 26
+  },
+  {
+   "n": 4,
+   "title": "IS in Organizations",
+   "count": 21
+  },
+  {
+   "n": 5,
+   "title": "BI & Analytics",
+   "count": 16
+  },
+  {
+   "n": 6,
+   "title": "Careers in IS",
+   "count": 12
+  },
+  {
+   "n": 7,
+   "title": "Hardware",
+   "count": 19
+  },
+  {
+   "n": 8,
+   "title": "Storage & Computer Types",
+   "count": 20
+  },
+  {
+   "n": 9,
+   "title": "Software",
+   "count": 14
+  },
+  {
+   "n": 10,
+   "title": "Software Issues",
+   "count": 11
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-L01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Data & Information",
+   "question": "Raw facts such as an employee number or hours worked are called:",
+   "options": [
+    "Information",
+    "Knowledge",
+    "Data",
+    "Process"
+   ],
+   "correct": 2,
+   "explanation": "Data = حقائق خام (Raw facts).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Data & Information",
+   "question": "Information is best defined as:",
+   "options": [
+    "Raw facts collected and stored without any processing at all",
+    "Data organized and processed so it has additional value",
+    "A set of hardware devices",
+    "Experience gained over time"
+   ],
+   "correct": 1,
+   "explanation": "Information = بيانات معالَجة ومنظمة لها قيمة إضافية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Data & Information",
+   "question": "A set of logically related tasks performed to achieve a defined outcome is a:",
+   "options": [
+    "Process",
+    "Database",
+    "Network",
+    "Feedback"
+   ],
+   "correct": 0,
+   "explanation": "Process = مجموعة مهام مترابطة منطقياً لتحقيق نتيجة محددة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Data & Information",
+   "question": "Transforming data into information starts by:",
+   "options": [
+    "Selecting data, then organizing, then manipulating it",
+    "Manipulating it first, then selecting, then organizing it",
+    "Storing it only",
+    "Printing it"
+   ],
+   "correct": 0,
+   "explanation": "الترتيب: Select ثم Organize ثم Manipulate.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Knowledge & KM",
+   "question": "Knowledge equals:",
+   "options": [
+    "Information + Understanding + Experience",
+    "Data + Hardware",
+    "Information + Network + Hardware + Storage",
+    "Data only"
+   ],
+   "correct": 0,
+   "explanation": "المعرفة = معلومات + فهم + خبرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Knowledge & KM",
+   "question": "Knowledge workers (KWs) are people who:",
+   "options": [
+    "Only repair computers",
+    "Only enter data",
+    "Create, use, and disseminate knowledge",
+    "Only manage networks"
+   ],
+   "correct": 2,
+   "explanation": "KWs مثل المهندسين والعلماء: ينشئون المعرفة ويستخدمونها وينشرونها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Knowledge & KM",
+   "question": "Knowledge management is:",
+   "options": [
+    "A plan to replace all of an organization's old computers and printers with new hardware",
+    "Typing documents",
+    "A type of hardware",
+    "A strategy to gather, organize, store, analyze and share an organization's knowledge"
+   ],
+   "correct": 3,
+   "explanation": "KM استراتيجية منظمة لجمع المعرفة وتخزينها ومشاركتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Valuable Information",
+   "question": "Information that is error free is:",
+   "options": [
+    "Flexible",
+    "Accurate",
+    "Timely",
+    "Simple"
+   ],
+   "correct": 1,
+   "explanation": "Accurate = خالية من الأخطاء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Valuable Information",
+   "question": "Information that can be used for a variety of purposes is:",
+   "options": [
+    "Verifiable",
+    "Flexible",
+    "Secure",
+    "Complete"
+   ],
+   "correct": 1,
+   "explanation": "Flexible = مرنة وتُستخدم لأغراض متعددة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Valuable Information",
+   "question": "Information that you can check to make sure it is correct is:",
+   "options": [
+    "Reliable",
+    "Accessible",
+    "Verifiable",
+    "Simple"
+   ],
+   "correct": 2,
+   "explanation": "Verifiable = قابلة للتحقق. أما Reliable فمعناها يمكن الوثوق بها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "Valuable Information",
+   "question": "Which characteristic means information is delivered when it is needed?",
+   "options": [
+    "Timely",
+    "Complete",
+    "Accurate",
+    "Secure"
+   ],
+   "correct": 0,
+   "explanation": "Timely = في الوقت المناسب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "IS & IS vs IT",
+   "question": "An information system provides:",
+   "options": [
+    "Only storage of data, with no processing",
+    "Input, processing, output and feedback",
+    "Only hardware",
+    "Only software"
+   ],
+   "correct": 1,
+   "explanation": "IS = مدخلات + معالجة + مخرجات + تغذية راجعة (Feedback) لتحقيق هدف.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "IS & IS vs IT",
+   "question": "Feedback in an IS is used to:",
+   "options": [
+    "Store data permanently without changing anything",
+    "Buy hardware",
+    "Delete reports",
+    "Make changes to input or processing activities"
+   ],
+   "correct": 3,
+   "explanation": "Feedback معلومات من النظام لتعديل المدخلات أو المعالجة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "IS & IS vs IT",
+   "question": "The five elements of an IS are:",
+   "options": [
+    "Input, Process, Output, Storage, Feedback",
+    "CPU, RAM, ROM, Disk, Bus",
+    "Hardware, Software, Data, People, Procedures",
+    "LAN, WAN, Web, Intranet, Extranet"
+   ],
+   "correct": 2,
+   "explanation": "احفظها: HW, SW, Data, People, Procedures.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q015",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "IS & IS vs IT",
+   "question": "Which statement about IT and IS is correct?",
+   "options": [
+    "IS (people and procedures) is used to build IT hardware and networks",
+    "They are identical",
+    "IT means people only",
+    "IT (hardware, software, databases, networks) is used to build ISs"
+   ],
+   "correct": 3,
+   "explanation": "IT هي الأدوات، وIS هي الأنظمة المبنية بها مثل Payroll وInventory.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Components of CBIS",
+   "question": "A CBIS is also called:",
+   "options": [
+    "Technology infrastructure",
+    "Value chain",
+    "Knowledge base",
+    "Data lake"
+   ],
+   "correct": 0,
+   "explanation": "CBIS = hardware + software + databases + telecom + people + procedures.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Components of CBIS",
+   "question": "Which is NOT part of Information Technology (IT) as defined in Lecture 2?",
+   "options": [
+    "Hardware",
+    "Software",
+    "People",
+    "Telecommunications"
+   ],
+   "correct": 2,
+   "explanation": "IT = hardware, software, databases, telecommunications. أما People وProcedures فمن مكونات CBIS.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Components of CBIS",
+   "question": "The most important element in a CBIS is:",
+   "options": [
+    "Hardware",
+    "Software",
+    "People",
+    "Databases"
+   ],
+   "correct": 2,
+   "explanation": "People أهم عنصر. ويدير قسم IS شخص يسمى CIO.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Components of CBIS",
+   "question": "A database is:",
+   "options": [
+    "One single file holding unrelated facts, with no links between any of its records",
+    "An organized collection of facts, typically two or more related data files",
+    "A type of network",
+    "A programming language"
+   ],
+   "correct": 1,
+   "explanation": "Database = مجموعة منظمة من الحقائق، عادة ملفين مرتبطين أو أكثر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Components of CBIS",
+   "question": "Procedures in a CBIS are:",
+   "options": [
+    "Strategies, policies, methods and rules for using the CBIS",
+    "The physical devices such as keyboards, monitors and printers",
+    "Network cables",
+    "Types of data"
+   ],
+   "correct": 0,
+   "explanation": "Procedures = الخطوات والسياسات والقواعد لاستخدام النظام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Network & Internet",
+   "question": "Which network allows selected outsiders such as partners and customers to access authorized resources?",
+   "options": [
+    "Intranet",
+    "LAN",
+    "Extranet",
+    "Bluetooth"
+   ],
+   "correct": 2,
+   "explanation": "Intranet داخلية للمؤسسة، وExtranet لجهات خارجية مختارة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Network & Internet",
+   "question": "The Internet is:",
+   "options": [
+    "The world's largest computer network of interconnected networks",
+    "A single private company network that only its own employees can access",
+    "A type of software",
+    "A database"
+   ],
+   "correct": 0,
+   "explanation": "Internet شبكة الشبكات. والـ WWW شبكة روابط لمستندات عليها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Network & Internet",
+   "question": "In cloud computing, software and data storage are:",
+   "options": [
+    "Stored only on your own PC's hard drive and never sent over a network",
+    "Printed",
+    "Never shared",
+    "Provided over the Internet on another organization's hardware"
+   ],
+   "correct": 3,
+   "explanation": "Cloud = خدمات عبر الإنترنت تعمل على أجهزة جهة أخرى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Types of CBIS",
+   "question": "Which system handles daily routine transactions such as payroll and billing?",
+   "options": [
+    "DSS",
+    "EIS",
+    "KMS",
+    "TPS"
+   ],
+   "correct": 3,
+   "explanation": "TPS = Transaction Processing System.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Types of CBIS",
+   "question": "Which system gives top management access to strategic information?",
+   "options": [
+    "MIS",
+    "OAS",
+    "TPS",
+    "EIS"
+   ],
+   "correct": 3,
+   "explanation": "EIS للإدارة العليا. وMIS للإدارة الوسطى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "Types of CBIS",
+   "question": "Email and word processing are examples of:",
+   "options": [
+    "Office Automation Systems (OAS)",
+    "TPS",
+    "DSS",
+    "EIS"
+   ],
+   "correct": 0,
+   "explanation": "OAS تسهّل التواصل وإدارة البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "E-commerce & ERP",
+   "question": "Business-to-consumer e-commerce is abbreviated:",
+   "options": [
+    "B2B",
+    "B2C",
+    "C2C",
+    "G2G"
+   ],
+   "correct": 1,
+   "explanation": "B2B شركة لشركة، B2C شركة لمستهلك، C2C مستهلك لمستهلك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "E-commerce & ERP",
+   "question": "Mobile commerce (m-commerce) uses:",
+   "options": [
+    "Only desktop PCs connected by cables to place orders online",
+    "Mobile wireless devices to place orders and do business",
+    "Paper forms",
+    "Mainframes only"
+   ],
+   "correct": 1,
+   "explanation": "m-commerce تجارة عبر الأجهزة المحمولة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "E-commerce & ERP",
+   "question": "E-business goes beyond e-commerce by:",
+   "options": [
+    "Using IS and the Internet for all business tasks such as accounting and HR",
+    "Selling products only online, while all other business tasks stay fully manual",
+    "Only buying supplies",
+    "Only advertising"
+   ],
+   "correct": 0,
+   "explanation": "E-business يشمل كل الوظائف: محاسبة، تمويل، تسويق، موارد بشرية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "E-commerce & ERP",
+   "question": "An ERP system is:",
+   "options": [
+    "A single payroll program used only by one department at one site of the organization",
+    "A hardware device",
+    "Integrated programs managing vital operations of an entire multisite organization",
+    "A search engine"
+   ],
+   "correct": 2,
+   "explanation": "ERP أنظمة متكاملة تدير عمليات المؤسسة كلها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "TPS, MIS, DSS",
+   "question": "A transaction processing system was:",
+   "options": [
+    "The newest system, developed after all other business applications",
+    "Used only by executives",
+    "The first computer application developed for most organizations",
+    "A type of hardware"
+   ],
+   "correct": 2,
+   "explanation": "معالجة المعاملات كانت أول تطبيق حاسوبي في أغلب المؤسسات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "TPS, MIS, DSS",
+   "question": "An MIS helps an organization \"do things right\" while a DSS helps:",
+   "options": [
+    "Do the right thing",
+    "Store data",
+    "Print reports",
+    "Buy hardware"
+   ],
+   "correct": 0,
+   "explanation": "MIS تقارير روتينية، وDSS لدعم قرار محدد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "TPS, MIS, DSS",
+   "question": "A DSS typically includes:",
+   "options": [
+    "Only a printer and a keyboard for data entry",
+    "Model base, database, and user interface",
+    "Only a network",
+    "Only a keyboard"
+   ],
+   "correct": 1,
+   "explanation": "مكونات DSS: Model base + Database + User interface. وMMS تدير الـ model base وDBMS تدير الـ database.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "TPS, MIS, DSS",
+   "question": "MIS standard reports draw data from:",
+   "options": [
+    "Social media",
+    "TPS or ERP",
+    "The user interface only",
+    "Hardware"
+   ],
+   "correct": 1,
+   "explanation": "MIS تعتمد على بيانات TPS/ERP.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "KMS & AI",
+   "question": "A knowledge management system:",
+   "options": [
+    "Stores and retrieves knowledge and improves collaboration",
+    "Only handles payroll and billing transactions for the company",
+    "Only prints",
+    "Designs chips"
+   ],
+   "correct": 0,
+   "explanation": "KMS تلتقط المعرفة وتحتفظ بها لاستخدامها لاحقاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "KMS & AI",
+   "question": "Artificial Intelligence (AI) is a field where:",
+   "options": [
+    "A computer system takes on characteristics of human intelligence",
+    "A person learns to type faster by using computer keyboard software",
+    "Data is deleted",
+    "Networks are built"
+   ],
+   "correct": 0,
+   "explanation": "AI تحاكي الذكاء البشري.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "Systems Development (SDLC)",
+   "question": "The correct order of the systems development life cycle is:",
+   "options": [
+    "Design, Analysis, Investigation, Testing",
+    "Construction, Disposition, Design",
+    "Investigation, Analysis, Design, Construction, Integration & Testing, Implementation, Operation & Maintenance, Disposition",
+    "Testing, Investigation, Implementation"
+   ],
+   "correct": 2,
+   "explanation": "ثمان مراحل. لاحظ أن Disposition هي الأخيرة.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "T-L03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "Systems Development (SDLC)",
+   "question": "Systems analysis involves:",
+   "options": [
+    "Installing the new hardware and software and putting them into operation",
+    "Retiring the system",
+    "Writing the user manual",
+    "Studying the existing system and defining system requirements"
+   ],
+   "correct": 3,
+   "explanation": "Analysis = دراسة النظام الحالي ومقابلة المستخدمين لتحديد المتطلبات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "Systems Development (SDLC)",
+   "question": "Which SDLC phase links all components to show the system meets requirements?",
+   "options": [
+    "Integration and testing",
+    "Design",
+    "Disposition",
+    "Investigation"
+   ],
+   "correct": 0,
+   "explanation": "Integration & Testing = ربط كل المكونات والتحقق من تلبية المتطلبات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "Systems Development (SDLC)",
+   "question": "Disposition refers to:",
+   "options": [
+    "Installing the system and starting its daily operation",
+    "Coding",
+    "Gathering requirements",
+    "Activities at the end of the system's useful life"
+   ],
+   "correct": 3,
+   "explanation": "Disposition = نهاية عمر النظام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Types of IS & Complements",
+   "question": "Word processing and spreadsheet software are examples of:",
+   "options": [
+    "Personal IS",
+    "Group IS",
+    "Enterprise IS",
+    "Supply chain"
+   ],
+   "correct": 0,
+   "explanation": "Personal IS ترفع إنتاجية الفرد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Types of IS & Complements",
+   "question": "Wikis and Web conferencing are examples of:",
+   "options": [
+    "Personal IS",
+    "Enterprise IS",
+    "Group IS",
+    "Reengineering"
+   ],
+   "correct": 2,
+   "explanation": "Group IS تدعم التعاون داخل فريق العمل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Types of IS & Complements",
+   "question": "Which is an organizational complement for IS success?",
+   "options": [
+    "Well-trained workers",
+    "Faster printers",
+    "Cheaper cables",
+    "Larger screens"
+   ],
+   "correct": 0,
+   "explanation": "المكملات: عاملون مدربون، دعم، عمل جماعي، عمليات معاد تصميمها، صلاحيات قرار جديدة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Value Chain & SCM",
+   "question": "Which is a PRIMARY activity in the value chain?",
+   "options": [
+    "Procurement",
+    "Human resource management",
+    "Accounting and finance",
+    "Inbound logistics"
+   ],
+   "correct": 3,
+   "explanation": "الأنشطة الرئيسية: Inbound logistics, Operations, Outbound logistics, Marketing & sales, Service. أما الدعم: technology infrastructure, HR, accounting & finance, procurement.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Value Chain & SCM",
+   "question": "A supply chain is linked together through:",
+   "options": [
+    "Physical flows and information flows",
+    "Only physical flows of goods and materials",
+    "Only money",
+    "Only people"
+   ],
+   "correct": 0,
+   "explanation": "التدفق المادي والمعلوماتي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Value Chain & SCM",
+   "question": "The value chain:",
+   "options": [
+    "Only stores goods in warehouses without changing their value",
+    "Is a type of network",
+    "Reduces value",
+    "Transforms inputs into outputs while increasing value"
+   ],
+   "correct": 3,
+   "explanation": "Value chain سلسلة أنشطة تزيد قيمة المدخلات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Change, BPR & Innovation",
+   "question": "Business Process Reengineering (BPR) is:",
+   "options": [
+    "Small, gradual and continuous improvements to existing business processes",
+    "Buying new hardware",
+    "Training only",
+    "Radical redesign of business processes to achieve breakthrough results"
+   ],
+   "correct": 3,
+   "explanation": "BPR تغيير جذري. أما Continuous improvement فتحسين مستمر تدريجي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Change, BPR & Innovation",
+   "question": "Innovation is:",
+   "options": [
+    "Copying competitors' existing products and processes without adding any new ideas",
+    "Avoiding change",
+    "Reducing staff",
+    "Applying new ideas to products, processes and activities to increase value"
+   ],
+   "correct": 3,
+   "explanation": "Innovation = تطبيق أفكار جديدة لزيادة القيمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "Change, BPR & Innovation",
+   "question": "The \"soft side\" of implementing change focuses on:",
+   "options": [
+    "Buying new software and installing it on all PCs",
+    "Network cabling",
+    "Database design",
+    "Helping employees embrace the new system"
+   ],
+   "correct": 3,
+   "explanation": "الجانب الناعم يتعلق بتقبّل الناس للتغيير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Analytics vs BI",
+   "question": "Business analytics is:",
+   "options": [
+    "Extensive use of data and quantitative analysis for fact-based decisions",
+    "Typing reports by hand and filing them without any kind of quantitative analysis",
+    "Hardware repair",
+    "Network design"
+   ],
+   "correct": 0,
+   "explanation": "Analytics = تحليل كمي لدعم قرارات مبنية على الحقائق.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Analytics vs BI",
+   "question": "Large collections of data used in BI include:",
+   "options": [
+    "Keyboards",
+    "Operating systems, compilers and device drivers",
+    "Compilers",
+    "Data warehouses, data marts and data lakes"
+   ],
+   "correct": 3,
+   "explanation": "مصادر بيانات BI: Data warehouses, marts, lakes.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Benefits & Examples",
+   "question": "Kroger's inventory system, which reduced out-of-stock prescriptions, is an example of benefit:",
+   "options": [
+    "Detect fraud",
+    "Increase sales through pricing",
+    "Reduce routing costs",
+    "Improve forecasting"
+   ],
+   "correct": 3,
+   "explanation": "Kroger = تحسين التنبؤ. DaimlerChrysler = زيادة المبيعات. Coca-Cola = خفض التكاليف.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Benefits & Examples",
+   "question": "Coca-Cola Enterprises saved $45 million a year using analytics for:",
+   "options": [
+    "Vehicle-routing optimization",
+    "Price-elasticity models",
+    "Fraud detection",
+    "Inventory visualization"
+   ],
+   "correct": 0,
+   "explanation": "تحسين مسارات المركبات قلّل الوقود وعدد السائقين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Data Scientist & Tools",
+   "question": "First and foremost, effective BI requires:",
+   "options": [
+    "More printers and faster typing for the staff who prepare reports",
+    "Faster typing",
+    "A solid data management program including data governance",
+    "Larger offices"
+   ],
+   "correct": 2,
+   "explanation": "أول مكوّن: إدارة بيانات سليمة وحوكمة بيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "Data Scientist & Tools",
+   "question": "Which is a BI and analytics tool?",
+   "options": [
+    "BIOS",
+    "OLAP",
+    "Kernel",
+    "RAID"
+   ],
+   "correct": 1,
+   "explanation": "الأدوات: Spreadsheets, Reporting & querying, Data visualization, OLAP, Data mining, Dashboards.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "IS Functions & Roles",
+   "question": "The three main functions of a typical IS organization are:",
+   "options": [
+    "Input, process, output",
+    "Operations, development, support",
+    "Plan, build, test",
+    "Sales, HR, finance"
+   ],
+   "correct": 1,
+   "explanation": "Operations وDevelopment وSupport.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "IS Functions & Roles",
+   "question": "Which group handles day-to-day running of IS hardware and capacity planning?",
+   "options": [
+    "Development",
+    "Support",
+    "Marketing",
+    "Operations"
+   ],
+   "correct": 3,
+   "explanation": "Operations تشغّل الأجهزة يومياً وتخطط للسعة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "IS Functions & Roles",
+   "question": "Help desk personnel belong to:",
+   "options": [
+    "Support",
+    "Development",
+    "Operations",
+    "Senior management"
+   ],
+   "correct": 0,
+   "explanation": "Support تخدم المستخدمين وتحل مشاكلهم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "Skills & Certification",
+   "question": "Certification such as CISSP is:",
+   "options": [
+    "A programming language used to write secure network applications",
+    "A process confirming an individual can perform particular tasks",
+    "A type of server",
+    "A database"
+   ],
+   "correct": 1,
+   "explanation": "Certification شهادة تثبت مهارات معينة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q001",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "CPU & Registers",
+   "question": "The three primary elements of the CPU are:",
+   "options": [
+    "RAM, ROM, disk",
+    "Bus, cache, monitor",
+    "Input, output, storage",
+    "ALU, control unit, registers"
+   ],
+   "correct": 3,
+   "explanation": "CPU = ALU + Control Unit + Registers.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q002",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "CPU & Registers",
+   "question": "The ALU performs:",
+   "options": [
+    "Printing",
+    "Long-term storage of files and programs on the hard disk",
+    "Network routing",
+    "Mathematical calculations and logical comparisons"
+   ],
+   "correct": 3,
+   "explanation": "ALU وحدة الحساب والمنطق. وControl Unit تفك التعليمات وتنسق تدفق البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q003",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "CPU & Registers",
+   "question": "Registers are:",
+   "options": [
+    "Network cables that connect the CPU to other computers",
+    "Optical disks",
+    "High-speed storage areas inside the CPU",
+    "Output devices"
+   ],
+   "correct": 2,
+   "explanation": "Registers تخزين فائق السرعة داخل CPU.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q004",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "CPU & Registers",
+   "question": "A bus is:",
+   "options": [
+    "A memory chip that stores data permanently when the power is off",
+    "An operating system",
+    "A set of physical connections shared by hardware components",
+    "A program"
+   ],
+   "correct": 2,
+   "explanation": "Bus = مسار اتصال مشترك بين المكونات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q005",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "Memory & Speed",
+   "question": "Clock speed is measured in:",
+   "options": [
+    "Gigabytes",
+    "Gigahertz (GHz)",
+    "Megapixels",
+    "Watts"
+   ],
+   "correct": 1,
+   "explanation": "GHz = مليارات الدورات في الثانية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q006",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "Memory & Speed",
+   "question": "Which memory is nonvolatile and keeps contents when power is removed?",
+   "options": [
+    "ROM",
+    "RAM",
+    "Registers",
+    "Cache"
+   ],
+   "correct": 0,
+   "explanation": "ROM دائمة، وRAM مؤقتة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q007",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "Memory & Speed",
+   "question": "Primary storage is also called:",
+   "options": [
+    "Secondary storage",
+    "Main memory",
+    "Tape",
+    "Cloud"
+   ],
+   "correct": 1,
+   "explanation": "Primary storage = main memory = memory.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q008",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "Multiprocessing",
+   "question": "A microprocessor that combines two or more independent processors is:",
+   "options": [
+    "Single-core",
+    "Register",
+    "Bus",
+    "Multicore"
+   ],
+   "correct": 3,
+   "explanation": "Multicore يقسم العمل ويرفع الأداء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q009",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "Multiprocessing",
+   "question": "Using many computers owned by different parties to solve one problem is:",
+   "options": [
+    "Parallel computing",
+    "Grid computing",
+    "Virtual server",
+    "Thin client"
+   ],
+   "correct": 1,
+   "explanation": "Grid = حاسبات متعددة، وهو أرخص أسلوب للمعالجة المتوازية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q001",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Secondary Storage",
+   "question": "Which access method requires data to be read in the order it is stored?",
+   "options": [
+    "Direct access",
+    "Random access",
+    "Sequential access",
+    "Parallel access"
+   ],
+   "correct": 2,
+   "explanation": "Sequential مثل الشريط المغناطيسي، وDirect مثل HDD.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q002",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Secondary Storage",
+   "question": "Magnetic tape is now mainly used for:",
+   "options": [
+    "Fast random access to live data",
+    "Backups of critical data",
+    "Gaming",
+    "Printing"
+   ],
+   "correct": 1,
+   "explanation": "الشريط للنسخ الاحتياطي وللتعافي من الكوارث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q003",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Secondary Storage",
+   "question": "RAID is used to:",
+   "options": [
+    "Print faster",
+    "Rebuild lost data if a hard drive fails",
+    "Connect computers to the Internet faster",
+    "Compile code"
+   ],
+   "correct": 1,
+   "explanation": "RAID تنشئ خريطة إعادة بناء للبيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q004",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Secondary Storage",
+   "question": "SSDs compared with HDDs:",
+   "options": [
+    "Use memory chips, less power and faster access",
+    "Use spinning magnetic disks and consume more power",
+    "Are sequential",
+    "Are slower"
+   ],
+   "correct": 0,
+   "explanation": "SSD أسرع وأقل استهلاكاً للطاقة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q005",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Enterprise Storage",
+   "question": "A Storage Area Network (SAN) is:",
+   "options": [
+    "A single external hard drive connected directly to one desktop personal computer",
+    "An operating system",
+    "A laptop",
+    "A high-speed network integrating different storage devices into one system"
+   ],
+   "correct": 3,
+   "explanation": "SAN تدمج HDD وtape وSSD في نظام واحد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q006",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Enterprise Storage",
+   "question": "Storage as a Service means:",
+   "options": [
+    "Buying your own tape drives and storing all backups on site",
+    "A provider rents storage space accessed via the Internet",
+    "Using only USB",
+    "Printing documents"
+   ],
+   "correct": 1,
+   "explanation": "تأجير مساحة تخزين عبر الإنترنت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q007",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Types of Computers",
+   "question": "A thin client is:",
+   "options": [
+    "A powerful workstation with large local hard drives and a fast processor",
+    "A supercomputer",
+    "A low-cost, centrally managed computer with no local storage drives",
+    "A server farm"
+   ],
+   "correct": 2,
+   "explanation": "Thin client تناسب بيئة cloud.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q008",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Types of Computers",
+   "question": "Which computers have the fastest processing speed and highest performance?",
+   "options": [
+    "Mainframes",
+    "Laptops",
+    "Supercomputers",
+    "Servers"
+   ],
+   "correct": 2,
+   "explanation": "Supercomputers الأقوى، وMainframe يخدم مئات المستخدمين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q009",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Types of Computers",
+   "question": "A virtual server:",
+   "options": [
+    "Combines many physical servers together into one large physical server farm",
+    "Logically divides one physical server into multiple logical servers",
+    "Is a mobile phone",
+    "Is a data center"
+   ],
+   "correct": 1,
+   "explanation": "Virtual server = تقسيم منطقي لخادم واحد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q010",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "Types of Computers",
+   "question": "Green computing is concerned with:",
+   "options": [
+    "Building faster CPUs and larger data centers regardless of their energy consumption",
+    "Efficient and environmentally responsible design, use and disposal of IS products",
+    "Faster CPUs",
+    "Free software"
+   ],
+   "correct": 1,
+   "explanation": "Green computing = صديق للبيئة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q001",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "System Software",
+   "question": "The kernel is:",
+   "options": [
+    "The heart of the operating system controlling critical processes",
+    "A utility program that the user runs to scan and defragment disks",
+    "Middleware",
+    "An application"
+   ],
+   "correct": 0,
+   "explanation": "Kernel قلب نظام التشغيل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q002",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "System Software",
+   "question": "Which software provides messaging so different applications can exchange data?",
+   "options": [
+    "Utility",
+    "Compiler",
+    "Spreadsheet",
+    "Middleware"
+   ],
+   "correct": 3,
+   "explanation": "Middleware أدّى لظهور SOA.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q003",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "System Software",
+   "question": "System software includes:",
+   "options": [
+    "Word processing, spreadsheets and presentation tools",
+    "Games only",
+    "Operating systems, utilities, middleware",
+    "Websites"
+   ],
+   "correct": 2,
+   "explanation": "System software تنسق عمل الأجهزة والبرامج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q004",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "Application Software",
+   "question": "One-of-a-kind software designed for a specific application and owned by its user is:",
+   "options": [
+    "Proprietary software",
+    "Off-the-shelf software",
+    "Open-source",
+    "SaaS"
+   ],
+   "correct": 0,
+   "explanation": "Proprietary للاحتياجات الفريدة، وOff-the-shelf للاحتياجات المشتركة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q005",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "Application Software",
+   "question": "Software as a Service (SaaS) allows businesses to:",
+   "options": [
+    "Buy the source code and run it on their own servers",
+    "Build hardware",
+    "Subscribe to Web-delivered application software",
+    "Repair bugs"
+   ],
+   "correct": 2,
+   "explanation": "SaaS = اشتراك في تطبيق عبر الويب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q006",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "Application Software",
+   "question": "Software supporting teamwork across locations is:",
+   "options": [
+    "Personal application software",
+    "Utility",
+    "Kernel",
+    "Workgroup application software"
+   ],
+   "correct": 3,
+   "explanation": "Workgroup = لدعم الفريق.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q001",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "Bugs",
+   "question": "A software bug is:",
+   "options": [
+    "A virus that is deliberately installed to damage the computer",
+    "A hardware part",
+    "A defect keeping a program from performing as users expect",
+    "A license"
+   ],
+   "correct": 2,
+   "explanation": "Bug = عيب في البرنامج. وهي حتمية ما دام البشر يبرمجون.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q002",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "Bugs",
+   "question": "To reduce the impact of bugs you should:",
+   "options": [
+    "Never update",
+    "Ignore errors",
+    "Register software and install the latest updates and patches",
+    "Buy the newest release immediately on the first day it comes out"
+   ],
+   "correct": 2,
+   "explanation": "سجّل البرنامج وثبّت التحديثات. وقد يفيد الانتظار قبل شراء الإصدار الجديد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q003",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "Licenses & Open Source",
+   "question": "When you buy software you usually:",
+   "options": [
+    "Own the source code and all rights to the program",
+    "Can copy it freely",
+    "Receive a license to use it, not ownership",
+    "Can resell it"
+   ],
+   "correct": 2,
+   "explanation": "الترخيص يمنح حق الاستخدام فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q004",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "Licenses & Open Source",
+   "question": "Open-source software is:",
+   "options": [
+    "Always paid",
+    "Distributed with source code available to study and change",
+    "Closed source software whose code is kept secret by the vendor",
+    "Only for banks"
+   ],
+   "correct": 1,
+   "explanation": "Open-source مفتوح المصدر، وعادة مجاني.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q005",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "Licenses & Open Source",
+   "question": "The biggest stumbling block for open-source in companies is:",
+   "options": [
+    "Cost",
+    "Software support",
+    "Speed",
+    "Source code"
+   ],
+   "correct": 1,
+   "explanation": "الرخصة التجارية تأتي بضمان ودعم، والمفتوح لا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "Which statement best defines data?",
+   "options": [
+    "Data organized and processed so that it has additional value beyond the individual facts",
+    "Understanding and awareness gained through experience, education, or learning",
+    "A set of logically related tasks performed to achieve a defined outcome",
+    "Raw facts that represent real-world things, such as an employee number"
+   ],
+   "correct": 3,
+   "explanation": "البيانات (Data) هي حقائق خام تمثل أشياء من العالم الحقيقي، مثل رقم الموظف أو عدد ساعات العمل. أما بقية الخيارات فتصف المعلومات والمعرفة والعملية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "According to the lecture, what is information?",
+   "options": [
+    "Raw facts such as an inventory part number or total hours worked",
+    "The understanding, awareness, or familiarity gained through experience and learning, rather than through organized facts",
+    "A set of interrelated components that collect, process, store, and disseminate data",
+    "A collection of data organized and processed so that it has additional value beyond the individual facts"
+   ],
+   "correct": 3,
+   "explanation": "المعلومات (Information) هي بيانات جرى تنظيمها ومعالجتها فأصبحت لها قيمة إضافية تتجاوز قيمة الحقائق المفردة. الخيارات الأخرى تصف البيانات والمعرفة ونظام المعلومات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "In the lecture, what is a process?",
+   "options": [
+    "A collection of raw facts that represent real-world things",
+    "A set of logically related tasks performed to achieve a defined outcome",
+    "A strategy for gathering, storing, and sharing an organization's collective knowledge",
+    "A program that controls the operation of computer hardware"
+   ],
+   "correct": 1,
+   "explanation": "العملية (Process) مجموعة مهام مترابطة منطقياً تُنفَّذ لتحقيق نتيجة محددة، ومثّلت لها المحاضرة بسكة القطار. الخيارات الأخرى تصف مفاهيم مختلفة كالبيانات وإدارة المعرفة وبرمجيات النظم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "Which formula does the lecture give for knowledge?",
+   "options": [
+    "Knowledge = Data + Hardware + Software",
+    "Knowledge = Information + Understanding + Experience",
+    "Knowledge = Data + Process + Feedback",
+    "Knowledge = Information + Procedures + People"
+   ],
+   "correct": 1,
+   "explanation": "تلخص المحاضرة المعرفة (Knowledge) بأنها المعلومات مضافاً إليها الفهم والخبرة. مثالها: معرفة أن الماء يغلي عند 100 درجة (معلومة) وفهم سبب ذلك (فهم).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "In what order does the lecture say data is transformed into information?",
+   "options": [
+    "Organize the data, manipulate it, then select it",
+    "Store the data, delete duplicates, then print it",
+    "Collect the data, encrypt it, then archive it",
+    "Select the data, organize it, then manipulate it"
+   ],
+   "correct": 3,
+   "explanation": "يبدأ تحويل البيانات إلى معلومات باختيار البيانات (select) ثم تنظيمها (organize) ثم معالجتها (manipulate)، وهذا هو الترتيب المذكور في المحاضرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "البيانات والمعلومات والمعرفة",
+   "question": "Which statement best describes knowledge management?",
+   "options": [
+    "A strategy by which an organization gathers, organizes, stores, analyzes, and shares its collective knowledge and experience",
+    "A strategy by which an organization recruits, hires, trains, and retains professionals in science, engineering, and business",
+    "A program that converts raw data into standard reports for middle managers",
+    "A procedure for testing a new system before it is installed in production"
+   ],
+   "correct": 0,
+   "explanation": "إدارة المعرفة (Knowledge management) استراتيجية تجمع بها المنظمة معارفها وخبراتها الجماعية وتنظمها وتخزنها وتحللها وتشاركها. أما توظيف المهنيين فيتعلق بعمال المعرفة (knowledge workers) لا بإدارة المعرفة.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "Which characteristic of valuable information means that it contains all the important facts?",
+   "options": [
+    "Accurate",
+    "Reliable",
+    "Complete",
+    "Verifiable"
+   ],
+   "correct": 2,
+   "explanation": "المعلومات الكاملة (Complete) تحتوي على جميع الحقائق المهمة. أما Accurate فتعني الخلو من الأخطاء، وReliable أن المستخدمين يثقون بها، وVerifiable إمكانية التحقق من صحتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "Information that can be used for a variety of purposes is described as:",
+   "options": [
+    "Simple",
+    "Flexible",
+    "Timely",
+    "Accessible"
+   ],
+   "correct": 1,
+   "explanation": "المعلومات المرنة (Flexible) يمكن استخدامها لأغراض متعددة. وتعني Simple أنها غير معقدة، وTimely أنها تصل عند الحاجة، وAccessible أن المستخدمين المصرّح لهم يصلون إليها بسهولة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "How does the lecture relate information technology (IT) to information systems (IS)?",
+   "options": [
+    "IT components such as hardware, software, databases, and networks are used to build information systems such as payroll or inventory systems",
+    "Information systems such as payroll or inventory systems are used to build IT components such as hardware, software, databases, and networks",
+    "IT is the collection of people and procedures that use information systems built from software",
+    "Information systems are built from hardware alone, while IT consists of software and data"
+   ],
+   "correct": 0,
+   "explanation": "يوضح الشكل في المحاضرة أن تقنية المعلومات (IT) من عتاد وبرمجيات وقواعد بيانات وشبكات تُستخدم لبناء نظم المعلومات (IS) مثل نظام الرواتب والمخزون والتسويق وخدمة العملاء.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "According to the lecture, the value of information is directly linked to:",
+   "options": [
+    "The amount of storage space it occupies",
+    "The number of users who are allowed to access it",
+    "How it helps decision makers achieve their organization's goals",
+    "The cost of the hardware that produces it"
+   ],
+   "correct": 2,
+   "explanation": "قيمة المعلومات (Value of information) ترتبط مباشرة بمدى مساعدتها صانعي القرار على تحقيق أهداف المنظمة، وليس بحجمها أو بتكلفة العتاد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q011",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "In an information system, what is feedback?",
+   "options": [
+    "The activity of gathering and capturing raw data from inside or outside the system",
+    "The conversion or transformation of raw data into useful outputs",
+    "Information from the system that is used to make changes to input or processing activities",
+    "The production of useful information, usually as documents and reports for users"
+   ],
+   "correct": 2,
+   "explanation": "التغذية الراجعة (Feedback) معلومات من النظام تُستخدم لتعديل أنشطة المدخلات أو المعالجة. أما جمع البيانات الخام فهو input، والتحويل هو processing، وإنتاج التقارير هو output.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q012",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Data, Information & Knowledge",
+   "topic": "خصائص المعلومات ونظام المعلومات",
+   "question": "Which list shows the elements of an information system given in Lecture 1?",
+   "options": [
+    "Hardware, software, data, people, and procedures",
+    "Hardware, software, data, networks, and cloud",
+    "Hardware, software, people, procedures, and feedback",
+    "Data, information, knowledge, people, and process"
+   ],
+   "correct": 0,
+   "explanation": "عناصر نظام المعلومات في المحاضرة الأولى هي: العتاد (Hardware) والبرمجيات (Software) والبيانات (Data) والأفراد (People) والإجراءات (Procedures).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "What is a computer-based information system (CBIS)?",
+   "options": [
+    "A single set of hardware, software, databases, telecommunications, people, and procedures configured to collect, manipulate, store, and process data into information",
+    "A set of computer programs that govern the operation of the computer",
+    "An internal network based on Web technologies, hardware, and software that lets people within an organization communicate, exchange information, and work together on projects",
+    "A network of links on the Internet to documents containing text, graphics, video, and sound"
+   ],
+   "correct": 0,
+   "explanation": "نظام المعلومات المعتمد على الحاسوب (CBIS) مجموعة واحدة من العتاد والبرمجيات وقواعد البيانات والاتصالات والأفراد والإجراءات، مهيأة لجمع البيانات ومعالجتها وتخزينها وتحويلها إلى معلومات. وتسميه المحاضرة أيضاً technology infrastructure.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "Which components does the lecture say information technology (IT) refers to?",
+   "options": [
+    "Hardware, software, people, and procedures",
+    "Hardware, software, databases, and telecommunications",
+    "People, procedures, databases, and telecommunications",
+    "Hardware and software only, without databases or telecommunications"
+   ],
+   "correct": 1,
+   "explanation": "تقنية المعلومات (IT) تشير في المحاضرة إلى العتاد والبرمجيات وقواعد البيانات والاتصالات، بينما يضيف CBIS إليها الأفراد والإجراءات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "Which pair correctly gives the two primary types of software with an example of each?",
+   "options": [
+    "System software such as Microsoft Windows, and application software such as Microsoft Excel",
+    "System software such as Microsoft Excel, and application software such as Microsoft Windows",
+    "Utility software such as Microsoft Windows, and middleware such as Microsoft Excel",
+    "Proprietary software such as Microsoft Windows, and open-source software such as Microsoft Excel"
+   ],
+   "correct": 0,
+   "explanation": "النوعان الأساسيان للبرمجيات: برمجيات النظم (System software) مثل Windows، وبرمجيات التطبيقات (Application software) مثل Excel التي تنجز مهام محددة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "Which statement describes cloud computing in the lecture?",
+   "options": [
+    "Software and data storage run only on computers owned and housed by the user's organization, never on outside hardware",
+    "Software and data storage are provided over the Internet and run on another organization's computer hardware",
+    "An internal network that lets people within an organization exchange information",
+    "A network of links to documents controlled by thousands of Web servers"
+   ],
+   "correct": 1,
+   "explanation": "في الحوسبة السحابية (Cloud computing) تُقدَّم البرمجيات وتخزين البيانات عبر الإنترنت وتعمل على عتاد تملكه جهة أخرى، مع سهولة الوصول إليها.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "Which statement about telecommunications matches the lecture?",
+   "options": [
+    "It is limited to wired transmissions of signals between computers inside a single building and cannot use wireless or satellite transmissions",
+    "It is the electronic transmission of signals for communications and can take place through wired, wireless, and satellite transmissions",
+    "It is the collection of programs that govern the operation of the computer",
+    "It refers only to the public Internet and excludes private organizational networks"
+   ],
+   "correct": 1,
+   "explanation": "الاتصالات (Telecommunications) هي النقل الإلكتروني للإشارات لأغراض الاتصال، وتتم عبر الوسائط السلكية واللاسلكية والأقمار الصناعية.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "What distinguishes an extranet from an intranet?",
+   "options": [
+    "An extranet is open to anyone on the Internet without authorization, while an intranet is restricted to a company's own employees",
+    "An extranet lets selected outsiders such as business partners and customers access authorized resources of a company's intranet",
+    "An extranet connects only the computers inside one building",
+    "An intranet is based on Web technologies, while an extranet is not"
+   ],
+   "correct": 1,
+   "explanation": "الإنترانت (Intranet) شبكة داخلية مبنية على تقنيات الويب لأفراد المنظمة، أما الإكسترانت (Extranet) فتسمح لأطراف خارجية مختارة كالشركاء والعملاء بالوصول إلى موارد مصرح بها من الإنترانت.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "مكونات CBIS",
+   "question": "Which element does the lecture call the most important in computer-based information systems?",
+   "options": [
+    "Hardware",
+    "Software",
+    "People",
+    "Databases"
+   ],
+   "correct": 2,
+   "explanation": "تصف المحاضرة الأفراد (People) بأنهم العنصر الأهم في CBIS، فالنظم الجيدة تمكّن الأشخاص العاديين من تحقيق نتائج غير عادية، ويدير قسم نظم المعلومات رئيس يسمى CIO.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "أنواع CBIS ودورها",
+   "question": "Which type of CBIS handles daily routine transactions such as payroll and billing?",
+   "options": [
+    "Transaction Processing Systems (TPS)",
+    "Management Information Systems (MIS)",
+    "Executive Information Systems (EIS)",
+    "Knowledge Management Systems (KMS)"
+   ],
+   "correct": 0,
+   "explanation": "نظم معالجة المعاملات (TPS) تتولى المعاملات الروتينية اليومية مثل الرواتب والفواتير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "أنواع CBIS ودورها",
+   "question": "Which type of CBIS supports complex decision-making with analytical models and data?",
+   "options": [
+    "Management Information Systems (MIS)",
+    "Transaction Processing Systems (TPS)",
+    "Decision Support Systems (DSS)",
+    "Office Automation Systems (OAS)"
+   ],
+   "correct": 2,
+   "explanation": "نظم دعم القرار (DSS) تدعم القرارات المعقدة باستخدام نماذج تحليلية وبيانات، بينما تقدم MIS تقارير ملخصة للإدارة الوسطى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "أنواع CBIS ودورها",
+   "question": "Email and word processing are given as examples of which type of CBIS?",
+   "options": [
+    "Knowledge Management Systems (KMS)",
+    "Transaction Processing Systems (TPS)",
+    "Office Automation Systems (OAS)",
+    "Executive Information Systems (EIS)"
+   ],
+   "correct": 2,
+   "explanation": "نظم أتمتة المكاتب (OAS) تسهّل الاتصال وإدارة البيانات، ومن أمثلتها البريد الإلكتروني ومعالجة النصوص.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q011",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "أنواع CBIS ودورها",
+   "question": "Which of the following is listed as a role of a CBIS in organizations?",
+   "options": [
+    "It replaces most of the staff in the IS department",
+    "It replaces the decisions of middle management with automatic reports",
+    "It enables automation of repetitive tasks",
+    "It guarantees a competitive advantage even when information is late or inaccurate"
+   ],
+   "correct": 2,
+   "explanation": "من أدوار CBIS في المنظمات: تمكين أتمتة المهام المتكررة، وتحسين الكفاءة، ودعم اتخاذ القرار على كل المستويات (لا استبداله)، وتحقيق ميزة تنافسية عبر معلومات دقيقة وفي وقتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q012",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "CBIS",
+   "topic": "أنواع CBIS ودورها",
+   "question": "Which pairing of a sector and a CBIS example matches the lecture?",
+   "options": [
+    "Education: Learning Management Systems (LMS)",
+    "Healthcare: Learning Management Systems (LMS)",
+    "Banking: Electronic Medical Records (EMR)",
+    "Retail: e-Government portals"
+   ],
+   "correct": 0,
+   "explanation": "أمثلة المحاضرة: التعليم مع نظم إدارة التعلم (LMS)، والرعاية الصحية مع السجلات الطبية الإلكترونية (EMR)، والبنوك مع الصرافات والخدمات المصرفية عبر الإنترنت، وبيع التجزئة مع إدارة المخزون ونقاط البيع، والحكومة مع بوابات الحكومة الإلكترونية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "A business transaction executed electronically between a company and an individual consumer is classified as:",
+   "options": [
+    "Business-to-business (B2B)",
+    "Consumer-to-consumer (C2C)",
+    "Business-to-consumer (B2C)",
+    "Consumer-to-public sector"
+   ],
+   "correct": 2,
+   "explanation": "التجارة الإلكترونية (e-commerce) تشمل B2B بين الشركات، وB2C بين الشركة والمستهلك، وC2C بين المستهلكين، إضافة إلى المعاملات مع القطاع العام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "What is mobile commerce (m-commerce)?",
+   "options": [
+    "Any business transaction executed between two companies over the Internet",
+    "The process of getting supplies electronically",
+    "The use of mobile, wireless devices to place orders and conduct business",
+    "Using information systems to perform accounting, finance, and human resource tasks"
+   ],
+   "correct": 2,
+   "explanation": "التجارة عبر الهاتف (m-commerce) هي استخدام الأجهزة المحمولة اللاسلكية لتقديم الطلبات وإجراء الأعمال. وتصف الخيارات الأخرى B2B وe-procurement وe-business.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "How does electronic business (e-business) go beyond e-commerce?",
+   "options": [
+    "It uses information systems and the Internet to perform all business tasks, such as accounting, finance, marketing, and human resources",
+    "It restricts online business activity to the process of getting supplies and raw materials from vendors and paying them over the Internet",
+    "It excludes the use of mobile and wireless devices and the Internet",
+    "It covers only online purchases made by individual consumers from companies"
+   ],
+   "correct": 0,
+   "explanation": "الأعمال الإلكترونية (e-business) أوسع من e-commerce وe-procurement، إذ تستخدم نظم المعلومات والإنترنت لأداء جميع المهام التجارية كالمحاسبة والمالية والتسويق والموارد البشرية.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "What is an enterprise resource planning (ERP) system?",
+   "options": [
+    "A system that provides standard reports to managers using data from transaction processing",
+    "A set of integrated programs that manages the vital business operations of an entire multisite, global organization",
+    "A collection of models used to support one specific problem-related decision",
+    "A system that stores and retrieves organizational knowledge to improve collaboration"
+   ],
+   "correct": 1,
+   "explanation": "نظام تخطيط موارد المؤسسة (ERP) مجموعة برامج متكاملة تدير العمليات الحيوية لمنظمة عالمية متعددة المواقع، ومن فوائده تسهيل تبني عمليات عمل محسّنة وزيادة الوصول إلى بيانات في وقتها لاتخاذ القرار.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "What does a typical management information system (MIS) provide, and from what data?",
+   "options": [
+    "Problem-specific analytical models built only from external data",
+    "Strategic dashboards created directly by top management",
+    "Standard reports generated with data from the TPS or ERP",
+    "Raw transactions entered by customers on a website"
+   ],
+   "correct": 2,
+   "explanation": "نظام المعلومات الإدارية (MIS) يقدم عادة تقارير قياسية للمديرين معتمداً على بيانات من TPS أو ERP.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "Which contrast between an MIS and a DSS does the lecture make?",
+   "options": [
+    "An MIS helps a manager \"do the right thing,\" while a DSS helps an organization \"do things right\"",
+    "An MIS supports one-time problems, while a DSS processes daily transactions",
+    "An MIS is used by customers, while a DSS is used by suppliers",
+    "An MIS helps an organization \"do things right,\" while a DSS helps a manager \"do the right thing\""
+   ],
+   "correct": 3,
+   "explanation": "تركز DSS على اتخاذ قرارات فعالة: فبينما تساعد MIS المنظمة على \"فعل الأشياء بشكل صحيح\"، تساعد DSS المدير على \"فعل الشيء الصحيح\".",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "نظم الأعمال",
+   "question": "Which three elements can a decision support system (DSS) include?",
+   "options": [
+    "A transaction file, a report generator, and a payroll module",
+    "A model base, a server farm, and a help desk",
+    "A database, a knowledge base, and an ERP module",
+    "A model base, a database, and a user interface"
+   ],
+   "correct": 3,
+   "explanation": "قد يتضمن DSS قاعدة نماذج (model base) وقاعدة بيانات (database) وواجهة مستخدم (user interface)، ويُدار الأول ببرنامج MMS والثاني بنظام DBMS.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "دورة حياة تطوير النظم (SDLC)",
+   "question": "Which step of the systems development life cycle studies the existing system to uncover its strengths and weaknesses and defines the system requirements?",
+   "options": [
+    "Systems design",
+    "Construction",
+    "Systems analysis",
+    "Implementation"
+   ],
+   "correct": 2,
+   "explanation": "في تحليل النظم (Systems analysis) تُدرس المنظومة الحالية وتُجرى مقابلات مع المستخدمين لتحديد ما يجب أن يفعله النظام، وهو ما يُسمى تحديد متطلبات النظام (system requirements).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "دورة حياة تطوير النظم (SDLC)",
+   "question": "Which tasks belong to the construction step?",
+   "options": [
+    "Interviewing users to define the system requirements",
+    "Linking all components together to show that the whole system meets user and business requirements before installation",
+    "Retiring the system at the end of its useful life",
+    "Acquiring and installing hardware and software, coding and testing programs, and loading data into databases"
+   ],
+   "correct": 3,
+   "explanation": "في مرحلة البناء (Construction) يُحوَّل التصميم إلى نظام يعمل: شراء العتاد والبرمجيات وتثبيتها، وبرمجة البرامج واختبارها، وتحميل البيانات في قواعد البيانات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "دورة حياة تطوير النظم (SDLC)",
+   "question": "What is the purpose of the integration and testing step?",
+   "options": [
+    "To install the new system into the actual production computer environment where it will run and be used every day by the business users",
+    "To convert the system design into an operational information system",
+    "To identify and make the changes needed because of errors or new user requirements",
+    "To link all components of the system and demonstrate that the system as a whole meets user and business requirements"
+   ],
+   "correct": 3,
+   "explanation": "التكامل والاختبار (Integration and testing) يربط مكونات النظام معاً ليثبت أن النظام ككل يلبي متطلبات المستخدمين والأعمال. أما التثبيت في بيئة الإنتاج فهو implementation.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L03-Q011",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "دورة حياة تطوير النظم (SDLC)",
+   "question": "Installing the new system into the actual production environment and resolving the problems found during integration and testing is called:",
+   "options": [
+    "Construction",
+    "Operation and maintenance",
+    "Disposition",
+    "Implementation"
+   ],
+   "correct": 3,
+   "explanation": "التنفيذ (Implementation) يعني تثبيت النظام الجديد في بيئة الإنتاج الفعلية وحل المشكلات التي ظهرت في مرحلة التكامل والاختبار.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q012",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Business Information Systems",
+   "topic": "دورة حياة تطوير النظم (SDLC)",
+   "question": "Which step of the systems development life cycle aims to gain a clear understanding of the specifics of the problem to be solved or the opportunity to be addressed?",
+   "options": [
+    "Systems design",
+    "Systems investigation",
+    "Integration and testing",
+    "Disposition"
+   ],
+   "correct": 1,
+   "explanation": "هدف مرحلة الاستقصاء (Systems investigation) فهم واضح لتفاصيل المشكلة المطلوب حلها أو الفرصة المراد استغلالها، وتليها مرحلة التحليل (analysis) التي تحدد متطلبات النظام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "أنواع النظم والمنظمة",
+   "question": "Which type of information system improves the productivity of individual users in performing stand-alone tasks?",
+   "options": [
+    "Group IS",
+    "Personal IS",
+    "Enterprise IS",
+    "Customer-facing IS"
+   ],
+   "correct": 1,
+   "explanation": "النظم الشخصية (Personal IS) تحسّن إنتاجية الأفراد في مهام مستقلة، ومن أمثلتها برامج معالجة النصوص والعروض والجداول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "أنواع النظم والمنظمة",
+   "question": "Web conferencing software, wikis, and electronic corporate directories are examples of:",
+   "options": [
+    "Personal IS",
+    "Group IS",
+    "Enterprise IS",
+    "Decision support systems"
+   ],
+   "correct": 1,
+   "explanation": "نظم المجموعات (Group IS) تحسّن الاتصال وتدعم التعاون بين أعضاء فريق العمل، ومن أمثلتها برامج المؤتمرات عبر الويب والويكي والأدلة المؤسسية الإلكترونية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "أنواع النظم والمنظمة",
+   "question": "Which of the following is listed as an organizational complement for the successful use of an information system?",
+   "options": [
+    "Redesigned processes for the new system",
+    "A faster Internet connection",
+    "A larger number of servers",
+    "An open-source license"
+   ],
+   "correct": 0,
+   "explanation": "المكملات التنظيمية (Organizational complements) هي: عاملون مدرَّبون، ودعم للنظام، وعمل جماعي أفضل، وعمليات معاد تصميمها للنظام الجديد، وصلاحيات قرار جديدة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "أنواع النظم والمنظمة",
+   "question": "What does \"structured\" mean in the lecture's definition of an organization?",
+   "options": [
+    "There are defined relationships between members and activities, and procedures assign roles, responsibilities, and authority",
+    "All members of the organization must work together in the same physical building",
+    "Every member has exactly the same roles, responsibilities, and level of authority, so no procedures are needed to assign them",
+    "The organization must have a formal information systems department that reports to the CIO"
+   ],
+   "correct": 0,
+   "explanation": "المنظمة (Organization) مجموعة أفراد مُهيكلة ومُدارة لتحقيق رسالتها، والهيكلة تعني وجود علاقات محددة بين الأعضاء وأنشطتهم وإجراءات تحدد الأدوار والمسؤوليات والسلطة.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "سلسلة القيمة والتوريد",
+   "question": "What is the value chain?",
+   "options": [
+    "The flow of money from customers to suppliers through the organization's accounting systems, recorded at each step of a sale",
+    "A list of an organization's suppliers ranked by the cost of their raw materials",
+    "The set of IS roles and job titles from the CIO down to the help desk personnel",
+    "A series of activities an organization performs to transform inputs into outputs so that the value of the input is increased"
+   ],
+   "correct": 3,
+   "explanation": "سلسلة القيمة (Value chain) سلسلة أنشطة تؤديها المنظمة لتحويل المدخلات إلى مخرجات بحيث تزداد قيمة المدخل.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "سلسلة القيمة والتوريد",
+   "question": "Which list gives the primary activities of the supply chain?",
+   "options": [
+    "Technology infrastructure, human resource management, accounting and finance, and procurement",
+    "Inbound logistics, operations, outbound logistics, marketing and sales, and service",
+    "Investigation, analysis, design, construction, and testing",
+    "Inbound logistics, operations, procurement, accounting, and service"
+   ],
+   "correct": 1,
+   "explanation": "الأنشطة الأساسية في سلسلة التوريد (Supply chain) هي: inbound logistics وoperations وoutbound logistics وmarketing and sales وservice، وهي مرتبطة مباشرة بإنشاء المنتج أو الخدمة وتسليمها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "سلسلة القيمة والتوريد",
+   "question": "Which of the following is one of the four support activities of the supply chain?",
+   "options": [
+    "Outbound logistics",
+    "Marketing and sales",
+    "Procurement",
+    "Operations"
+   ],
+   "correct": 2,
+   "explanation": "الأنشطة الداعمة الأربعة: البنية التقنية (technology infrastructure) وإدارة الموارد البشرية والمحاسبة والمالية والمشتريات (procurement).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "سلسلة القيمة والتوريد",
+   "question": "In supply chain management (SCM), what do information flows allow participants to do?",
+   "options": [
+    "Transform, move, and store supplies and raw materials along the supply chain",
+    "Physically move finished products between warehouses and retail stores",
+    "Communicate their plans, coordinate their work, and manage the efficient flow of goods and material",
+    "Replace suppliers automatically with competing suppliers whenever raw material prices or delivery times change"
+   ],
+   "correct": 2,
+   "explanation": "التدفقات المعلوماتية (Information flows) تتيح للمشاركين إبلاغ خططهم وتنسيق عملهم وإدارة تدفق البضائع بكفاءة، أما التدفقات المادية (Physical flows) فتشمل التحويل والنقل والتخزين.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "التغيير والابتكار",
+   "question": "Which definition matches innovation?",
+   "options": [
+    "The radical redesign of business processes and organizational structures to achieve a breakthrough in business results",
+    "Constantly seeking ways to improve business processes",
+    "The application of new ideas to the products, processes, and activities of a firm, leading to increased value",
+    "Work designed to help employees embrace a new information system"
+   ],
+   "correct": 2,
+   "explanation": "الابتكار (Innovation) هو تطبيق أفكار جديدة على منتجات المنظمة وعملياتها وأنشطتها بما يزيد القيمة. والخيارات الأخرى تصف إعادة الهندسة والتحسين المستمر والجانب الناعم للتغيير.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "التغيير والابتكار",
+   "question": "Business process reengineering (BPR) is best described as:",
+   "options": [
+    "Small ongoing adjustments that constantly improve the existing business processes over time without ever changing the organization's structure or values",
+    "Training employees and managers to accept and use a new software package successfully",
+    "The application of new ideas to the products, processes, and activities of the firm to increase value",
+    "The radical redesign of business processes, organizational structures, information systems, and values to achieve a breakthrough in business results"
+   ],
+   "correct": 3,
+   "explanation": "إعادة هندسة العمليات (BPR أو process redesign) تعني إعادة تصميم جذرية للعمليات والهياكل ونظم المعلومات والقيم لتحقيق قفزة في النتائج.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L04-Q011",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "التغيير والابتكار",
+   "question": "What characterizes continuous improvement?",
+   "options": [
+    "One radical redesign of the whole organization's processes, structures, and values",
+    "Replacing all of the organization's information systems at once with a new enterprise system",
+    "Changing only the firm's products and services and never its internal processes",
+    "Constantly seeking ways to improve business processes and add value to products and services"
+   ],
+   "correct": 3,
+   "explanation": "التحسين المستمر (Continuous improvement) يعني البحث الدائم عن طرق لتحسين العمليات وإضافة قيمة للمنتجات والخدمات، بخلاف إعادة الهندسة الجذرية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q012",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "IS in Organizations",
+   "topic": "التغيير والابتكار",
+   "question": "According to the \"soft side\" of implementing change, when does change succeed?",
+   "options": [
+    "When people accept the need for change and believe it will improve their productivity and help them meet customers' needs",
+    "When the new system passes all of its technical tests and is installed on schedule, regardless of how users feel about it",
+    "When the old system is removed immediately so that nobody can keep using it",
+    "When senior management announces the change and approves the budget for it"
+   ],
+   "correct": 0,
+   "explanation": "الجانب الناعم (Soft side) للتغيير: لا ينجح التغيير إلا حين يقتنع الناس بالحاجة إليه ويؤمنون بأنه سيحسّن إنتاجيتهم ويخدم عملاءهم.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "تحليلات الأعمال وذكاء الأعمال (BI)",
+   "question": "What is business analytics?",
+   "options": [
+    "A collection of programs that record and process daily business transactions such as customer orders and payroll",
+    "The extensive use of data and quantitative analysis to support fact-based decision making within organizations",
+    "A method for storing backups of critical data",
+    "The physical movement of goods through the supply chain"
+   ],
+   "correct": 1,
+   "explanation": "تحليلات الأعمال (Business analytics) هي الاستخدام المكثف للبيانات والتحليل الكمي لدعم القرارات المبنية على الحقائق.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "تحليلات الأعمال وذكاء الأعمال (BI)",
+   "question": "Which of the following is listed as a use of business analytics?",
+   "options": [
+    "Explaining why certain results occurred",
+    "Removing the need for data governance",
+    "Replacing managers' decision-making",
+    "Guaranteeing that forecasts contain no errors"
+   ],
+   "correct": 0,
+   "explanation": "تُستخدم التحليلات لفهم الأداء الحالي، وتفسير سبب حدوث نتائج معينة، وتحسين العمليات، والتنبؤ بالنتائج المستقبلية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "تحليلات الأعمال وذكاء الأعمال (BI)",
+   "question": "Which description matches business intelligence (BI)?",
+   "options": [
+    "A single integrated program that records, stores, and processes the daily business transactions of a whole multisite company, from order entry and billing to payroll and inventory control",
+    "A quantitative model used only to forecast future sales from historical sales data",
+    "A network of linked organizations that connects suppliers, manufacturers, and customers",
+    "A wide range of applications, practices, and technologies for extracting, transforming, integrating, visualizing, analyzing, and presenting data to support improved decision making"
+   ],
+   "correct": 3,
+   "explanation": "ذكاء الأعمال (BI) مجموعة واسعة من التطبيقات والممارسات والتقنيات لاستخراج البيانات وتحويلها ودمجها وعرضها وتحليلها لدعم قرارات أفضل، وغالباً من مصادر داخلية وخارجية.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "تحليلات الأعمال وذكاء الأعمال (BI)",
+   "question": "Which collections of data do organizations build for use in BI applications?",
+   "options": [
+    "Server farms, data centers, and grids",
+    "Data files, data sheets, and data tapes",
+    "Data warehouses, data marts, and data lakes",
+    "Registers, buses, and caches"
+   ],
+   "correct": 2,
+   "explanation": "تبني المنظمات مستودعات بيانات (data warehouses) وأسواق بيانات (data marts) وبحيرات بيانات (data lakes) لاستخدامها في تطبيقات BI.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "تحليلات الأعمال وذكاء الأعمال (BI)",
+   "question": "What is the goal of business intelligence?",
+   "options": [
+    "To store the largest possible volume of raw data in data warehouses for later use",
+    "To get the most value out of information and present the results of analysis in an easy-to-understand manner",
+    "To replace the judgment of decision makers with fully automatic decisions",
+    "To present results of the analysis only in technical form for data scientists"
+   ],
+   "correct": 1,
+   "explanation": "هدف BI استخلاص أكبر قيمة من المعلومات وعرض نتائج التحليل بطريقة يفهمها غير المتخصص.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "الفوائد وعالم البيانات والأدوات",
+   "question": "Which of the following is listed as a benefit achieved from BI and analytics?",
+   "options": [
+    "Removing the need for data governance",
+    "Removing all uncertainty from the business environment",
+    "Detecting fraud",
+    "Replacing every spreadsheet with an ERP system"
+   ],
+   "correct": 2,
+   "explanation": "من فوائد BI والتحليلات في المحاضرة: كشف الاحتيال (detect fraud)، وتحسين التنبؤ (forecasting)، وزيادة المبيعات، وخفض التكاليف، مع أمثلة من شركات مثل Kroger وDaimlerChrysler وCoca-Cola.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "الفوائد وعالم البيانات والأدوات",
+   "question": "Which company-and-benefit pairing matches the lecture?",
+   "options": [
+    "Coca-Cola Enterprises: a vehicle-routing optimization system saving about 45 million dollars a year",
+    "Kroger: a price-elasticity model adding about 500 million dollars in sales",
+    "DaimlerChrysler: a vehicle-routing optimization system saving about 45 million dollars a year",
+    "Coca-Cola Enterprises: a price-elasticity model adding about 500 million dollars in sales"
+   ],
+   "correct": 0,
+   "explanation": "وفّرت Coca-Cola Enterprises نحو 45 مليون دولار سنوياً بنظام تحسين مسارات المركبات. أما نموذج مرونة الأسعار (price-elasticity) فكان لـ DaimlerChrysler.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "الفوائد وعالم البيانات والأدوات",
+   "question": "Which description fits a data scientist?",
+   "options": [
+    "Someone who combines strong business acumen, a deep understanding of analytics, and an appreciation of the limits of data, tools, and techniques",
+    "Someone whose work is limited to writing application software for the organization's users",
+    "Someone who manages the entire IS department as a senior executive and aligns its personnel and equipment with the organization's goals and plans",
+    "Someone who operates the data center hardware day to day and plans capacity for upgrades"
+   ],
+   "correct": 0,
+   "explanation": "عالم البيانات (Data scientist) يجمع بين فهم الأعمال وإتقان التحليلات وإدراك حدود البيانات والأدوات، ويسأل باستمرار ويجري تحليلات \"ماذا لو\" ويتحدى الافتراضات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "الفوائد وعالم البيانات والأدوات",
+   "question": "Which component is described as the first and foremost requirement for effective BI and analytics?",
+   "options": [
+    "A large hardware budget",
+    "A solid data management program, including data governance",
+    "A large team of programmers focused on building new applications",
+    "Buying a ready-made, off-the-shelf BI package from a leading vendor"
+   ],
+   "correct": 1,
+   "explanation": "أول مكون مطلوب هو برنامج متين لإدارة البيانات يشمل حوكمة البيانات (data governance)، ثم علماء بيانات مبدعون، ثم التزام قوي من الإدارة باتخاذ القرار المبني على البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "BI & Analytics",
+   "topic": "الفوائد وعالم البيانات والأدوات",
+   "question": "Which set contains only tools named in the lecture for BI and analytics?",
+   "options": [
+    "Spreadsheets, OLAP, data mining, and dashboards",
+    "Spreadsheets, ERP, data mining, and dashboards",
+    "OLAP, SaaS, data mining, and dashboards",
+    "Spreadsheets, OLAP, data mining, and thin clients"
+   ],
+   "correct": 0,
+   "explanation": "أدوات BI المذكورة: spreadsheets وreporting and querying tools وdata visualization tools وOLAP وdata mining وdashboards. أما RAID وgrid computing وmiddleware فمن موضوعات أخرى في المقرر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "المهارات في نظم المعلومات",
+   "question": "Where does the information system worker function, according to the lecture?",
+   "options": [
+    "Entirely inside the data center",
+    "At the intersection of business and technology",
+    "Only within the finance department",
+    "Between the organization and its competitors"
+   ],
+   "correct": 1,
+   "explanation": "يعمل المتخصص في نظم المعلومات عند نقطة التقاء الأعمال والتقنية، فيصمم ويبني الحلول التي تمكّن المنظمة من الاستفادة من تقنية المعلومات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "المهارات في نظم المعلومات",
+   "question": "Why do IS workers often serve as \"translators\"?",
+   "options": [
+    "They convert source code from one programming language to another",
+    "They translate between business needs and technology-based solutions",
+    "They translate user manuals into other languages",
+    "They convert data between different file formats"
+   ],
+   "correct": 1,
+   "explanation": "يحتاج العاملون في نظم المعلومات إلى مهارات تواصل جيدة، وغالباً يكونون مترجمين بين احتياجات الأعمال والحلول التقنية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "المهارات في نظم المعلومات",
+   "question": "Which of the following is listed among specific technical skills for IS workers?",
+   "options": [
+    "Help desk and technical support",
+    "Graphic design and animation",
+    "Financial auditing",
+    "Human resource recruitment"
+   ],
+   "correct": 0,
+   "explanation": "من المهارات التقنية المذكورة: التطبيقات المحمولة وتطوير البرامج والدعم الفني (help desk) وإدارة المشاريع والشبكات وذكاء الأعمال والأمن وWeb 2.0 ومراكز البيانات والاتصالات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "المهارات في نظم المعلومات",
+   "question": "In addition to technical skills, which skills do IS professionals need?",
+   "options": [
+    "Professional accounting certification, sales experience, and detailed knowledge of marketing and advertising campaigns in several industries",
+    "Advanced programming skills in several languages, and nothing beyond the technical side",
+    "Written and verbal communication, an understanding of how organizations operate, and the ability to work with people and in groups",
+    "Hardware repair skills, electrical engineering knowledge, and manual assembly experience"
+   ],
+   "correct": 2,
+   "explanation": "يحتاج المتخصص مع المهارات التقنية إلى التواصل الكتابي والشفهي وفهم عمل المنظمات والقدرة على العمل مع الآخرين ومع المجموعات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L06-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "الأدوار والمسميات والشهادات",
+   "question": "Into which three main functions is the typical IS organization divided?",
+   "options": [
+    "Operations, development, and support",
+    "Analysis, design, and construction",
+    "Input, processing, and output",
+    "Hardware, software, and networking"
+   ],
+   "correct": 0,
+   "explanation": "تنقسم منظمة نظم المعلومات النموذجية إلى ثلاث وظائف رئيسية: التشغيل (operations) والتطوير (development) والدعم (support).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "الأدوار والمسميات والشهادات",
+   "question": "What is the role of the chief information officer (CIO)?",
+   "options": [
+    "To run the day-to-day operation of the IS hardware and plan its capacity",
+    "To answer user questions about hardware and software problems at the help desk and train new users",
+    "To employ an IS department's equipment and personnel to help the organization attain its goals",
+    "To implement new information systems only and never modify existing ones"
+   ],
+   "correct": 2,
+   "explanation": "دور CIO توظيف معدات قسم نظم المعلومات وكوادره لمساعدة المنظمة على بلوغ أهدافها، وعليه فهم المال والمحاسبة والعائد على الاستثمار، ويحتاج مهارات تقنية وتجارية وشخصية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "الأدوار والمسميات والشهادات",
+   "question": "Which group is responsible for the day-to-day running of IS hardware and for capacity planning?",
+   "options": [
+    "Operations",
+    "Development",
+    "Support",
+    "Senior IS managers"
+   ],
+   "correct": 0,
+   "explanation": "مجموعة التشغيل (Operations) مسؤولة عن تشغيل عتاد نظم المعلومات يومياً وعن تخطيط السعة (capacity planning) لتوسيع المعدات وتحديثها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Careers in IS",
+   "topic": "الأدوار والمسميات والشهادات",
+   "question": "What does certification confirm?",
+   "options": [
+    "That a person has completed a university degree in an information systems field and has the required years of related work experience",
+    "That a software program has been tested by its vendor and is free of known bugs",
+    "That a company legally owns the license of a software product and may resell it",
+    "A certifying authority states that an individual is capable of performing particular tasks, after testing skills and knowledge"
+   ],
+   "correct": 3,
+   "explanation": "الشهادة المهنية (Certification) عملية اختبار للمهارات والمعارف تنتهي ببيان من جهة مانحة يؤكد قدرة الفرد على أداء مهام معينة، ومن أمثلتها CISSP.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q001",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "مكونات العتاد (Hardware)",
+   "question": "What does hardware refer to?",
+   "options": [
+    "The computer programs that govern the operation of the computer",
+    "Data organized so that it has additional value",
+    "The physical components of a computer that perform the input, processing, storage, and output activities",
+    "The strategies, policies, and rules for using a CBIS"
+   ],
+   "correct": 2,
+   "explanation": "العتاد (Hardware) هو المكونات المادية للحاسوب التي تنفذ أنشطة الإدخال والمعالجة والتخزين والإخراج، أما البرمجيات (Software) فهي البرامج التي تحكم تشغيله.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q002",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "مكونات العتاد (Hardware)",
+   "question": "Which are the three primary elements of the central processing unit (CPU)?",
+   "options": [
+    "The arithmetic/logic unit, RAM, and ROM",
+    "The control unit, the bus, and primary storage",
+    "Storage registers, the cache, and the motherboard",
+    "The arithmetic/logic unit, the control unit, and storage registers"
+   ],
+   "correct": 3,
+   "explanation": "وحدة المعالجة المركزية (CPU) تتكون من وحدة الحساب والمنطق (ALU) ووحدة التحكم (control unit) والسجلات (registers).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q003",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "مكونات العتاد (Hardware)",
+   "question": "What does the control unit do?",
+   "options": [
+    "It performs mathematical calculations and makes logical comparisons on the data it receives from primary storage, then sends the results back to memory",
+    "It temporarily holds small units of instructions and data immediately before and after execution",
+    "It stores programs and data permanently so that they are not lost when power is removed",
+    "It sequentially accesses program instructions, decodes them, and coordinates the flow of data in and out of the ALU, primary storage, and other devices"
+   ],
+   "correct": 3,
+   "explanation": "وحدة التحكم تصل إلى تعليمات البرنامج بالتسلسل وتفك شفرتها وتنسق تدفق البيانات من وإلى ALU والتخزين الأولي. أما العمليات الحسابية والمقارنات المنطقية فتقوم بها ALU.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q004",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "مكونات العتاد (Hardware)",
+   "question": "What are registers?",
+   "options": [
+    "A set of physical connections such as cables and printed circuits shared by multiple hardware components",
+    "Permanent storage for program instructions and data that do not change and are kept when power is lost",
+    "Units that sequentially access program instructions, decode them, and coordinate the flow of data in and out of the ALU, primary storage, and other devices",
+    "High-speed storage areas that temporarily hold small units of program instructions and data immediately before, during, and after execution by the CPU"
+   ],
+   "correct": 3,
+   "explanation": "السجلات (Registers) مناطق تخزين فائقة السرعة تحتفظ مؤقتاً بوحدات صغيرة من التعليمات والبيانات قبل التنفيذ وأثناءه وبعده. أما الناقل (bus) فهو مجموعة وصلات مادية مشتركة.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q005",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "مكونات العتاد (Hardware)",
+   "question": "What is primary storage?",
+   "options": [
+    "A permanent medium used mainly for backups of critical data",
+    "A network that integrates different storage devices",
+    "Storage space rented from a provider and accessed over the Internet, used mainly for sharing files between users",
+    "Also called main memory or memory, it holds program instructions and data and is closely associated with the CPU"
+   ],
+   "correct": 3,
+   "explanation": "التخزين الأولي (Primary storage) ويسمى الذاكرة الرئيسية (main memory) يحتفظ بالتعليمات والبيانات وهو وثيق الارتباط بالمعالج.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q006",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "السرعة والذاكرة والمعالجة المتوازية",
+   "question": "What is clock speed?",
+   "options": [
+    "A series of electronic pulses produced at a predetermined rate that affects machine cycle time, measured in gigahertz (GHz)",
+    "The amount of data that a main memory chip can hold at one time, measured in bytes, megabytes, and gigabytes of storage capacity",
+    "The number of independent processors that share the workload in a computer system",
+    "The length of time a computer needs to start up and load its operating system"
+   ],
+   "correct": 0,
+   "explanation": "سرعة الساعة (Clock speed) سلسلة نبضات إلكترونية بمعدل محدد تؤثر في زمن دورة الآلة، وتُقاس بالجيجاهرتز (GHz) أي مليارات الدورات في الثانية.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q007",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "السرعة والذاكرة والمعالجة المتوازية",
+   "question": "In most cases, how is storage capacity measured, and what does one byte equal?",
+   "options": [
+    "In hertz, where one hertz is equivalent to one character of data",
+    "In bits, where one bit is equivalent to one character of data",
+    "In bytes, where one byte is equivalent to one word of text",
+    "In bytes, where one byte is equivalent to one character of data"
+   ],
+   "correct": 3,
+   "explanation": "تُقاس سعة التخزين غالباً بالبايت (byte)، والبايت الواحد يعادل حرفاً واحداً من البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q008",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "السرعة والذاكرة والمعالجة المتوازية",
+   "question": "Which statement about read-only memory (ROM) is correct?",
+   "options": [
+    "It is volatile and stores instructions only temporarily",
+    "Its contents change constantly during processing",
+    "It is nonvolatile, so its contents are not lost when power is removed",
+    "It is used mainly as a backup medium for disasters"
+   ],
+   "correct": 2,
+   "explanation": "ذاكرة القراءة فقط (ROM) غير متطايرة (nonvolatile) فلا يضيع محتواها عند انقطاع الطاقة، وتخزن بشكل دائم تعليمات وبيانات لا تتغير. أما RAM فتخزن مؤقتاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q009",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "السرعة والذاكرة والمعالجة المتوازية",
+   "question": "What is a multicore microprocessor?",
+   "options": [
+    "A microprocessor that executes only one instruction at a time",
+    "A system linking hundreds or thousands of processors in separate computers to operate on the same problem at the same time",
+    "A microprocessor that combines two or more independent processors in a single computer so they share the workload",
+    "A group of computers owned by multiple organizations working on a common problem"
+   ],
+   "correct": 2,
+   "explanation": "المعالج متعدد النوى (Multicore) يجمع معالجين مستقلين أو أكثر ليتقاسموا العبء ويرفعوا قدرة المعالجة. أما ربط مئات أو آلاف المعالجات فهو massively parallel processing، وتعاون حواسيب لجهات متعددة هو grid computing.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L07-Q010",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Hardware",
+   "topic": "السرعة والذاكرة والمعالجة المتوازية",
+   "question": "Which description matches grid computing?",
+   "options": [
+    "Linking hundreds or thousands of processors inside one computer system, all owned by a single organization, to operate at the same time on one problem",
+    "Combining two or more independent processors on a single chip",
+    "Rapidly providing data and instructions from memory to the CPU",
+    "Using a collection of computers, often owned by multiple individuals or organizations, working in a coordinated manner to solve a common problem"
+   ],
+   "correct": 3,
+   "explanation": "الحوسبة الشبكية (Grid computing) تستخدم مجموعة حواسيب، غالباً مملوكة لأفراد أو منظمات متعددة، تعمل بتنسيق لحل مشكلة مشتركة، وهي أسلوب منخفض التكلفة للمعالجة المتوازية.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L08-Q001",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "التخزين (Storage)",
+   "question": "What does direct access mean for secondary storage?",
+   "options": [
+    "Data must be accessed in the order in which it is stored",
+    "Data is copied to every user before it is read",
+    "Data can be retrieved directly without having to pass by other data in sequence",
+    "Data can be read only after it has been compressed"
+   ],
+   "correct": 2,
+   "explanation": "الوصول المباشر (Direct access) يعني استرجاع البيانات دون المرور بغيرها بالتسلسل، بخلاف الوصول التسلسلي (Sequential access) الذي يتطلب القراءة بترتيب التخزين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q002",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "التخزين (Storage)",
+   "question": "For what are magnetic tapes now used primarily?",
+   "options": [
+    "Running programs as primary storage",
+    "Direct access to frequently changed files in transaction processing systems",
+    "Providing fast access in smartphones",
+    "Storing backups of critical organizational data in case of a disaster"
+   ],
+   "correct": 3,
+   "explanation": "الأشرطة المغناطيسية (Magnetic tapes) وسيط تخزين تسلسلي يُستخدم اليوم غالباً لحفظ نسخ احتياطية للبيانات الحرجة تحسباً للكوارث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q003",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "التخزين (Storage)",
+   "question": "What is the purpose of RAID?",
+   "options": [
+    "It generates extra bits of data from existing data so the system can rebuild lost data if a hard drive fails",
+    "It increases the clock speed of the CPU by combining several processors",
+    "It stores data in memory chips instead of on rotating disks to give faster access",
+    "It rents storage space to organizations and individuals who access it over the Internet and pay only for the space they use"
+   ],
+   "correct": 0,
+   "explanation": "RAID طريقة لتخزين البيانات تولّد بتات إضافية من البيانات الموجودة لتكوين \"خريطة إعادة بناء\" تسمح باسترجاع البيانات المفقودة إذا تعطل قرص صلب.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L08-Q004",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "التخزين (Storage)",
+   "question": "Compared with magnetic storage, which statement about solid state storage devices (SSD) is correct?",
+   "options": [
+    "They store data on rapidly rotating disks coated with magnetic material and use more power",
+    "They use lasers to read and write data",
+    "They store data in memory chips, require less power, and provide much faster data access",
+    "They access data sequentially, as tapes do"
+   ],
+   "correct": 2,
+   "explanation": "أقراص الحالة الصلبة (SSD) تخزن البيانات في شرائح ذاكرة بدل الأقراص، وتستهلك طاقة أقل وتوفر وصولاً أسرع من التخزين المغناطيسي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q005",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "التخزين (Storage)",
+   "question": "What is a storage area network (SAN)?",
+   "options": [
+    "A service in which a provider rents storage space that users access over the Internet",
+    "A high-speed, special-purpose network that integrates different types of storage devices into a single storage system connected to computing resources",
+    "A climate-controlled facility that houses a large number of servers and storage devices in one room where physical access is strictly controlled by security staff",
+    "A method of storing data that can rebuild lost data if a drive fails"
+   ],
+   "correct": 1,
+   "explanation": "شبكة منطقة التخزين (SAN) شبكة خاصة عالية السرعة تدمج أنواعاً مختلفة من أجهزة التخزين (قرص صلب وشريط وSSD) في نظام تخزين واحد. أما التخزين كخدمة (Storage as a Service) فيؤجَّر عبر الإنترنت.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L08-Q006",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "أنواع الحواسيب",
+   "question": "Which component do smartphones use that combines processor cores, RAM and ROM memory, interface controllers, and voltage regulators?",
+   "options": [
+    "A storage area network",
+    "A system on a chip",
+    "A multicore microprocessor with several independent processors",
+    "A central processing unit with only an ALU and a control unit"
+   ],
+   "correct": 1,
+   "explanation": "تستخدم الهواتف الذكية رقاقة النظام (System on a chip) التي تجمع أنوية المعالج وذاكرتي RAM وROM ومتحكمات الواجهات ومنظمات الجهد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q007",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "أنواع الحواسيب",
+   "question": "Which statement describes a thin client?",
+   "options": [
+    "A low-cost, centrally managed computer with no internal or external drives for data storage",
+    "A more powerful personal computer used for engineering, computer-assisted design, and video editing",
+    "A large computer shared by hundreds of concurrent users",
+    "A small laptop with its own local storage drives"
+   ],
+   "correct": 0,
+   "explanation": "العميل النحيف (Thin client) حاسوب منخفض التكلفة تُدار موارده مركزياً ولا يملك وحدات تخزين، ويعمل جيداً في بيئة الحوسبة السحابية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q008",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "أنواع الحواسيب",
+   "question": "Which computer is a more powerful personal computer used for mathematical computing and computer-assisted design, yet still small enough to fit on a desktop?",
+   "options": [
+    "Workstation",
+    "Server",
+    "Mainframe",
+    "Thin client"
+   ],
+   "correct": 0,
+   "explanation": "محطة العمل (Workstation) حاسوب شخصي أقوى يُستخدم للحوسبة الرياضية والتصميم بمساعدة الحاسوب وغيرها من المعالجات المتقدمة، لكنه صغير بما يكفي ليوضع على المكتب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q009",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "أنواع الحواسيب",
+   "question": "Which statement about mainframes and supercomputers matches the lecture?",
+   "options": [
+    "Supercomputers are shared by dozens or hundreds of concurrent users over a network, while mainframes are the most powerful computers with the fastest processing speed",
+    "Both mainframes and supercomputers are small enough to fit on a desktop",
+    "A mainframe is shared by dozens or hundreds of concurrent users over a network, while supercomputers are the most powerful computers with the fastest processing speed",
+    "A mainframe has no processor of its own and relies on a thin client"
+   ],
+   "correct": 2,
+   "explanation": "الحاسوب المركزي (Mainframe) ضخم وقوي يتشاركه عشرات أو مئات المستخدمين عبر شبكة، أما الحواسيب الفائقة (Supercomputers) فهي الأقوى والأسرع أداءً.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L08-Q010",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Storage & Computer Types",
+   "topic": "أنواع الحواسيب",
+   "question": "What is a virtual server?",
+   "options": [
+    "A facility that houses a large number of servers in the same room",
+    "A climate-and-access-controlled building that houses an organization's computer hardware, including many physical servers, storage devices, and network equipment",
+    "A program for environmentally responsible design and disposal of IS products",
+    "A method of logically dividing the resources of one physical server to create multiple logical servers, each acting as its own dedicated machine"
+   ],
+   "correct": 3,
+   "explanation": "الخادم الافتراضي (Virtual server) يقسّم موارد خادم مادي واحد منطقياً إلى عدة خوادم منطقية يعمل كل منها كآلة مستقلة. والخيارات الأخرى تصف server farm وdata center وgreen computing.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L09-Q001",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات النظم (System Software)",
+   "question": "Which statement describes system software?",
+   "options": [
+    "It consists of programs that help users solve particular computing problems and perform specific tasks such as word processing and spreadsheets",
+    "It includes operating systems, utilities, and middleware that coordinate the activities and functions of the hardware and other programs",
+    "It consists only of programming languages used to write instructions for computers",
+    "It is delivered over the Web to businesses through a monthly subscription"
+   ],
+   "correct": 1,
+   "explanation": "برمجيات النظم (System software) تشمل أنظمة التشغيل والأدوات المساعدة والبرمجيات الوسيطة (middleware) التي تنسق أنشطة العتاد والبرامج الأخرى. أما البرامج التي تحل مشكلات المستخدمين فهي برمجيات التطبيقات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L09-Q002",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات النظم (System Software)",
+   "question": "What is an operating system (OS)?",
+   "options": [
+    "A set of computer programs that controls the computer hardware and acts as an interface to application software",
+    "A program that helps to perform maintenance or correct problems with a computer system, such as virus scanning and disk cleanup",
+    "Software that provides messaging services between different applications",
+    "A set of keywords and rules for giving instructions to a computer"
+   ],
+   "correct": 0,
+   "explanation": "نظام التشغيل (Operating system) مجموعة برامج تتحكم في عتاد الحاسوب وتعمل كواجهة بينه وبين برمجيات التطبيقات.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L09-Q003",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات النظم (System Software)",
+   "question": "What is the kernel?",
+   "options": [
+    "A utility program that corrects problems with a computer system",
+    "Software that lets different applications exchange data",
+    "The heart of the operating system, which controls its most critical processes",
+    "A type of off-the-shelf application software"
+   ],
+   "correct": 2,
+   "explanation": "النواة (Kernel) قلب نظام التشغيل، وهي تتحكم في أهم عملياته.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q004",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات النظم (System Software)",
+   "question": "What does middleware provide, and what approach evolved from using it to connect disparate systems?",
+   "options": [
+    "Maintenance and repair tools, which evolved into software as a service (SaaS)",
+    "Messaging services that let different applications communicate and exchange data, which evolved into service-oriented architecture (SOA)",
+    "Control of the most critical processes of the operating system, which evolved into the kernel",
+    "Web-delivered application software for subscribers, which evolved into open-source software"
+   ],
+   "correct": 1,
+   "explanation": "البرمجيات الوسيطة (Middleware) توفر خدمات مراسلة تتيح لتطبيقات مختلفة أن تتواصل وتتبادل البيانات، وقد تطور استخدامها لربط نظم متباينة إلى نهج تطوير يسمى SOA.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L09-Q005",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات التطبيقات (Application Software)",
+   "question": "Which statement correctly contrasts proprietary software with off-the-shelf software?",
+   "options": [
+    "Off-the-shelf software is one-of-a-kind and owned by the organization that uses it, while proprietary software is produced by vendors for needs common across organizations",
+    "Proprietary software is delivered by subscription, while off-the-shelf software runs only on mainframes",
+    "Both are distributed for free with their source code",
+    "Proprietary software is one-of-a-kind and owned by the organization that uses it, while off-the-shelf software is produced by vendors for needs common across organizations"
+   ],
+   "correct": 3,
+   "explanation": "البرمجيات المملوكة (Proprietary) فريدة مصممة لتطبيق محدد وتملكها الجهة المستخدمة، أما الجاهزة (Off-the-shelf) فتنتجها شركات لتلبية احتياجات مشتركة.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L09-Q006",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات التطبيقات (Application Software)",
+   "question": "Which type of application software benefits an entire organization and can be developed specifically for the business or purchased off the shelf?",
+   "options": [
+    "Personal application software",
+    "Workgroup application software",
+    "Utility programs",
+    "Enterprise application software"
+   ],
+   "correct": 3,
+   "explanation": "برمجيات المؤسسة (Enterprise application software) تفيد المنظمة بأكملها ويمكن تطويرها خصيصاً للأعمال أو شراؤها جاهزة، بينما تدعم البرمجيات الشخصية الأفراد وتدعم برمجيات مجموعات العمل الفرق.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q007",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات التطبيقات (Application Software)",
+   "question": "What is software as a service (SaaS)?",
+   "options": [
+    "A service that allows businesses to subscribe to Web-delivered application software",
+    "Software owned by the company that uses it and designed for one application",
+    "A service in which a provider rents data storage space to users",
+    "A set of keywords and rules for writing instructions to a computer"
+   ],
+   "correct": 0,
+   "explanation": "البرمجيات كخدمة (SaaS) خدمة تتيح للأعمال الاشتراك في برمجيات تطبيقية تُقدَّم عبر الويب. أما تأجير مساحة التخزين فيسمى Storage as a Service.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q008",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Software",
+   "topic": "برمجيات التطبيقات (Application Software)",
+   "question": "Which statement about application software types is correct?",
+   "options": [
+    "Enterprise application software benefits only a single individual worker",
+    "Personal application software is designed to benefit an entire organization",
+    "Programming languages are programs that control the operations of computer hardware and act as an interface to all applications",
+    "Workgroup application software supports teamwork whether team members are in the same location or dispersed around the world"
+   ],
+   "correct": 3,
+   "explanation": "برمجيات مجموعات العمل (Workgroup) تدعم العمل الجماعي سواء كان الأعضاء في مكان واحد أو متفرقين. والبرمجيات المؤسسية تفيد المنظمة كلها، والشخصية تدعم احتياجات الأفراد.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L10-Q001",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "الأخطاء والتراخيص",
+   "question": "What is a software bug?",
+   "options": [
+    "A hardware failure that stops the computer from starting",
+    "A defect in a computer program that keeps it from performing as its users expect",
+    "A restriction in a software license that limits its use",
+    "A program intentionally written to damage data"
+   ],
+   "correct": 1,
+   "explanation": "عيب البرمجيات (Software bug) خلل في البرنامج يمنعه من العمل كما يتوقع المستخدمون، ويرى معظم المصنعين أنه حتمي طالما صمم البشر العتاد والبرمجيات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q002",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "الأخطاء والتراخيص",
+   "question": "Which of the following is a tip for reducing the impact of software bugs?",
+   "options": [
+    "Buy the latest release as soon as it appears so that old bugs are avoided",
+    "Install updates only after the software has stopped working correctly",
+    "Call the manufacturer's tech support line before trying to recreate the circumstances of the bug",
+    "Register all software so you receive bug alerts, fixes, and patches"
+   ],
+   "correct": 3,
+   "explanation": "من النصائح: تسجيل البرمجيات لتصلك تنبيهات الأخطاء والإصلاحات، وتثبيت آخر التحديثات، وقراءة ملفات المساعدة، والتأكد من إمكانية إعادة إنتاج الخطأ قبل الإبلاغ عنه، وانتظار بعض الوقت قبل شراء الإصدار الأحدث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q003",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "الأخطاء والتراخيص",
+   "question": "When people purchase software, what do they actually get?",
+   "options": [
+    "Joint ownership of the software together with the vendor, including its source code",
+    "A license to use the software on a computer, not ownership of the software",
+    "A license that lets every colleague install and use it on their own computer",
+    "The right to modify the software and sell the changes"
+   ],
+   "correct": 1,
+   "explanation": "عند شراء البرمجيات لا يملك المشتري البرنامج بل يُرخَّص له باستخدامه على حاسوب، وهذا ما يسمى ترخيص المستخدم الواحد (single-user license).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q004",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "المصدر المفتوح والترقيات",
+   "question": "What is open-source software?",
+   "options": [
+    "Software distributed, typically for free, with its source code available so users can study, change, and improve it",
+    "Software owned by one company that protects and keeps its source code secret from users, who cannot study or change it",
+    "One-of-a-kind software designed for and owned by a single organization",
+    "Software delivered only by subscription over the Web and never installed locally"
+   ],
+   "correct": 0,
+   "explanation": "البرمجيات مفتوحة المصدر (Open-source software) تُوزَّع غالباً مجاناً مع الشيفرة المصدرية ليدرسها المستخدمون ويعدلوها ويحسنوها.",
+   "had_math": false,
+   "fits_poll": false
+  },
+  {
+   "id": "B-L10-Q005",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "المصدر المفتوح والترقيات",
+   "question": "What is described as the biggest stumbling block to the acceptance of open-source software at the corporate level?",
+   "options": [
+    "The fact that its source code cannot be inspected",
+    "Software support, since licensed software comes with guarantees and support services",
+    "Higher license fees than commercial software, paid each year for every installed copy",
+    "Bugs that take months to be fixed"
+   ],
+   "correct": 1,
+   "explanation": "أكبر عقبة أمام اعتماد المصدر المفتوح في الشركات هي الدعم، فالبرمجيات المرخصة تأتي بضمانات وخدمات دعم بينما المصدر المفتوح لا يوفرها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q006",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Software Issues",
+   "topic": "المصدر المفتوح والترقيات",
+   "question": "Software upgrades are described as an important source of what for software manufacturers?",
+   "options": [
+    "Free source code",
+    "Increased revenue",
+    "Reduced licensing fees",
+    "Contributions from open-source communities"
+   ],
+   "correct": 1,
+   "explanation": "ترقيات البرمجيات (Software upgrades) مصدر مهم لزيادة إيرادات الشركات المصنعة، ولذلك يصبح قرار الترقية تحدياً للمؤسسات، وتبرز أهمية وضع استراتيجية للترقية.",
+   "had_math": false,
+   "fits_poll": true
+  }
+ ]
+}

@@ -1,0 +1,4558 @@
+{
+ "course": "english",
+ "course_ar": "اللغة الإنجليزية",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "count": 25
+  },
+  {
+   "n": 2,
+   "title": "المضارع البسيط وأسئلته",
+   "count": 25
+  },
+  {
+   "n": 3,
+   "title": "حروف الجر والضمائر وأدوات الربط",
+   "count": 25
+  },
+  {
+   "n": 4,
+   "title": "الماضي البسيط و can / could والمضارع المستمر",
+   "count": 25
+  },
+  {
+   "n": 5,
+   "title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "count": 25
+  },
+  {
+   "n": 6,
+   "title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "count": 25
+  },
+  {
+   "n": 7,
+   "title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "count": 25
+  },
+  {
+   "n": 8,
+   "title": "Headway 4, 9: الأفعال الناقصة",
+   "count": 25
+  },
+  {
+   "n": 9,
+   "title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "count": 25
+  },
+  {
+   "n": 10,
+   "title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "count": 25
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-L01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: He always has ___ egg for breakfast.",
+   "options": [
+    "an",
+    "a",
+    "some",
+    "any"
+   ],
+   "correct": 0,
+   "explanation": "egg تبدأ بصوت متحرك فنستخدم an.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: I'd like ___ chicken sandwich, please.",
+   "options": [
+    "an",
+    "any",
+    "some",
+    "a"
+   ],
+   "correct": 3,
+   "explanation": "sandwich مفرد معدود يبدأ بصوت ساكن.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: She is a student at ___ university.",
+   "options": [
+    "an",
+    "some",
+    "any",
+    "a"
+   ],
+   "correct": 3,
+   "explanation": "university تبدأ بصوت «يو» الساكن، فنقول a.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: We waited for ___ hour.",
+   "options": [
+    "a",
+    "some",
+    "any",
+    "an"
+   ],
+   "correct": 3,
+   "explanation": "حرف h في hour صامت، فالكلمة تبدأ بصوت متحرك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: There are ___ letters on the desk.",
+   "options": [
+    "some",
+    "any",
+    "a",
+    "an"
+   ],
+   "correct": 0,
+   "explanation": "جمع في جملة مثبتة ⇐ some.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: Is there ___ milk in the fridge?",
+   "options": [
+    "a",
+    "any",
+    "an",
+    "many"
+   ],
+   "correct": 1,
+   "explanation": "غير معدود في سؤال عادي ⇐ any.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: I have a brother but I don't have ___ sisters.",
+   "options": [
+    "some",
+    "a",
+    "an",
+    "any"
+   ],
+   "correct": 3,
+   "explanation": "جمع في جملة منفية ⇐ any.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: Would you like ___ sugar in your coffee?",
+   "options": [
+    "any",
+    "some",
+    "a",
+    "an"
+   ],
+   "correct": 1,
+   "explanation": "العرض بـ Would you like يأخذ some حتى لو سؤال.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "How much / many",
+   "question": "Choose the correct answer: ___ money do you spend in a month?",
+   "options": [
+    "How many",
+    "How long",
+    "How much",
+    "How often"
+   ],
+   "correct": 2,
+   "explanation": "money غير معدود ⇐ How much.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "How much / many",
+   "question": "Choose the correct answer: ___ sisters do you have?",
+   "options": [
+    "How much",
+    "How long",
+    "How old",
+    "How many"
+   ],
+   "correct": 3,
+   "explanation": "sisters جمع معدود ⇐ How many.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"city\"?",
+   "options": [
+    "citys",
+    "cityes",
+    "cites",
+    "cities"
+   ],
+   "correct": 3,
+   "explanation": "ساكن + y ⇐ نحذف y ونضيف ies.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"child\"?",
+   "options": [
+    "childs",
+    "childes",
+    "children",
+    "childrens"
+   ],
+   "correct": 2,
+   "explanation": "جمع شاذ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"sandwich\"?",
+   "options": [
+    "sandwichs",
+    "sandwich",
+    "sandwiches",
+    "sandwichies"
+   ],
+   "correct": 2,
+   "explanation": "تنتهي بـ ch ⇐ نضيف es.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"foot\"?",
+   "options": [
+    "feet",
+    "foots",
+    "footes",
+    "feets"
+   ],
+   "correct": 0,
+   "explanation": "جمع شاذ: foot / feet.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q015",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"boy\"?",
+   "options": [
+    "boys",
+    "boies",
+    "boyes",
+    "boy"
+   ],
+   "correct": 0,
+   "explanation": "متحرك + y ⇐ نضيف s فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: She's a pilot. She ___ all over the world.",
+   "options": [
+    "fly",
+    "flys",
+    "flying",
+    "flies"
+   ],
+   "correct": 3,
+   "explanation": "ساكن + y ⇐ ies مع she.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: Peter ___ two children.",
+   "options": [
+    "have",
+    "haves",
+    "having",
+    "has"
+   ],
+   "correct": 3,
+   "explanation": "have مع he/she/it تصبح has.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: My daughter ___ Japanese at university.",
+   "options": [
+    "study",
+    "studys",
+    "studies",
+    "studying"
+   ],
+   "correct": 2,
+   "explanation": "study ⇐ studies.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: In winter Alice ___ skiing.",
+   "options": [
+    "go",
+    "gos",
+    "goes",
+    "going"
+   ],
+   "correct": 2,
+   "explanation": "go ⇐ goes.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Negatives",
+   "question": "Choose the correct negative: Keiko works at weekends.",
+   "options": [
+    "Keiko doesn't work at weekends.",
+    "Keiko don't work at weekends.",
+    "Keiko doesn't works at weekends.",
+    "Keiko not works at weekends."
+   ],
+   "correct": 0,
+   "explanation": "doesn't + المصدر بدون s.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Negatives",
+   "question": "Choose the correct negative: They smoke a lot.",
+   "options": [
+    "They doesn't smoke a lot.",
+    "They don't smoke a lot.",
+    "They not smoke a lot.",
+    "They don't smokes a lot."
+   ],
+   "correct": 1,
+   "explanation": "they ⇐ don't + المصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Questions",
+   "question": "Choose the correct question: Where / John / come from?",
+   "options": [
+    "Where does John come from?",
+    "Where do John come from?",
+    "Where John comes from?",
+    "Where does John comes from?"
+   ],
+   "correct": 0,
+   "explanation": "does + الفاعل + المصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Questions",
+   "question": "Choose the correct question: What time / you / get up?",
+   "options": [
+    "What time does you get up?",
+    "What time you get up?",
+    "What time do you gets up?",
+    "What time do you get up?"
+   ],
+   "correct": 3,
+   "explanation": "you ⇐ do.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Questions",
+   "question": "Choose the correct question for: He works for IBM.",
+   "options": [
+    "Does he work for IBM?",
+    "Do he work for IBM?",
+    "Does he works for IBM?",
+    "Is he work for IBM?"
+   ],
+   "correct": 0,
+   "explanation": "سؤال yes/no بـ Does.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Do you go shopping every day? - No, ___.",
+   "options": [
+    "he doesn't",
+    "I don't",
+    "I not",
+    "I doesn't"
+   ],
+   "correct": 1,
+   "explanation": "الإجابة تطابق الفاعل you ⇐ I.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Does he eat meat? - Yes, ___.",
+   "options": [
+    "he do",
+    "he eats",
+    "he does",
+    "he is"
+   ],
+   "correct": 2,
+   "explanation": "Yes, he does.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q012",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Adverbs of frequency",
+   "question": "Choose the correct order.",
+   "options": [
+    "We go always to France in spring.",
+    "Always we go to France in spring.",
+    "We always go to France in spring.",
+    "We go to France always in spring."
+   ],
+   "correct": 2,
+   "explanation": "الظرف قبل الفعل العادي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q013",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Adverbs of frequency",
+   "question": "Choose the correct order.",
+   "options": [
+    "She is always late.",
+    "She always is late.",
+    "Always she late is.",
+    "She is late always is."
+   ],
+   "correct": 0,
+   "explanation": "الظرف بعد فعل be.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q014",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "like + -ing",
+   "question": "Choose the correct answer: He likes ___ photographs of his family.",
+   "options": [
+    "take",
+    "takes",
+    "taking",
+    "to taking"
+   ],
+   "correct": 2,
+   "explanation": "like + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q015",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "like + -ing",
+   "question": "Choose the correct answer: We like ___ swimming in summer.",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "going"
+   ],
+   "correct": 3,
+   "explanation": "like + ing، و go swimming.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: The train leaves the station ___ 4 p.m.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "correct": 1,
+   "explanation": "الساعة ⇐ at.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: My brother's birthday is ___ March.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "correct": 2,
+   "explanation": "الشهور ⇐ in.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: I play tennis ___ Sundays.",
+   "options": [
+    "in",
+    "at",
+    "by",
+    "on"
+   ],
+   "correct": 3,
+   "explanation": "الأيام ⇐ on.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: Queen Elizabeth II was born in London ___ 1926.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "correct": 2,
+   "explanation": "السنين ⇐ in.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: My friend lives ___ an island.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "correct": 1,
+   "explanation": "on an island.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: I go to work ___ bus.",
+   "options": [
+    "with",
+    "by",
+    "on the",
+    "in"
+   ],
+   "correct": 1,
+   "explanation": "by + وسيلة بدون the.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: My sister is married ___ an actor.",
+   "options": [
+    "to",
+    "with",
+    "by",
+    "for"
+   ],
+   "correct": 0,
+   "explanation": "married to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: Can you help me ___ my homework?",
+   "options": [
+    "in",
+    "for",
+    "with",
+    "at"
+   ],
+   "correct": 2,
+   "explanation": "help sb with sth.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: My mother looks ___ old people.",
+   "options": [
+    "with",
+    "at",
+    "after",
+    "for"
+   ],
+   "correct": 2,
+   "explanation": "look after = يعتني بـ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Possessive adjectives",
+   "question": "Choose the correct answer: We have a dog. ___ name is Blackie.",
+   "options": [
+    "Its",
+    "It's",
+    "His",
+    "Their"
+   ],
+   "correct": 0,
+   "explanation": "its صفة ملكية بدون فاصلة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Possessive adjectives",
+   "question": "Choose the correct answer: My friends don't have much money. ___ lives are quite difficult.",
+   "options": [
+    "They're",
+    "Their",
+    "There",
+    "Our"
+   ],
+   "correct": 1,
+   "explanation": "their صفة ملكية لـ they.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Possessive adjectives",
+   "question": "Choose the correct answer: My sister works in a theatre. She loves ___ job.",
+   "options": [
+    "her",
+    "his",
+    "she",
+    "hers"
+   ],
+   "correct": 0,
+   "explanation": "her لـ she.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Verb be",
+   "question": "Choose the correct answer: Mary's children ___ married.",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "correct": 2,
+   "explanation": "children جمع ⇐ are.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Conjunctions",
+   "question": "Choose the correct answer: Jack lives near the sea, ___ he often goes swimming.",
+   "options": [
+    "but",
+    "because",
+    "so",
+    "or"
+   ],
+   "correct": 2,
+   "explanation": "so للنتيجة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q015",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Conjunctions",
+   "question": "Choose the correct answer: I don't like winter ___ it's cold.",
+   "options": [
+    "so",
+    "because",
+    "but",
+    "and"
+   ],
+   "correct": 1,
+   "explanation": "because للسبب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: I didn't go to New York. I ___ to Chicago.",
+   "options": [
+    "went",
+    "go",
+    "goed",
+    "gone"
+   ],
+   "correct": 0,
+   "explanation": "go ⇐ went.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: He didn't leave last Tuesday, he ___ last Friday.",
+   "options": [
+    "leaved",
+    "leave",
+    "left",
+    "leaves"
+   ],
+   "correct": 2,
+   "explanation": "leave ⇐ left.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: She ___ an expensive car.",
+   "options": [
+    "buyed",
+    "buy",
+    "bought",
+    "boughted"
+   ],
+   "correct": 2,
+   "explanation": "buy ⇐ bought.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: Did you ___ your trip?",
+   "options": [
+    "liked",
+    "likes",
+    "like",
+    "liking"
+   ],
+   "correct": 2,
+   "explanation": "بعد Did المصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: The film didn't begin at 6.30, it ___ at 7.30.",
+   "options": [
+    "began",
+    "begun",
+    "begined",
+    "begins"
+   ],
+   "correct": 0,
+   "explanation": "begin ⇐ began.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "can / could",
+   "question": "Choose the correct sentence: I / speak / when / two.",
+   "options": [
+    "I could speak when I was two.",
+    "I can speak when I was two.",
+    "I could spoke when I was two.",
+    "I could speaking when I was two."
+   ],
+   "correct": 0,
+   "explanation": "could + المصدر للقدرة في الماضي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "can / could",
+   "question": "Choose the correct answer: Can you swim? - Yes, ___.",
+   "options": [
+    "I could",
+    "I do",
+    "I can",
+    "I swim"
+   ],
+   "correct": 2,
+   "explanation": "Yes, I can.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "can / could",
+   "question": "Choose the correct answer: I ___ understand.",
+   "options": [
+    "no",
+    "don't can",
+    "not",
+    "can't"
+   ],
+   "correct": 3,
+   "explanation": "النفي can't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Maria ___ from Chile.",
+   "options": [
+    "is coming",
+    "comes",
+    "come",
+    "coming"
+   ],
+   "correct": 1,
+   "explanation": "حقيقة دائمة ⇐ البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q010",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Today Tom ___ jeans and a T-shirt.",
+   "options": [
+    "wears",
+    "wear",
+    "wearing",
+    "is wearing"
+   ],
+   "correct": 3,
+   "explanation": "today ⇐ المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q011",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: ___ black coffee?",
+   "options": [
+    "Are you liking",
+    "You like",
+    "Does you like",
+    "Do you like"
+   ],
+   "correct": 3,
+   "explanation": "like فعل حالة لا يأتي مستمراً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q012",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Last year she ___ on holiday to Florida.",
+   "options": [
+    "went",
+    "goes",
+    "is going",
+    "go"
+   ],
+   "correct": 0,
+   "explanation": "last year ⇐ الماضي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q013",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "going to",
+   "question": "Choose the correct answer: Next year she ___ study at university.",
+   "options": [
+    "studies",
+    "going to",
+    "is go to",
+    "is going to"
+   ],
+   "correct": 3,
+   "explanation": "الخطة المستقبلية ⇐ is going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q014",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "going to",
+   "question": "Choose the correct answer: They ___ visit their grandparents this weekend.",
+   "options": [
+    "are going to",
+    "is going to",
+    "going to",
+    "are go to"
+   ],
+   "correct": 0,
+   "explanation": "they ⇐ are going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q015",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "What is the past of \"write\"?",
+   "options": [
+    "wrote",
+    "writed",
+    "written",
+    "writes"
+   ],
+   "correct": 0,
+   "explanation": "write ⇐ wrote.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"expensive\"?",
+   "options": [
+    "big",
+    "cheap",
+    "rich",
+    "old"
+   ],
+   "correct": 1,
+   "explanation": "expensive / cheap.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"dangerous\"?",
+   "options": [
+    "danger",
+    "safe",
+    "quiet",
+    "slow"
+   ],
+   "correct": 1,
+   "explanation": "dangerous / safe.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"exciting\"?",
+   "options": [
+    "bored",
+    "boring",
+    "excited",
+    "quiet"
+   ],
+   "correct": 1,
+   "explanation": "exciting / boring.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"quiet\"?",
+   "options": [
+    "noisy",
+    "noise",
+    "loudly",
+    "silent"
+   ],
+   "correct": 0,
+   "explanation": "صفة مقابل صفة: quiet / noisy.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "The opposite of \"old\" for a person is:",
+   "options": [
+    "new",
+    "young",
+    "short",
+    "small"
+   ],
+   "correct": 1,
+   "explanation": "للشخص young وللشيء new.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: The country is much ___ than the city.",
+   "options": [
+    "more clean",
+    "cleanest",
+    "cleaner",
+    "the cleaner"
+   ],
+   "correct": 2,
+   "explanation": "صفة قصيرة ⇐ er.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q007",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: Dogs are ___ than cats.",
+   "options": [
+    "nosier",
+    "more noisy",
+    "noisier",
+    "noisyer"
+   ],
+   "correct": 2,
+   "explanation": "ساكن + y ⇐ ier.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q008",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: I think Paris is ___ than London.",
+   "options": [
+    "beautifuler",
+    "most beautiful",
+    "the more beautiful",
+    "more beautiful"
+   ],
+   "correct": 3,
+   "explanation": "صفة طويلة ⇐ more.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q009",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: Noise in the city is ___ than in the country.",
+   "options": [
+    "badder",
+    "more bad",
+    "worst",
+    "worse"
+   ],
+   "correct": 3,
+   "explanation": "bad ⇐ worse.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q010",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Superlatives",
+   "question": "Choose the correct answer: That shop is the ___ building in the street.",
+   "options": [
+    "older",
+    "oldest",
+    "most old",
+    "eldest of"
+   ],
+   "correct": 1,
+   "explanation": "the + est.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q011",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Superlatives",
+   "question": "Choose the correct answer: They always stay at the ___ hotel in London.",
+   "options": [
+    "most expensive",
+    "expensivest",
+    "more expensive",
+    "much expensive"
+   ],
+   "correct": 0,
+   "explanation": "the most + صفة طويلة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q012",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Superlatives",
+   "question": "Choose the correct answer: Which is the ___ planet from Earth?",
+   "options": [
+    "farest",
+    "most far",
+    "farther",
+    "furthest"
+   ],
+   "correct": 3,
+   "explanation": "far ⇐ the furthest.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q013",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the noun form of \"decide\".",
+   "options": [
+    "decidement",
+    "decidation",
+    "decision",
+    "decisive"
+   ],
+   "correct": 2,
+   "explanation": "decide ⇐ decision.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q014",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the noun form of \"explain\".",
+   "options": [
+    "explaination",
+    "explainment",
+    "explanatory",
+    "explanation"
+   ],
+   "correct": 3,
+   "explanation": "explain ⇐ explanation.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q015",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the correct word: Mobile phones are very ___ (use).",
+   "options": [
+    "useful",
+    "useless",
+    "usage",
+    "using"
+   ],
+   "correct": 0,
+   "explanation": "نحتاج صفة إيجابية ⇐ useful.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Auxiliary verbs",
+   "question": "Choose the correct auxiliary: What ___ you do last night?",
+   "options": [
+    "do",
+    "were",
+    "have",
+    "did"
+   ],
+   "correct": 3,
+   "explanation": "الماضي البسيط ⇐ did.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Auxiliary verbs",
+   "question": "Choose the correct auxiliary: Cows ___ eat meat.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't",
+    "haven't"
+   ],
+   "correct": 0,
+   "explanation": "مضارع بسيط مع جمع ⇐ don't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Auxiliary verbs",
+   "question": "Choose the correct auxiliary: I ___ lived here for five years.",
+   "options": [
+    "am",
+    "did",
+    "do",
+    "have"
+   ],
+   "correct": 3,
+   "explanation": "المضارع التام ⇐ have.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Naming the tenses",
+   "question": "\"She has worked\" is in the:",
+   "options": [
+    "Past Simple",
+    "Present Perfect",
+    "Past Perfect",
+    "Present Continuous"
+   ],
+   "correct": 1,
+   "explanation": "have/has + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q005",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Naming the tenses",
+   "question": "\"It was being built\" is in the:",
+   "options": [
+    "Past Simple passive",
+    "Past Continuous passive",
+    "Present Continuous passive",
+    "Past Perfect passive"
+   ],
+   "correct": 1,
+   "explanation": "was/were being + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q006",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Is Bill coming tonight? - No, ___.",
+   "options": [
+    "he isn't",
+    "he doesn't",
+    "he not",
+    "he don't"
+   ],
+   "correct": 0,
+   "explanation": "is ⇐ isn't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q007",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Have you got a car? - No, ___.",
+   "options": [
+    "I don't",
+    "I haven't",
+    "I haven't got it",
+    "I'm not"
+   ],
+   "correct": 1,
+   "explanation": "have got ⇐ haven't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q008",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: She usually drives to work, but today she ___.",
+   "options": [
+    "walks",
+    "walk",
+    "has walked",
+    "is walking"
+   ],
+   "correct": 3,
+   "explanation": "today استثناء مؤقت ⇐ المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q009",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Is he ___ in France at the moment?",
+   "options": [
+    "working",
+    "works",
+    "work",
+    "worked"
+   ],
+   "correct": 0,
+   "explanation": "at the moment ⇐ المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q010",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "State verbs",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I'm knowing the answer.",
+    "I knowing the answer.",
+    "I know the answer.",
+    "I am know the answer."
+   ],
+   "correct": 2,
+   "explanation": "know فعل حالة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q011",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "State verbs",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I have lunch at the moment.",
+    "I'm having a car.",
+    "I'm having lunch at the moment.",
+    "I'm owning a car."
+   ],
+   "correct": 2,
+   "explanation": "have بمعنى «ياكل» يجي مستمر، أما بمعنى «يملك» فلا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q012",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Present passive",
+   "question": "Choose the correct answer: We ___ with the money people give.",
+   "options": [
+    "pay",
+    "are paid",
+    "are paying",
+    "paid"
+   ],
+   "correct": 1,
+   "explanation": "المبني للمجهول: are + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q013",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Present passive",
+   "question": "Choose the correct answer: Children ___ with a new kind of medicine.",
+   "options": [
+    "are treating",
+    "are being treated",
+    "is being treated",
+    "being treated"
+   ],
+   "correct": 1,
+   "explanation": "مستمر مجهول: are being + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q014",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Present passive",
+   "question": "Choose the correct answer: Coffee ___ in Brazil.",
+   "options": [
+    "grows by",
+    "is growing",
+    "is grown",
+    "grown"
+   ],
+   "correct": 2,
+   "explanation": "is + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q015",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Everyday English",
+   "question": "Choose the best reply: I've lost my pen! - ___",
+   "options": [
+    "You must be joking!",
+    "Take care!",
+    "Bless you!",
+    "Never mind."
+   ],
+   "correct": 3,
+   "explanation": "Never mind للتهوين من أمر بسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q001",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past continuous",
+   "question": "Choose the correct answer: He ___ when he saw the baby.",
+   "options": [
+    "laughed",
+    "is laughing",
+    "has laughed",
+    "was laughing"
+   ],
+   "correct": 3,
+   "explanation": "حدث مستمر قطعه حدث آخر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q002",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past continuous",
+   "question": "Choose the correct answer: While I ___ TV, the phone rang.",
+   "options": [
+    "was watching",
+    "watched",
+    "am watching",
+    "have watched"
+   ],
+   "correct": 0,
+   "explanation": "while + الماضي المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q003",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past perfect",
+   "question": "Choose the correct answer: I didn't laugh at his joke because I ___ it before.",
+   "options": [
+    "heard",
+    "have heard",
+    "had heard",
+    "was hearing"
+   ],
+   "correct": 2,
+   "explanation": "حدث قبل حدث ماضٍ ⇐ الماضي التام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q004",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past perfect",
+   "question": "Choose the correct answer: When I arrived at the cinema, the film ___, so I missed the start.",
+   "options": [
+    "started",
+    "has started",
+    "had started",
+    "was starting"
+   ],
+   "correct": 2,
+   "explanation": "بدأ قبل وصولي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q005",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past passive",
+   "question": "Choose the correct answer: A Farewell to Arms ___ by Ernest Hemingway.",
+   "options": [
+    "wrote",
+    "was written",
+    "was wrote",
+    "is writing"
+   ],
+   "correct": 1,
+   "explanation": "was + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q006",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past passive",
+   "question": "Choose the correct answer: The pyramids ___ thousands of years ago.",
+   "options": [
+    "built",
+    "was built",
+    "are built",
+    "were built"
+   ],
+   "correct": 3,
+   "explanation": "جمع ⇐ were + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q007",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: We've run out of milk. - I know. I ___ buy some.",
+   "options": [
+    "'ll",
+    "'m going to",
+    "buy",
+    "'m buying to"
+   ],
+   "correct": 1,
+   "explanation": "القرار متخذ من قبل ⇐ going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q008",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: There's no bread. - Oh, I ___ get a loaf.",
+   "options": [
+    "'ll",
+    "'m going to",
+    "get",
+    "'d"
+   ],
+   "correct": 0,
+   "explanation": "قرار لحظي ⇐ will.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q009",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: The phone's ringing. - I ___ get it.",
+   "options": [
+    "'m going to",
+    "'ll",
+    "am",
+    "would"
+   ],
+   "correct": 1,
+   "explanation": "قرار لحظي ⇐ will.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q010",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: Look at those black clouds! It ___ rain.",
+   "options": [
+    "is going to",
+    "will",
+    "rains",
+    "is raining to"
+   ],
+   "correct": 0,
+   "explanation": "توقع بدليل ⇐ going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q011",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Present continuous future",
+   "question": "Choose the correct answer: We ___ tennis this afternoon at 3.",
+   "options": [
+    "are playing",
+    "play",
+    "will to play",
+    "played"
+   ],
+   "correct": 0,
+   "explanation": "ترتيب مؤكد ⇐ المضارع المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q012",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Vocabulary",
+   "question": "Choose the correct collocation:",
+   "options": [
+    "paint a picture",
+    "make a picture",
+    "do a picture",
+    "read a picture"
+   ],
+   "correct": 0,
+   "explanation": "paint a picture / read a poem.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q013",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Vocabulary",
+   "question": "Choose the correct answer: The sun's ___. It's a lovely day.",
+   "options": [
+    "sunny",
+    "sunshine",
+    "sun",
+    "shining"
+   ],
+   "correct": 3,
+   "explanation": "The sun's shining.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q014",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Giving opinions",
+   "question": "Choose the best reply: What did you think of the play? - ___",
+   "options": [
+    "I think of the play.",
+    "It was really boring! I fell asleep.",
+    "Yes, I did.",
+    "It's in the theatre."
+   ],
+   "correct": 1,
+   "explanation": "سؤال عن الرأي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q015",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: He danced and ___ all night.",
+   "options": [
+    "sung",
+    "sang",
+    "singed",
+    "sings"
+   ],
+   "correct": 1,
+   "explanation": "sing ⇐ sang.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q001",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "Choose the correct answer: Children ___ go to school. It's the law.",
+   "options": [
+    "have to",
+    "can",
+    "might",
+    "don't have to"
+   ],
+   "correct": 0,
+   "explanation": "إلزام من الخارج ⇐ have to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q002",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "Choose the correct answer: It's Saturday! You ___ get up early.",
+   "options": [
+    "mustn't",
+    "can't",
+    "don't have to",
+    "have to"
+   ],
+   "correct": 2,
+   "explanation": "غير ضروري ⇐ don't have to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q003",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "Choose the correct answer: You ___ smoke in the hospital.",
+   "options": [
+    "don't have to",
+    "should",
+    "mustn't",
+    "might"
+   ],
+   "correct": 2,
+   "explanation": "ممنوع ⇐ mustn't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q004",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "\"You don't have to come\" means:",
+   "options": [
+    "You are not allowed to come.",
+    "You must come.",
+    "It isn't necessary to come.",
+    "You can't come."
+   ],
+   "correct": 2,
+   "explanation": "don't have to = غير ضروري.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q005",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Permission",
+   "question": "Choose the correct answer: At my school we ___ wear jeans.",
+   "options": [
+    "allowed to",
+    "are allowed to",
+    "are allow to",
+    "allow"
+   ],
+   "correct": 1,
+   "explanation": "be allowed to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q006",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Advice",
+   "question": "Choose the correct answer: It's cold. You ___ take a jacket.",
+   "options": [
+    "mustn't",
+    "should",
+    "don't have to",
+    "can't"
+   ],
+   "correct": 1,
+   "explanation": "should للنصيحة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q007",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability present",
+   "question": "Choose the correct answer: She's got a big house and three cars. She ___ be rich.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't",
+    "doesn't have to"
+   ],
+   "correct": 0,
+   "explanation": "متأكد إنه صحيح ⇐ must.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q008",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability present",
+   "question": "Choose the correct answer: He's only 20. He ___ be a professor.",
+   "options": [
+    "can't",
+    "mustn't",
+    "must",
+    "should"
+   ],
+   "correct": 0,
+   "explanation": "متأكد إنه غير صحيح ⇐ can't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q009",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability present",
+   "question": "Choose the correct answer: I'm not sure where she is. She ___ be in the library.",
+   "options": [
+    "must",
+    "can't",
+    "might",
+    "has to"
+   ],
+   "correct": 2,
+   "explanation": "احتمال ⇐ might.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q010",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability past",
+   "question": "Choose the correct answer: The ground is wet. It ___ rained last night.",
+   "options": [
+    "can't have",
+    "must",
+    "should",
+    "must have"
+   ],
+   "correct": 3,
+   "explanation": "استنتاج مؤكد عن الماضي ⇐ must have + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q011",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability past",
+   "question": "Choose the correct answer: She ___ been on holiday. She has a great tan.",
+   "options": [
+    "can't have",
+    "mustn't have",
+    "must have",
+    "had to"
+   ],
+   "correct": 2,
+   "explanation": "must have been.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q012",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability past",
+   "question": "Choose the correct answer: He ___ seen me. I was hiding.",
+   "options": [
+    "must have",
+    "can't have",
+    "mustn't",
+    "should have"
+   ],
+   "correct": 1,
+   "explanation": "متأكد إنه ما شافني ⇐ can't have.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q013",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Requests and offers",
+   "question": "Choose the best offer: The bag looks heavy. ___",
+   "options": [
+    "Could you carry it for me?",
+    "Must I carry it?",
+    "Shall I carry it for you?",
+    "Would I carry it?"
+   ],
+   "correct": 2,
+   "explanation": "Shall I ...? للعرض.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q014",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Requests and offers",
+   "question": "Choose the polite request:",
+   "options": [
+    "Shall you open the window?",
+    "Could you open the window, please?",
+    "Must you open the window?",
+    "Will I open the window?"
+   ],
+   "correct": 1,
+   "explanation": "Could you ...? طلب مهذب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q015",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Agreeing",
+   "question": "Choose the correct reply: I love chocolate. - ___",
+   "options": [
+    "Neither do I!",
+    "So am I!",
+    "I do so!",
+    "So do I!"
+   ],
+   "correct": 3,
+   "explanation": "موافقة على جملة مثبتة ⇐ So do I.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q001",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Questions with like",
+   "question": "Choose the best answer: What's she like?",
+   "options": [
+    "She likes dancing.",
+    "She's fine, thanks.",
+    "She'd like a coffee.",
+    "She's really friendly."
+   ],
+   "correct": 3,
+   "explanation": "What's she like? عن الشخصية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q002",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Questions with like",
+   "question": "Choose the best answer: What does he look like?",
+   "options": [
+    "He's very kind.",
+    "He likes football.",
+    "He's tall with dark hair.",
+    "He's fine."
+   ],
+   "correct": 2,
+   "explanation": "look like عن الشكل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q003",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Questions with like",
+   "question": "Choose the best answer: What does she like doing?",
+   "options": [
+    "She likes swimming.",
+    "She's tall.",
+    "She's nice.",
+    "She's well."
+   ],
+   "correct": 0,
+   "explanation": "like doing عن الهوايات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q004",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Verb patterns",
+   "question": "Choose the correct answer: I enjoyed ___ your friends.",
+   "options": [
+    "to meet",
+    "meeting",
+    "meet",
+    "met"
+   ],
+   "correct": 1,
+   "explanation": "enjoy + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q005",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Verb patterns",
+   "question": "Choose the correct answer: I just wanted ___ thank you.",
+   "options": [
+    "saying",
+    "say",
+    "said",
+    "to say"
+   ],
+   "correct": 3,
+   "explanation": "want + to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q006",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Verb patterns",
+   "question": "Choose the correct answer: You made me ___ welcome.",
+   "options": [
+    "to feel",
+    "feeling",
+    "feel",
+    "felt"
+   ],
+   "correct": 2,
+   "explanation": "make + مفعول + مصدر بدون to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q007",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect vs past",
+   "question": "Choose the correct answer: I ___ for the BBC in 1999.",
+   "options": [
+    "worked",
+    "have worked",
+    "have been working",
+    "had work"
+   ],
+   "correct": 0,
+   "explanation": "زمن محدد منتهٍ ⇐ الماضي البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q008",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect vs past",
+   "question": "Choose the correct answer: I ___ there for five years, and I still work there.",
+   "options": [
+    "have worked",
+    "worked",
+    "work",
+    "was working"
+   ],
+   "correct": 0,
+   "explanation": "ممتد للحاضر ⇐ المضارع التام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q009",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect vs past",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I have seen him yesterday.",
+    "I saw him yesterday.",
+    "I have saw him yesterday.",
+    "I seen him yesterday."
+   ],
+   "correct": 1,
+   "explanation": "yesterday زمن محدد ⇐ الماضي البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q010",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "for / since",
+   "question": "Choose the correct answer: She's been living in Paris ___ she got married.",
+   "options": [
+    "for",
+    "from",
+    "ago",
+    "since"
+   ],
+   "correct": 3,
+   "explanation": "since + نقطة بداية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q011",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "for / since",
+   "question": "Choose the correct answer: I've known him ___ ten years.",
+   "options": [
+    "since",
+    "ago",
+    "from",
+    "for"
+   ],
+   "correct": 3,
+   "explanation": "for + مدة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q012",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect passive",
+   "question": "Choose the correct answer: Two Spanish novelists ___ the Nobel Prize.",
+   "options": [
+    "have awarded",
+    "have been awarded",
+    "has been awarded",
+    "were awarding"
+   ],
+   "correct": 1,
+   "explanation": "have been + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q013",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect continuous",
+   "question": "Choose the correct answer: How long ___ English?",
+   "options": [
+    "are you learning",
+    "have you been learning",
+    "do you learn",
+    "you have learned"
+   ],
+   "correct": 1,
+   "explanation": "المدة حتى الآن ⇐ have been + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q014",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect continuous",
+   "question": "Choose the correct answer: I've ___ my friends all day.",
+   "options": [
+    "texted all",
+    "be texting",
+    "been texting",
+    "texting"
+   ],
+   "correct": 2,
+   "explanation": "have been + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q015",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Simple vs continuous perfect",
+   "question": "Choose the correct answer: I've ___ three emails this morning.",
+   "options": [
+    "written",
+    "been writing",
+    "wrote",
+    "writing"
+   ],
+   "correct": 0,
+   "explanation": "عدد منتهٍ ⇐ المضارع التام البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q001",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "First conditional",
+   "question": "Choose the correct answer: If I see Anna, I ___ her.",
+   "options": [
+    "told",
+    "would tell",
+    "'ll tell",
+    "tell will"
+   ],
+   "correct": 2,
+   "explanation": "الشرط الأول: If + مضارع، will + مصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q002",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "First conditional",
+   "question": "Choose the correct answer: If it ___ tomorrow, we'll stay at home.",
+   "options": [
+    "rains",
+    "will rain",
+    "rained",
+    "would rain"
+   ],
+   "correct": 0,
+   "explanation": "لا will بعد if.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q003",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Second conditional",
+   "question": "Choose the correct answer: If I had a million pounds, I ___ an island.",
+   "options": [
+    "'ll buy",
+    "buy",
+    "bought",
+    "'d buy"
+   ],
+   "correct": 3,
+   "explanation": "الشرط الثاني: would + مصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q004",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Second conditional",
+   "question": "Choose the correct answer: If I ___ you, I'd take the job.",
+   "options": [
+    "am",
+    "were",
+    "will be",
+    "be"
+   ],
+   "correct": 1,
+   "explanation": "If I were you للنصيحة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q005",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Time clauses",
+   "question": "Choose the correct answer: When we ___ there, we'll give you a call.",
+   "options": [
+    "get",
+    "will get",
+    "got",
+    "would get"
+   ],
+   "correct": 0,
+   "explanation": "بعد when مضارع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q006",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Indirect questions",
+   "question": "Choose the correct indirect question.",
+   "options": [
+    "I don't know what time do the banks close.",
+    "I don't know what time close the banks.",
+    "I don't know what time the banks do close.",
+    "I don't know what time the banks close."
+   ],
+   "correct": 3,
+   "explanation": "ترتيب الخبر بدون do.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q007",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Indirect questions",
+   "question": "Choose the correct indirect question for \"Can you help me?\"",
+   "options": [
+    "I wonder could you help me.",
+    "I wonder you could help me?",
+    "I wonder if could you help me.",
+    "I wonder if you could help me."
+   ],
+   "correct": 3,
+   "explanation": "yes/no ⇐ if.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q008",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Indirect questions",
+   "question": "Choose the correct indirect question.",
+   "options": [
+    "Could you tell me where is the station?",
+    "Could you tell me where the station is?",
+    "Could you tell me where does the station?",
+    "Could you tell me the station where is?"
+   ],
+   "correct": 1,
+   "explanation": "فاعل ثم فعل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q009",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Question tags",
+   "question": "Choose the correct tag: I've got a meeting this afternoon, ___?",
+   "options": [
+    "have I",
+    "haven't I",
+    "don't I",
+    "isn't it"
+   ],
+   "correct": 1,
+   "explanation": "مثبت ⇐ ذيل منفي بنفس المساعد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q010",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Question tags",
+   "question": "Choose the correct tag: You don't like fish, ___?",
+   "options": [
+    "don't you",
+    "do you",
+    "are you",
+    "aren't you"
+   ],
+   "correct": 1,
+   "explanation": "منفي ⇐ ذيل مثبت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q011",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Question tags",
+   "question": "Choose the correct tag: She works here, ___?",
+   "options": [
+    "isn't she",
+    "don't she",
+    "doesn't she",
+    "does she"
+   ],
+   "correct": 2,
+   "explanation": "works ⇐ doesn't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q012",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"We're married,\" she said. Reported:",
+   "options": [
+    "She said that they were married.",
+    "She said that we're married.",
+    "She told that they were married.",
+    "She said me they were married."
+   ],
+   "correct": 0,
+   "explanation": "are ⇐ were، و say بدون مفعول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q013",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"How do you know them?\" he asked me. Reported:",
+   "options": [
+    "He asked me how did I know them.",
+    "He asked me how I knew them.",
+    "He asked me how do you know them.",
+    "He asked me how I know them?"
+   ],
+   "correct": 1,
+   "explanation": "بدون do وبترتيب الخبر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q014",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"Stop making a noise!\" he said to them. Reported:",
+   "options": [
+    "He told them stop making a noise.",
+    "He said them to stop making a noise.",
+    "He told to them stop making a noise.",
+    "He told them to stop making a noise."
+   ],
+   "correct": 3,
+   "explanation": "told + مفعول + to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q015",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"I will help you,\" he said. Reported:",
+   "options": [
+    "He said he will help me.",
+    "He told he would help me.",
+    "He said he helps me.",
+    "He said he would help me."
+   ],
+   "correct": 3,
+   "explanation": "will ⇐ would.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: Would you like ___ apple?",
+   "options": [
+    "an",
+    "a",
+    "any",
+    "many"
+   ],
+   "correct": 0,
+   "explanation": "apple تبدأ بصوت متحرك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "a / an",
+   "question": "Choose the correct answer: He's ___ actor.",
+   "options": [
+    "an",
+    "a",
+    "some",
+    "any"
+   ],
+   "correct": 0,
+   "explanation": "actor تبدأ بصوت متحرك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: There aren't ___ plates in the cupboard.",
+   "options": [
+    "some",
+    "a",
+    "any",
+    "an"
+   ],
+   "correct": 2,
+   "explanation": "جمع في نفي ⇐ any.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: I'd like ___ strawberries, please.",
+   "options": [
+    "any",
+    "a",
+    "an",
+    "some"
+   ],
+   "correct": 3,
+   "explanation": "طلب بجمع مثبت ⇐ some.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "some / any",
+   "question": "Choose the correct answer: There isn't ___ art gallery in this town.",
+   "options": [
+    "an",
+    "a",
+    "some",
+    "many"
+   ],
+   "correct": 0,
+   "explanation": "مفرد معدود يبدأ بصوت متحرك في النفي ⇐ an.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "How much / many",
+   "question": "Choose the correct answer: ___ carrots do you need for the recipe?",
+   "options": [
+    "How much",
+    "How many",
+    "How long",
+    "How far"
+   ],
+   "correct": 1,
+   "explanation": "carrots معدود.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "How much / many",
+   "question": "Choose the correct answer: ___ chocolate do you eat in a week?",
+   "options": [
+    "How many",
+    "How much",
+    "How often",
+    "How long"
+   ],
+   "correct": 1,
+   "explanation": "chocolate غير معدود.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"box\"?",
+   "options": [
+    "boxes",
+    "boxs",
+    "boxies",
+    "box"
+   ],
+   "correct": 0,
+   "explanation": "تنتهي بـ x ⇐ es.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"woman\"?",
+   "options": [
+    "women",
+    "womans",
+    "womens",
+    "womanes"
+   ],
+   "correct": 0,
+   "explanation": "جمع شاذ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "الأسماء وأدوات النكرة: a / an / some / any",
+   "topic": "Plural nouns",
+   "question": "What is the plural of \"ox\"?",
+   "options": [
+    "oxes",
+    "oxen",
+    "oxs",
+    "oxies"
+   ],
+   "correct": 1,
+   "explanation": "جمع شاذ: ox / oxen.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: He ___ four languages.",
+   "options": [
+    "speak",
+    "speaks",
+    "speaking",
+    "speakes"
+   ],
+   "correct": 1,
+   "explanation": "he ⇐ speaks.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Third person -s",
+   "question": "Choose the correct answer: My son ___ tennis every week.",
+   "options": [
+    "play",
+    "plaies",
+    "playing",
+    "plays"
+   ],
+   "correct": 3,
+   "explanation": "متحرك + y ⇐ s فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Negatives",
+   "question": "Choose the correct negative: Carol does her homework every evening.",
+   "options": [
+    "Carol don't do her homework every evening.",
+    "Carol doesn't does her homework every evening.",
+    "Carol doesn't do her homework every evening.",
+    "Carol not does her homework every evening."
+   ],
+   "correct": 2,
+   "explanation": "doesn't + do.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Questions",
+   "question": "Choose the correct question: How many children / your sister / have?",
+   "options": [
+    "How many children do your sister have?",
+    "How many children your sister has?",
+    "How many children does your sister have?",
+    "How many children does your sister has?"
+   ],
+   "correct": 2,
+   "explanation": "does + المصدر have.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Questions",
+   "question": "Choose the correct question: What / your husband / do?",
+   "options": [
+    "What does your husband do?",
+    "What do your husband do?",
+    "What does your husband does?",
+    "What your husband does?"
+   ],
+   "correct": 0,
+   "explanation": "does + do.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Do they want a drink? - No, ___.",
+   "options": [
+    "they doesn't",
+    "they not",
+    "they aren't",
+    "they don't"
+   ],
+   "correct": 3,
+   "explanation": "they ⇐ don't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Does she cook very often? - No, ___.",
+   "options": [
+    "she don't",
+    "she doesn't",
+    "she isn't",
+    "she not"
+   ],
+   "correct": 1,
+   "explanation": "she ⇐ doesn't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "Adverbs of frequency",
+   "question": "Choose the correct order.",
+   "options": [
+    "We stay usually in a hotel.",
+    "We usually stay in a hotel.",
+    "Usually stay we in a hotel.",
+    "We stay in usually a hotel."
+   ],
+   "correct": 1,
+   "explanation": "الظرف قبل الفعل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "like + -ing",
+   "question": "Choose the correct answer: She loves ___ on the beach.",
+   "options": [
+    "sunbathe",
+    "sunbathes",
+    "to sunbathing",
+    "sunbathing"
+   ],
+   "correct": 3,
+   "explanation": "love + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "المضارع البسيط وأسئلته",
+   "topic": "like + -ing",
+   "question": "Choose the correct answer: I don't like ___ much.",
+   "options": [
+    "reading",
+    "read",
+    "reads",
+    "to reading"
+   ],
+   "correct": 0,
+   "explanation": "like + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: He likes playing football ___ weekends.",
+   "options": [
+    "in",
+    "at",
+    "on the",
+    "by"
+   ],
+   "correct": 1,
+   "explanation": "at weekends (الإنجليزية البريطانية كما في المقرر).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: We have supper ___ the evening.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "correct": 0,
+   "explanation": "in the evening.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "in / on / at",
+   "question": "Choose the correct answer: She goes walking ___ summer.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "correct": 1,
+   "explanation": "الفصول ⇐ in.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: Look ___ this photo of my family.",
+   "options": [
+    "to",
+    "at",
+    "on",
+    "for"
+   ],
+   "correct": 1,
+   "explanation": "look at.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: Does he work ___ an office?",
+   "options": [
+    "for",
+    "on",
+    "at the",
+    "in"
+   ],
+   "correct": 3,
+   "explanation": "work in an office، أما work for فللشركة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Other prepositions",
+   "question": "Choose the correct answer: My brother goes to France ___ boat.",
+   "options": [
+    "on",
+    "with",
+    "by",
+    "in"
+   ],
+   "correct": 2,
+   "explanation": "by boat.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Possessive adjectives",
+   "question": "Choose the correct answer: We live in a small village. ___ house is very pretty.",
+   "options": [
+    "We",
+    "Our",
+    "Us",
+    "Ours"
+   ],
+   "correct": 1,
+   "explanation": "our صفة ملكية لـ we.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Verb be",
+   "question": "Choose the correct answer: Hello. I ___ Marta.",
+   "options": [
+    "'s",
+    "'re",
+    "be",
+    "'m"
+   ],
+   "correct": 3,
+   "explanation": "I am.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Conjunctions",
+   "question": "Choose the correct answer: I like coffee ___ my husband likes tea.",
+   "options": [
+    "so",
+    "because",
+    "or",
+    "but"
+   ],
+   "correct": 3,
+   "explanation": "but للتضاد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "حروف الجر والضمائر وأدوات الربط",
+   "topic": "Conjunctions",
+   "question": "Choose the correct answer: I live in a village, ___ I work in a city.",
+   "options": [
+    "but",
+    "so",
+    "because",
+    "or"
+   ],
+   "correct": 0,
+   "explanation": "تضاد بين الجملتين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: We didn't meet Jerry. We ___ Max.",
+   "options": [
+    "meeted",
+    "meet",
+    "met",
+    "meets"
+   ],
+   "correct": 2,
+   "explanation": "meet ⇐ met.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: I didn't lose my passport. I ___ my ticket.",
+   "options": [
+    "losed",
+    "lose",
+    "lost",
+    "loses"
+   ],
+   "correct": 2,
+   "explanation": "lose ⇐ lost.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "Choose the correct answer: You didn't know the answer. Elsa ___ the answer.",
+   "options": [
+    "knowed",
+    "known",
+    "knew",
+    "knows"
+   ],
+   "correct": 2,
+   "explanation": "know ⇐ knew.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Past simple",
+   "question": "What is the past of \"see\"?",
+   "options": [
+    "saw",
+    "seed",
+    "seen",
+    "sees"
+   ],
+   "correct": 0,
+   "explanation": "see ⇐ saw.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "can / could",
+   "question": "Choose the correct sentence: They / not walk / until / two.",
+   "options": [
+    "They can't walk until they were two.",
+    "They couldn't walk until they were two.",
+    "They couldn't walked until they were two.",
+    "They didn't could walk until they were two."
+   ],
+   "correct": 1,
+   "explanation": "couldn't + المصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "can / could",
+   "question": "Choose the correct answer: Can they paint? - No, ___.",
+   "options": [
+    "they don't",
+    "they can't",
+    "they couldn't",
+    "they aren't"
+   ],
+   "correct": 1,
+   "explanation": "No, they can't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: She ___ Spanish and English.",
+   "options": [
+    "is speaking",
+    "speak",
+    "speaks",
+    "speaking"
+   ],
+   "correct": 2,
+   "explanation": "حقيقة عامة ⇐ البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Look! It ___.",
+   "options": [
+    "rains",
+    "rain",
+    "raining",
+    "is raining"
+   ],
+   "correct": 3,
+   "explanation": "يحدث الآن ⇐ المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: I ___ the answer now.",
+   "options": [
+    "am knowing",
+    "knowing",
+    "knows",
+    "know"
+   ],
+   "correct": 3,
+   "explanation": "know فعل حالة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الماضي البسيط و can / could والمضارع المستمر",
+   "topic": "going to",
+   "question": "Choose the correct answer: I ___ buy a new phone next month.",
+   "options": [
+    "is going to",
+    "going to",
+    "am go to",
+    "am going to"
+   ],
+   "correct": 3,
+   "explanation": "I ⇐ am going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"clean\"?",
+   "options": [
+    "dusty",
+    "clear",
+    "messy",
+    "dirty"
+   ],
+   "correct": 3,
+   "explanation": "clean / dirty.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"weak\"?",
+   "options": [
+    "strong",
+    "tall",
+    "fast",
+    "big"
+   ],
+   "correct": 0,
+   "explanation": "weak / strong.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Opposites",
+   "question": "What is the opposite of \"tall\"?",
+   "options": [
+    "short",
+    "small",
+    "low",
+    "little"
+   ],
+   "correct": 0,
+   "explanation": "tall / short.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: I think skiing is ___ than ice skating.",
+   "options": [
+    "dangerouser",
+    "more dangerous",
+    "most dangerous",
+    "dangerous"
+   ],
+   "correct": 1,
+   "explanation": "صفة طويلة ⇐ more.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Comparatives",
+   "question": "Choose the correct answer: His horse was ___ than the others.",
+   "options": [
+    "more slow",
+    "slowest",
+    "slower",
+    "slowlier"
+   ],
+   "correct": 2,
+   "explanation": "slow ⇐ slower.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Superlatives",
+   "question": "Choose the correct answer: These streets are the ___ in the whole town.",
+   "options": [
+    "dirtyest",
+    "dirtiest",
+    "most dirty",
+    "dirtier"
+   ],
+   "correct": 1,
+   "explanation": "ساكن + y ⇐ iest.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Superlatives",
+   "question": "Choose the correct answer: Which is the ___ city in Europe?",
+   "options": [
+    "higher",
+    "most high",
+    "highest",
+    "highiest"
+   ],
+   "correct": 2,
+   "explanation": "high ⇐ the highest.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the noun form of \"employ\".",
+   "options": [
+    "employment",
+    "employation",
+    "employance",
+    "employful"
+   ],
+   "correct": 0,
+   "explanation": "employ ⇐ employment.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the noun form of \"invite\".",
+   "options": [
+    "invitement",
+    "invitation",
+    "invition",
+    "invitance"
+   ],
+   "correct": 1,
+   "explanation": "invite ⇐ invitation.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الصفات: الأضداد والمقارنة والتفضيل وتكوين الكلمات",
+   "topic": "Word formation",
+   "question": "Choose the correct word: People here are very ___ (friend).",
+   "options": [
+    "friendship",
+    "friendly",
+    "friends",
+    "friendful"
+   ],
+   "correct": 1,
+   "explanation": "نحتاج صفة ⇐ friendly.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Auxiliary verbs",
+   "question": "Choose the correct auxiliary: ___ she work in a bank?",
+   "options": [
+    "Do",
+    "Is",
+    "Does",
+    "Has"
+   ],
+   "correct": 2,
+   "explanation": "she + مضارع بسيط ⇐ Does.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Auxiliary verbs",
+   "question": "Choose the correct auxiliary: He ___ working in France at the moment.",
+   "options": [
+    "does",
+    "has",
+    "do",
+    "is"
+   ],
+   "correct": 3,
+   "explanation": "المستمر ⇐ is.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Naming the tenses",
+   "question": "\"She had worked\" is in the:",
+   "options": [
+    "Present Perfect",
+    "Past Simple",
+    "Past Perfect",
+    "Past Continuous"
+   ],
+   "correct": 2,
+   "explanation": "had + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Short answers",
+   "question": "Choose the correct short answer: Did you have a nice time? - Yes, ___.",
+   "options": [
+    "I had",
+    "I have",
+    "I did",
+    "I do"
+   ],
+   "correct": 2,
+   "explanation": "Did ⇐ Yes, I did.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Simple vs continuous",
+   "question": "Choose the correct answer: Water ___ at 100 degrees Celsius.",
+   "options": [
+    "boils",
+    "is boiling",
+    "boil",
+    "boiling"
+   ],
+   "correct": 0,
+   "explanation": "حقيقة علمية ⇐ البسيط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "State verbs",
+   "question": "Which sentence is correct?",
+   "options": [
+    "This book is belonging to me.",
+    "This book belong to me.",
+    "This book belongs to me.",
+    "This book belonging to me."
+   ],
+   "correct": 2,
+   "explanation": "belong فعل حالة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Present passive",
+   "question": "Choose the correct answer: English ___ all over the world.",
+   "options": [
+    "is spoken",
+    "speaks",
+    "is speaking",
+    "spoken"
+   ],
+   "correct": 0,
+   "explanation": "is + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Present passive",
+   "question": "Choose the correct answer: The rooms ___ every day.",
+   "options": [
+    "are cleaned",
+    "clean",
+    "are cleaning",
+    "is cleaned"
+   ],
+   "correct": 0,
+   "explanation": "جمع ⇐ are + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q009",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Everyday English",
+   "question": "Choose the best reply: I'm going to climb Everest! - ___",
+   "options": [
+    "You must be joking!",
+    "Never mind.",
+    "Take care!",
+    "Excuse me!"
+   ],
+   "correct": 0,
+   "explanation": "للتعبير عن الدهشة وعدم التصديق.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q010",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Headway 1-2: الأفعال المساعدة والأزمنة الحاضرة والمبني للمجهول",
+   "topic": "Vocabulary",
+   "question": "Choose the correct verb: ___ aerobics",
+   "options": [
+    "do",
+    "play",
+    "go",
+    "make"
+   ],
+   "correct": 0,
+   "explanation": "do aerobics، play football، go skiing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q001",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past continuous",
+   "question": "Choose the correct answer: They ___ dinner when I called.",
+   "options": [
+    "had",
+    "have",
+    "were having",
+    "are having"
+   ],
+   "correct": 2,
+   "explanation": "حدث مستمر قطعه اتصال.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q002",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past perfect",
+   "question": "Choose the correct answer: She was tired because she ___ all day.",
+   "options": [
+    "has worked",
+    "had worked",
+    "works",
+    "is working"
+   ],
+   "correct": 1,
+   "explanation": "حدث أسبق ⇐ الماضي التام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q003",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past perfect",
+   "question": "Choose the correct answer: By the time we got to the station, the train ___.",
+   "options": [
+    "left",
+    "has left",
+    "leaves",
+    "had left"
+   ],
+   "correct": 3,
+   "explanation": "غادر قبل وصولنا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q004",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Past passive",
+   "question": "Choose the correct answer: The telephone ___ by Alexander Graham Bell.",
+   "options": [
+    "invented",
+    "is invented",
+    "was invented",
+    "has invent"
+   ],
+   "correct": 2,
+   "explanation": "was + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q005",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: I'm cold. - I ___ close the window.",
+   "options": [
+    "'ll",
+    "'m going to",
+    "close",
+    "would"
+   ],
+   "correct": 0,
+   "explanation": "عرض لحظي ⇐ will.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q006",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "going to / will",
+   "question": "Choose the correct answer: I've decided. I ___ study medicine.",
+   "options": [
+    "'ll",
+    "study",
+    "would",
+    "'m going to"
+   ],
+   "correct": 3,
+   "explanation": "قرار متخذ ⇐ going to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q007",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Present continuous future",
+   "question": "Choose the correct answer: I ___ my dentist on Monday at 10.",
+   "options": [
+    "see",
+    "'ll to see",
+    "'m seeing",
+    "saw"
+   ],
+   "correct": 2,
+   "explanation": "موعد مرتب ⇐ المستمر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q008",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Vocabulary",
+   "question": "Choose the correct word: a person who writes poems is a ___.",
+   "options": [
+    "painter",
+    "poem",
+    "poetry",
+    "poet"
+   ],
+   "correct": 3,
+   "explanation": "poet.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q009",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Vocabulary",
+   "question": "Choose the correct word: It's ___ today. Let's go to the beach.",
+   "options": [
+    "sunshine",
+    "sunny",
+    "sun",
+    "shining"
+   ],
+   "correct": 1,
+   "explanation": "صفة الطقس ⇐ sunny.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q010",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Headway 3, 5: أزمنة الماضي والمستقبل",
+   "topic": "Travelling",
+   "question": "Which is a polite request in a hotel?",
+   "options": [
+    "Could I have a wake-up call at 7, please?",
+    "Give me a call at 7.",
+    "I want call 7.",
+    "You call me 7."
+   ],
+   "correct": 0,
+   "explanation": "Could I ...? للطلب المهذب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q001",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "Choose the correct answer: You ___ write to us every week. We'll miss you!",
+   "options": [
+    "mustn't",
+    "can't",
+    "must",
+    "don't have to"
+   ],
+   "correct": 2,
+   "explanation": "must إلزام من المتكلم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q002",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Obligation",
+   "question": "\"You mustn't park here\" means:",
+   "options": [
+    "Parking here is not necessary.",
+    "You should park here.",
+    "You might park here.",
+    "Parking here is not allowed."
+   ],
+   "correct": 3,
+   "explanation": "mustn't = ممنوع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q003",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Permission",
+   "question": "Choose the correct answer: I ___ stay at my friend's house on Fridays.",
+   "options": [
+    "must to",
+    "have",
+    "can",
+    "should to"
+   ],
+   "correct": 2,
+   "explanation": "can للإذن.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q004",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Advice",
+   "question": "Choose the correct answer: We ___ take traveller's cheques.",
+   "options": [
+    "mustn't",
+    "should",
+    "can't",
+    "might not"
+   ],
+   "correct": 1,
+   "explanation": "نصيحة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q005",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability present",
+   "question": "Choose the correct answer: She can't ___ very old.",
+   "options": [
+    "is",
+    "being",
+    "to be",
+    "be"
+   ],
+   "correct": 3,
+   "explanation": "modal + المصدر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q006",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability present",
+   "question": "Choose the opposite of \"He must be at home\" (for probability).",
+   "options": [
+    "He can't be at home.",
+    "He mustn't be at home.",
+    "He doesn't have to be at home.",
+    "He shouldn't be at home."
+   ],
+   "correct": 0,
+   "explanation": "عكس must للاحتمال ⇐ can't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q007",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability past",
+   "question": "Choose the correct answer: It could ___ her suitcase.",
+   "options": [
+    "be been",
+    "have been",
+    "has been",
+    "been"
+   ],
+   "correct": 1,
+   "explanation": "could have + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q008",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Probability past",
+   "question": "Choose the correct answer: I can't find my keys. I ___ left them at work.",
+   "options": [
+    "might have",
+    "must",
+    "can't have",
+    "might"
+   ],
+   "correct": 0,
+   "explanation": "احتمال في الماضي ⇐ might have.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q009",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Requests and offers",
+   "question": "Choose the correct answer to ask permission:",
+   "options": [
+    "Can I use your phone?",
+    "Shall you use my phone?",
+    "Will I use your phone?",
+    "Must I use your phone?"
+   ],
+   "correct": 0,
+   "explanation": "Can I ...? لطلب الإذن.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q010",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Headway 4, 9: الأفعال الناقصة",
+   "topic": "Agreeing",
+   "question": "Choose the correct reply: I don't like rain. - ___",
+   "options": [
+    "Neither do I!",
+    "So do I!",
+    "Neither don't I!",
+    "So don't I!"
+   ],
+   "correct": 0,
+   "explanation": "موافقة على جملة منفية ⇐ Neither do I.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q001",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Questions with like",
+   "question": "Choose the correct question for the answer: \"She's fine, thanks.\"",
+   "options": [
+    "What's she like?",
+    "What does she look like?",
+    "How is she?",
+    "What does she like?"
+   ],
+   "correct": 2,
+   "explanation": "How is she? عن الحال.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q002",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Verb patterns",
+   "question": "Choose the correct answer: He decided ___ a new car.",
+   "options": [
+    "buying",
+    "to buy",
+    "buy",
+    "bought"
+   ],
+   "correct": 1,
+   "explanation": "decide + to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q003",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Verb patterns",
+   "question": "Choose the correct answer: Have you finished ___ the report?",
+   "options": [
+    "to write",
+    "write",
+    "wrote",
+    "writing"
+   ],
+   "correct": 3,
+   "explanation": "finish + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q004",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect vs past",
+   "question": "Choose the correct answer: ___ you ever ___ to Japan?",
+   "options": [
+    "Did / been",
+    "Have / went",
+    "Have / been",
+    "Did / gone"
+   ],
+   "correct": 2,
+   "explanation": "ever مع المضارع التام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q005",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect vs past",
+   "question": "Choose the correct answer: She ___ her keys. She can't get in.",
+   "options": [
+    "lost yesterday",
+    "loses",
+    "has lost",
+    "had lose"
+   ],
+   "correct": 2,
+   "explanation": "نتيجة في الحاضر ⇐ المضارع التام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q006",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "for / since",
+   "question": "Choose the correct answer: We've lived here ___ 2015.",
+   "options": [
+    "for",
+    "since",
+    "ago",
+    "during"
+   ],
+   "correct": 1,
+   "explanation": "2015 نقطة بداية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q007",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "for / since",
+   "question": "Choose the correct answer: He's been waiting ___ two hours.",
+   "options": [
+    "since",
+    "ago",
+    "for",
+    "from"
+   ],
+   "correct": 2,
+   "explanation": "مدة ⇐ for.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q008",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect passive",
+   "question": "Choose the correct answer: The windows ___ just ___.",
+   "options": [
+    "have / cleaned",
+    "has / been cleaned",
+    "are / been cleaned",
+    "have / been cleaned"
+   ],
+   "correct": 3,
+   "explanation": "have been + p.p.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q009",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Present perfect continuous",
+   "question": "Choose the correct answer: She's tired because she ___ all day.",
+   "options": [
+    "has worked three",
+    "works",
+    "is work",
+    "has been working"
+   ],
+   "correct": 3,
+   "explanation": "نشاط مستمر حتى الآن ⇐ has been + ing.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q010",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Headway 6, 7, 10: أسئلة like وأنماط الأفعال والمضارع التام",
+   "topic": "Vocabulary",
+   "question": "Choose the separable phrasal verb used correctly:",
+   "options": [
+    "Turn on it.",
+    "On turn it.",
+    "Turn it on it.",
+    "Turn it on."
+   ],
+   "correct": 3,
+   "explanation": "الضمير يأتي بين الفعل والحرف.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q001",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "First conditional",
+   "question": "Choose the correct answer: If you study hard, you ___ the exam.",
+   "options": [
+    "would pass",
+    "will pass",
+    "passed",
+    "pass will"
+   ],
+   "correct": 1,
+   "explanation": "الشرط الأول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q002",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Second conditional",
+   "question": "Choose the correct answer: If she ___ more time, she would learn French.",
+   "options": [
+    "has",
+    "will have",
+    "would have",
+    "had"
+   ],
+   "correct": 3,
+   "explanation": "الشرط الثاني: If + ماضٍ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q003",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Time clauses",
+   "question": "Choose the correct answer: I'll call you as soon as I ___ home.",
+   "options": [
+    "will arrive",
+    "arrived",
+    "arrive",
+    "would arrive"
+   ],
+   "correct": 2,
+   "explanation": "as soon as + مضارع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q004",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Indirect questions",
+   "question": "Choose the correct indirect question.",
+   "options": [
+    "Do you know where does she live?",
+    "Do you know where she lives?",
+    "Do you know where lives she?",
+    "Do you know where she does live?"
+   ],
+   "correct": 1,
+   "explanation": "ترتيب الخبر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q005",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Question tags",
+   "question": "Choose the correct tag: It's cold today, ___?",
+   "options": [
+    "is it",
+    "doesn't it",
+    "hasn't it",
+    "isn't it"
+   ],
+   "correct": 3,
+   "explanation": "is ⇐ isn't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q006",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Question tags",
+   "question": "Choose the correct tag: They can swim, ___?",
+   "options": [
+    "can't they",
+    "can they",
+    "don't they",
+    "aren't they"
+   ],
+   "correct": 0,
+   "explanation": "can ⇐ can't.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q007",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"Are you OK?\" he asked me. Reported:",
+   "options": [
+    "He asked me was I OK.",
+    "He asked me if I am OK?",
+    "He asked me that I was OK.",
+    "He asked me if I was OK."
+   ],
+   "correct": 3,
+   "explanation": "yes/no ⇐ if، و are ⇐ was.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q008",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Reported speech",
+   "question": "\"Please don't shout,\" I said to them. Reported:",
+   "options": [
+    "I asked them don't shout.",
+    "I said them not to shout.",
+    "I asked them to not shouting.",
+    "I asked them not to shout."
+   ],
+   "correct": 3,
+   "explanation": "asked + مفعول + not to.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q009",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "say / tell",
+   "question": "Choose the correct answer: She ___ me that she was tired.",
+   "options": [
+    "said",
+    "spoke",
+    "told",
+    "talked"
+   ],
+   "correct": 2,
+   "explanation": "tell + مفعول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q010",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Headway 8, 11, 12: الشرط والأسئلة غير المباشرة والكلام المنقول",
+   "topic": "Vocabulary",
+   "question": "Choose the correct strong adjective: I'm not just tired, I'm absolutely ___.",
+   "options": [
+    "tired",
+    "exhausted",
+    "sleepy",
+    "bored"
+   ],
+   "correct": 1,
+   "explanation": "absolutely مع الصفة القوية.",
+   "had_math": false,
+   "fits_poll": true
+  }
+ ]
+}

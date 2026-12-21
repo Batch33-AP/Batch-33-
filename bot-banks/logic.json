@@ -1,0 +1,3900 @@
+{
+ "course": "logic",
+ "course_ar": "المنطق الرياضي",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "القضايا المنطقية والنفي",
+   "count": 25
+  },
+  {
+   "n": 2,
+   "title": "أدوات الربط وجداول الصواب",
+   "count": 25
+  },
+  {
+   "n": 3,
+   "title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "count": 33
+  },
+  {
+   "n": 4,
+   "title": "الجمل المفتوحة والمسوّرات",
+   "count": 28
+  },
+  {
+   "n": 5,
+   "title": "المنطق والمجموعات",
+   "count": 25
+  },
+  {
+   "n": 6,
+   "title": "العلاقات وعلاقة التكافؤ",
+   "count": 28
+  },
+  {
+   "n": 7,
+   "title": "الدوال",
+   "count": 25
+  },
+  {
+   "n": 8,
+   "title": "قابلية القسمة وخاصية أرخميدس",
+   "count": 25
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-L01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تعريف القضية",
+   "question": "القضية المنطقية هي:",
+   "options": [
+    "أي جملة مفيدة في اللغة",
+    "جملة خبرية تحتمل الصواب أو الخطأ ولا تكون الاتنين معاً",
+    "جملة صائبة دائماً",
+    "جملة فيها متغير مثل ⁦x⁩"
+   ],
+   "correct": 1,
+   "explanation": "القضية جملة خبرية لها قيمة صواب واحدة فقط: ⁦T⁩ أو ⁦F⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "أي من الجمل التالية قضية منطقية؟",
+   "options": [
+    "كم عمرك؟",
+    "العدد 7 عدد أولي",
+    "أغلق الباب",
+    "⁦x + 2 = 5⁩"
+   ],
+   "correct": 1,
+   "explanation": "الاستفهام والأمر ليسا قضايا، و ⁦x + 2 = 5⁩ جملة مفتوحة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "الجملة «عاصمة فرنسا هي لندن»:",
+   "options": [
+    "ليست قضية لأنها خاطئة",
+    "قضية صائبة",
+    "جملة مفتوحة",
+    "قضية خاطئة"
+   ],
+   "correct": 3,
+   "explanation": "القضية ما شرط تكون صائبة؛ هذه جملة خبرية خاطئة فهي قضية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "الجملة ⁦5 + 3 = 9⁩:",
+   "options": [
+    "قضية قيمتها ⁦T⁩",
+    "قضية قيمتها ⁦F⁩",
+    "ليست قضية",
+    "جملة مفتوحة"
+   ],
+   "correct": 1,
+   "explanation": "جملة خبرية خاطئة، فهي قضية خاطئة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "أي من التالي **ليس** قضية؟",
+   "options": [
+    "يا له من يوم جميل!",
+    "الشمس تشرق من الشرق",
+    "⁦2 + 2 = 4⁩",
+    "العدد 4 عدد فردي"
+   ],
+   "correct": 0,
+   "explanation": "التعجب ليس جملة خبرية، فلا يحمل قيمة صواب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "الجملة المفتوحة",
+   "question": "الجملة ⁦x + 2 = 5⁩ تسمى:",
+   "options": [
+    "قضية صائبة",
+    "قضية خاطئة",
+    "جملة مفتوحة (دالة قضوية)",
+    "تحصيل حاصل"
+   ],
+   "correct": 2,
+   "explanation": "صوابها يعتمد على قيمة ⁦x⁩، فهي ليست قضية حتى نعوض.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "رموز القضايا",
+   "question": "تُرمز القضايا عادة بالحروف:",
+   "options": [
+    "⁦x, y, z⁩",
+    "⁦A, B, C⁩ فقط",
+    "⁦f, g, h⁩",
+    "⁦p, q, r, s⁩"
+   ],
+   "correct": 3,
+   "explanation": "نستخدم ⁦p, q, r, s⁩ للقضايا، و ⁦x, y⁩ للمتغيرات.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "النفي",
+   "question": "إذا كانت ⁦p⁩ صائبة فإن ⁦¬p⁩:",
+   "options": [
+    "خاطئة",
+    "صائبة",
+    "غير معروفة",
+    "صائبة أحياناً"
+   ],
+   "correct": 0,
+   "explanation": "النفي يعكس قيمة الصواب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "رموز النفي",
+   "question": "أي من التالي **ليس** من رموز النفي؟",
+   "options": [
+    "⁦¬p⁩",
+    "⁦~p⁩",
+    "⁦p'⁩",
+    "⁦p ∧ q⁩"
+   ],
+   "correct": 3,
+   "explanation": "رموز النفي: ⁦¬p⁩، ⁦~p⁩، ⁦p'⁩، ⁦p̄⁩. أما ⁦p ∧ q⁩ فهي الوصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "النفي",
+   "question": "نفي القضية «الطقس حار» هو:",
+   "options": [
+    "الطقس بارد جداً",
+    "الطقس ليس حاراً",
+    "الطقس حار أحياناً",
+    "الطقس حار وبارد"
+   ],
+   "correct": 1,
+   "explanation": "النفي المنطقي يُصاغ بـ«ليس»، وما بنختار عكس معين زي «بارد جداً».",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "نفي النفي",
+   "question": "العبارة ⁦¬(¬p)⁩ تكافئ:",
+   "options": [
+    "⁦¬p⁩",
+    "⁦T⁩ دائماً",
+    "⁦F⁩ دائماً",
+    "⁦p⁩"
+   ],
+   "correct": 3,
+   "explanation": "نفي النفي يرجعنا للقضية الأصلية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "قيم الصواب",
+   "question": "قيمة الصواب للقضية الخاطئة تُرمز بـ:",
+   "options": [
+    "⁦T⁩ أو ⁦1⁩",
+    "⁦F⁩ أو ⁦0⁩",
+    "⁦F⁩ أو ⁦1⁩",
+    "⁦T⁩ أو ⁦0⁩"
+   ],
+   "correct": 1,
+   "explanation": "الصائبة ⁦T⁩ أو 1، والخاطئة ⁦F⁩ أو 0.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "أي من التالي قضية منطقية؟",
+   "options": [
+    "ليت الامتحان سهل",
+    "ادرس المنطق",
+    "هل 5 عدد أولي؟",
+    "كل عدد زوجي يقبل القسمة على 2"
+   ],
+   "correct": 3,
+   "explanation": "التمني والأمر والاستفهام ليست قضايا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "النفي",
+   "question": "إذا كانت ⁦¬p⁩ صائبة فإن ⁦p⁩:",
+   "options": [
+    "خاطئة",
+    "صائبة",
+    "غير محددة",
+    "تحصيل حاصل"
+   ],
+   "correct": 0,
+   "explanation": "القضية ونفيها قيمتهما متعاكستان دائماً.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q015",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تعريف القضية",
+   "question": "القضية الواحدة **لا يمكن** أن تكون:",
+   "options": [
+    "صائبة",
+    "خاطئة",
+    "صائبة وخاطئة في نفس الوقت",
+    "جملة خبرية"
+   ],
+   "correct": 2,
+   "explanation": "من شروط القضية أن لها قيمة صواب واحدة فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الوصل",
+   "question": "العبارة ⁦p ∧ q⁩ تكون صائبة:",
+   "options": [
+    "فقط إذا كانت ⁦p⁩ و ⁦q⁩ صائبتين",
+    "إذا كانت إحداهما صائبة",
+    "فقط إذا كانتا خاطئتين",
+    "دائماً"
+   ],
+   "correct": 0,
+   "explanation": "الوصل يحتاج القضيتين صائبتين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل",
+   "question": "العبارة ⁦p ∨ q⁩ تكون خاطئة:",
+   "options": [
+    "فقط إذا كانت ⁦p⁩ و ⁦q⁩ خاطئتين",
+    "إذا كانت إحداهما خاطئة",
+    "فقط إذا كانتا صائبتين",
+    "أبداً"
+   ],
+   "correct": 0,
+   "explanation": "الفصل يكفيه صواب واحدة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الوصل",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ فإن ⁦p ∧ q⁩:",
+   "options": [
+    "⁦T⁩",
+    "غير معروفة",
+    "⁦T⁩ أحياناً",
+    "⁦F⁩"
+   ],
+   "correct": 3,
+   "explanation": "الوصل خاطئ إذا كانت أي قضية خاطئة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = T⁩ فإن ⁦p ∨ q⁩:",
+   "options": [
+    "⁦F⁩",
+    "غير معروفة",
+    "⁦F⁩ أحياناً",
+    "⁦T⁩"
+   ],
+   "correct": 3,
+   "explanation": "يكفي أن تكون واحدة صائبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل المانع",
+   "question": "العبارة ⁦p ⊕ q⁩ (الفصل المانع) تكون صائبة:",
+   "options": [
+    "إذا كانت القضيتان صائبتين",
+    "إذا كانت القضيتان خاطئتين",
+    "دائماً",
+    "إذا كانت واحدة فقط من القضيتين صائبة"
+   ],
+   "correct": 3,
+   "explanation": "XOR: ⁦TT = F⁩، ⁦TF = T⁩، ⁦FT = T⁩، ⁦FF = F⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل المانع",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = T⁩ فإن ⁦p ⊕ q⁩:",
+   "options": [
+    "⁦T⁩",
+    "غير معروفة",
+    "مثل ⁦p ∨ q⁩",
+    "⁦F⁩"
+   ],
+   "correct": 3,
+   "explanation": "الفصل المانع خاطئ لما الاتنين صائبين، بخلاف ⁦∨⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "عدد الصفوف",
+   "question": "عدد صفوف جدول الصواب لعبارة فيها 3 قضايا بسيطة:",
+   "options": [
+    "8",
+    "6",
+    "3",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "عدد الصفوف ⁦2ⁿ = 2³ = 8⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "عدد الصفوف",
+   "question": "عدد صفوف جدول الصواب لعبارة فيها قضيتان:",
+   "options": [
+    "2",
+    "8",
+    "3",
+    "4"
+   ],
+   "correct": 3,
+   "explanation": "⁦2² = 4⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "جداول الصواب",
+   "question": "العبارة ⁦¬(p ∨ q)⁩ تكون صائبة:",
+   "options": [
+    "عندما ⁦p⁩ و ⁦q⁩ صائبتين",
+    "عندما إحداهما صائبة",
+    "فقط عندما ⁦p⁩ و ⁦q⁩ خاطئتين",
+    "دائماً"
+   ],
+   "correct": 2,
+   "explanation": "⁦p ∨ q⁩ خاطئة فقط في ⁦FF⁩، فنفيها صائب فقط هناك.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ فإن ⁦(p ∨ q) ∧ ¬q⁩:",
+   "options": [
+    "⁦T⁩",
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 0,
+   "explanation": "⁦T ∨ F = T⁩، و ⁦¬q = T⁩، و ⁦T ∧ T = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "أولوية العمليات",
+   "question": "عند تقييم عبارة بدون أقواس، أي عملية تُنفّذ أولاً؟",
+   "options": [
+    "الفصل ⁦∨⁩",
+    "الشرط ⁦→⁩",
+    "ثنائي الشرط ⁦↔⁩",
+    "النفي ⁦¬⁩"
+   ],
+   "correct": 3,
+   "explanation": "الترتيب: الأقواس، النفي، الوصل، الفصل، الشرط، ثنائي الشرط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q012",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "أولوية العمليات",
+   "question": "أي عملية تأتي **آخر** في ترتيب الأولوية؟",
+   "options": [
+    "النفي ⁦¬⁩",
+    "ثنائي الشرط ⁦↔⁩",
+    "الوصل ⁦∧⁩",
+    "الفصل ⁦∨⁩"
+   ],
+   "correct": 1,
+   "explanation": "ثنائي الشرط أقل العمليات أولوية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q013",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = F⁩ فإن ⁦(p ∧ q) ∨ ¬p⁩:",
+   "options": [
+    "⁦T⁩",
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 0,
+   "explanation": "⁦F ∧ F = F⁩، و ⁦¬p = T⁩، و ⁦F ∨ T = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q014",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل",
+   "question": "«أو» في المنطق الرياضي ⁦(∨)⁩:",
+   "options": [
+    "مانعة: لا تقبل صواب الاتنين",
+    "صائبة فقط إذا كانتا خاطئتين",
+    "شاملة: صائبة حتى لو القضيتان صائبتين",
+    "تعني نفس الوصل"
+   ],
+   "correct": 2,
+   "explanation": "⁦∨⁩ شاملة، أما المانعة فهي ⁦⊕⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q015",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ و ⁦r = T⁩ فإن ⁦(p ∧ q) ∨ r⁩:",
+   "options": [
+    "⁦T⁩",
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 0,
+   "explanation": "⁦T ∧ F = F⁩، ثم ⁦F ∨ T = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "العبارة ⁦p → q⁩ تكون خاطئة:",
+   "options": [
+    "عندما ⁦p⁩ خاطئة و ⁦q⁩ صائبة",
+    "عندما القضيتان خاطئتان",
+    "فقط عندما ⁦p⁩ صائبة و ⁦q⁩ خاطئة",
+    "عندما القضيتان صائبتان"
+   ],
+   "correct": 2,
+   "explanation": "الشرط خاطئ في حالة واحدة فقط: ⁦T → F⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "في العبارة ⁦p → q⁩، القضية ⁦p⁩ تسمى:",
+   "options": [
+    "التالي (النتيجة)",
+    "المقدّم (الفرض)",
+    "النفي",
+    "المسوّر"
+   ],
+   "correct": 1,
+   "explanation": "⁦p⁩ المقدّم أو الفرض، و ⁦q⁩ التالي أو النتيجة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "إذا كانت ⁦p → q⁩ خاطئة، فإن قيم ⁦p⁩ و ⁦q⁩ على الترتيب:",
+   "options": [
+    "⁦F, T⁩",
+    "⁦T, F⁩",
+    "⁦F, F⁩",
+    "⁦T, T⁩"
+   ],
+   "correct": 1,
+   "explanation": "الحالة الوحيدة لخطأ الشرط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "إذا كانت ⁦p⁩ خاطئة، فإن ⁦p → q⁩:",
+   "options": [
+    "خاطئة مهما كانت ⁦q⁩",
+    "تعتمد على ⁦q⁩",
+    "غير معرّفة",
+    "صائبة مهما كانت ⁦q⁩"
+   ],
+   "correct": 3,
+   "explanation": "الشرط بمقدّم خاطئ صائب دائماً.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "المعاكس الإيجابي للعبارة ⁦p → q⁩ هو:",
+   "options": [
+    "⁦q → p⁩",
+    "⁦¬q → ¬p⁩",
+    "⁦¬p → ¬q⁩",
+    "⁦p → ¬q⁩"
+   ],
+   "correct": 1,
+   "explanation": "المعاكس الإيجابي يكافئ العبارة الأصلية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "العكس (Converse) للعبارة ⁦p → q⁩ هو:",
+   "options": [
+    "⁦¬q → ¬p⁩",
+    "⁦¬p → ¬q⁩",
+    "⁦¬p → q⁩",
+    "⁦q → p⁩"
+   ],
+   "correct": 3,
+   "explanation": "العكس يبدّل المقدّم والتالي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "المعكوس (Inverse) للعبارة ⁦p → q⁩ هو:",
+   "options": [
+    "⁦q → p⁩",
+    "⁦¬q → ¬p⁩",
+    "⁦¬p → ¬q⁩",
+    "⁦p ∧ ¬q⁩"
+   ],
+   "correct": 2,
+   "explanation": "المعكوس ينفي الطرفين بدون تبديل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "أي من التالي **يكافئ** ⁦p → q⁩ منطقياً؟",
+   "options": [
+    "⁦q → p⁩",
+    "⁦¬p → ¬q⁩",
+    "⁦¬q → ¬p⁩",
+    "⁦p ∧ ¬q⁩"
+   ],
+   "correct": 2,
+   "explanation": "فقط المعاكس الإيجابي يكافئ الشرط الأصلي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "المعاكس الإيجابي لـ«إذا كان المثلث متساوي الأضلاع فإن زواياه متساوية»:",
+   "options": [
+    "إذا لم تكن زوايا المثلث متساوية فإنه ليس متساوي الأضلاع",
+    "إذا كانت زوايا المثلث متساوية فإنه متساوي الأضلاع",
+    "إذا لم يكن المثلث متساوي الأضلاع فإن زواياه ليست متساوية",
+    "المثلث متساوي الأضلاع وزواياه غير متساوية"
+   ],
+   "correct": 0,
+   "explanation": "المعاكس الإيجابي: ⁦¬q → ¬p⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "ثنائي الشرط",
+   "question": "العبارة ⁦p ↔ q⁩ تكون صائبة:",
+   "options": [
+    "عندما تكون ⁦p⁩ صائبة فقط",
+    "عندما يكون للقضيتين نفس قيمة الصواب",
+    "عندما تختلف قيمتاهما",
+    "دائماً"
+   ],
+   "correct": 1,
+   "explanation": "⁦TT⁩ و ⁦FF⁩ ⇐ صائبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "ثنائي الشرط",
+   "question": "العبارة ⁦p ↔ q⁩ تكافئ:",
+   "options": [
+    "⁦(p → q) ∨ (q → p)⁩",
+    "⁦p ∧ q⁩",
+    "⁦¬p ∨ q⁩",
+    "⁦(p → q) ∧ (q → p)⁩"
+   ],
+   "correct": 3,
+   "explanation": "ثنائي الشرط = شرط في الاتجاهين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "تحصيل الحاصل",
+   "question": "أي من العبارات التالية تحصيل حاصل (صائبة دائماً)؟",
+   "options": [
+    "⁦p ∧ ¬p⁩",
+    "⁦p ∨ ¬p⁩",
+    "⁦p ∧ q⁩",
+    "⁦p → ¬p⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦p ∨ ¬p⁩ صائبة في كل الحالات.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "التناقض",
+   "question": "العبارة ⁦p ∧ ¬p⁩:",
+   "options": [
+    "تحصيل حاصل",
+    "دالة مفتوحة",
+    "عبارة احتمالية",
+    "تناقض (خاطئة دائماً)"
+   ],
+   "correct": 3,
+   "explanation": "لا يمكن أن تكون ⁦p⁩ ونفيها صائبتين معاً.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "دي مورغان",
+   "question": "حسب قانون دي مورغان، ⁦¬(p ∧ q)⁩ تكافئ:",
+   "options": [
+    "⁦¬p ∧ ¬q⁩",
+    "⁦p ∨ q⁩",
+    "⁦¬p ∨ ¬q⁩",
+    "⁦¬p ∧ q⁩"
+   ],
+   "correct": 2,
+   "explanation": "نفي الوصل = فصل النفيين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q015",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "دي مورغان",
+   "question": "حسب قانون دي مورغان، ⁦¬(p ∨ q)⁩ تكافئ:",
+   "options": [
+    "⁦¬p ∨ ¬q⁩",
+    "⁦¬p ∧ ¬q⁩",
+    "⁦p ∧ q⁩",
+    "⁦¬p ∨ q⁩"
+   ],
+   "correct": 1,
+   "explanation": "نفي الفصل = وصل النفيين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q016",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "التوزيع",
+   "question": "العبارة ⁦p ∧ (q ∨ r)⁩ تكافئ:",
+   "options": [
+    "⁦(p ∧ q) ∨ (p ∧ r)⁩",
+    "⁦(p ∨ q) ∧ (p ∨ r)⁩",
+    "⁦(p ∧ q) ∨ r⁩",
+    "⁦p ∧ q ∧ r⁩"
+   ],
+   "correct": 0,
+   "explanation": "قانون التوزيع للوصل على الفصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q017",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "التكافؤ المنطقي",
+   "question": "تكون العبارتان ⁦A⁩ و ⁦B⁩ متكافئتين منطقياً إذا كانت:",
+   "options": [
+    "⁦A ↔ B⁩ تحصيل حاصل",
+    "⁦A ∧ B⁩ تحصيل حاصل",
+    "⁦A → B⁩ تناقض",
+    "⁦A ∨ B⁩ صائبة"
+   ],
+   "correct": 0,
+   "explanation": "التكافؤ يعني نفس جدول الصواب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q018",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ و ⁦r = F⁩، فإن ⁦(¬p ∨ q) → r⁩:",
+   "options": [
+    "⁦T⁩",
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 0,
+   "explanation": "⁦¬p ∨ q = F ∨ F = F⁩، و ⁦F → F = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q019",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ و ⁦r = F⁩، فإن ⁦(p ∧ ¬q) ∨ (p ↔ r)⁩:",
+   "options": [
+    "⁦F⁩",
+    "⁦T⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 1,
+   "explanation": "⁦p ∧ ¬q = T⁩، فالفصل صائب مهما كانت ⁦p ↔ r⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q020",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "تحصيل الحاصل",
+   "question": "العبارة ⁦(p ∧ q) → p⁩:",
+   "options": [
+    "تحصيل حاصل",
+    "تناقض",
+    "صائبة فقط عندما ⁦q⁩ صائبة",
+    "خاطئة عندما ⁦p⁩ صائبة"
+   ],
+   "correct": 0,
+   "explanation": "لو ⁦p ∧ q⁩ صائبة فـ⁦p⁩ صائبة حتماً، فما في حالة ⁦T → F⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q021",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "صيغة مكافئة",
+   "question": "العبارة ⁦p → q⁩ تكافئ:",
+   "options": [
+    "⁦p ∨ ¬q⁩",
+    "⁦¬p ∧ q⁩",
+    "⁦p ∧ ¬q⁩",
+    "⁦¬p ∨ q⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦p → q⁩ خاطئة فقط في ⁦T, F⁩ مثل ⁦¬p ∨ q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "الجملة المفتوحة",
+   "question": "الجملة المفتوحة تصبح قضية:",
+   "options": [
+    "بنفيها",
+    "بإضافة أداة ربط",
+    "لا تصبح قضية أبداً",
+    "بالتعويض بقيمة من المجال أو بإضافة مسوّر"
+   ],
+   "correct": 3,
+   "explanation": "التعويض أو التسوير يعطيها قيمة صواب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة الصواب ⁦T_p⁩ هي:",
+   "options": [
+    "كل عناصر المجال",
+    "العناصر اللي بتخلي الجملة خاطئة",
+    "عناصر المجال اللي بتخلي الجملة صائبة",
+    "المجموعة الخالية دائماً"
+   ],
+   "correct": 2,
+   "explanation": "⁦T_p = {x ∈ U : P(x)⁩ صائبة⁦}⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² − 4 = 0⁩ على مجموعة الأعداد الطبيعية ⁦N⁩:",
+   "options": [
+    "⁦{2, −2}⁩",
+    "⁦{−2}⁩",
+    "⁦{2}⁩",
+    "⁦∅⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦−2 ∉ N⁩، فتبقى ⁦2⁩ فقط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² − 4 = 0⁩ على مجموعة الأعداد الصحيحة ⁦Z⁩:",
+   "options": [
+    "⁦{2}⁩",
+    "⁦{4}⁩",
+    "⁦{2, −2}⁩",
+    "⁦∅⁩"
+   ],
+   "correct": 2,
+   "explanation": "الحلّان صحيحان.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² − 2 = 0⁩ على الأعداد النسبية ⁦Q⁩:",
+   "options": [
+    "⁦{√2, −√2}⁩",
+    "⁦{√2}⁩",
+    "⁦{2}⁩",
+    "⁦∅⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦√2⁩ عدد غير نسبي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² + 1 = 0⁩ على الأعداد الحقيقية ⁦R⁩:",
+   "options": [
+    "⁦{1, −1}⁩",
+    "⁦{−1}⁩",
+    "⁦∅⁩",
+    "⁦R⁩"
+   ],
+   "correct": 2,
+   "explanation": "مربع أي عدد حقيقي ⁦≥ 0⁩، فلا حل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦2x − 1 < 5⁩ على ⁦R⁩:",
+   "options": [
+    "⁦(3, ∞)⁩",
+    "⁦(−∞, 2)⁩",
+    "⁦{3}⁩",
+    "⁦(−∞, 3)⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦2x < 6 ⇒ x < 3⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّر الكلي",
+   "question": "العبارة ⁦∀x ∈ U, P(x)⁩ تكون صائبة إذا كانت:",
+   "options": [
+    "⁦T_p ≠ ∅⁩",
+    "⁦T_p = U⁩",
+    "⁦|T_p| = 1⁩",
+    "⁦T_p = ∅⁩"
+   ],
+   "correct": 1,
+   "explanation": "لازم كل عناصر المجال تحقق الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّر الجزئي",
+   "question": "العبارة ⁦∃x ∈ U, P(x)⁩ تكون خاطئة إذا كانت:",
+   "options": [
+    "⁦T_p = U⁩",
+    "⁦|T_p| = 1⁩",
+    "⁦T_p = ∅⁩",
+    "⁦T_p ≠ U⁩"
+   ],
+   "correct": 2,
+   "explanation": "ما في ولا عنصر يحقق الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q010",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "يوجد عنصر وحيد",
+   "question": "العبارة ⁦∃!x ∈ U, P(x)⁩ تكون صائبة إذا كانت:",
+   "options": [
+    "⁦T_p = U⁩",
+    "⁦T_p ≠ ∅⁩",
+    "⁦|T_p| = 1⁩",
+    "⁦|T_p| > 1⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦∃!⁩ تعني يوجد عنصر واحد بالضبط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q011",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّرات",
+   "question": "إذا كانت ⁦U = {1, 2, 3, 4}⁩ و ⁦P(x): x > 2⁩، فإن ⁦∀x ∈ U, P(x)⁩:",
+   "options": [
+    "خاطئة",
+    "صائبة",
+    "ليست قضية",
+    "صائبة لبعض القيم"
+   ],
+   "correct": 0,
+   "explanation": "⁦1⁩ و ⁦2⁩ لا يحققان، ومثال مضاد واحد يكفي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q012",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّرات",
+   "question": "إذا كانت ⁦U = {1, 2, 3, 4}⁩ و ⁦P(x): x > 2⁩، فإن ⁦∃!x ∈ U, P(x)⁩:",
+   "options": [
+    "صائبة لأن ⁦T_p ≠ ∅⁩",
+    "صائبة لأن ⁦3 > 2⁩",
+    "خاطئة لأن ⁦T_p⁩ فيها عنصران",
+    "ليست قضية"
+   ],
+   "correct": 2,
+   "explanation": "⁦T_p = {3, 4}⁩، يعني أكثر من عنصر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q013",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "نفي المسوّرات",
+   "question": "نفي العبارة ⁦∀x ∈ R, x² ≥ 0⁩ هو:",
+   "options": [
+    "⁦∃x ∈ R, x² < 0⁩",
+    "⁦∀x ∈ R, x² < 0⁩",
+    "⁦∃x ∈ R, x² ≥ 0⁩",
+    "⁦∀x ∈ R, x² ≤ 0⁩"
+   ],
+   "correct": 0,
+   "explanation": "نقلب ⁦∀⁩ إلى ⁦∃⁩ وننفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q014",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "نفي المسوّرات",
+   "question": "نفي العبارة ⁦∃x ∈ Z, 2x = 5⁩ هو:",
+   "options": [
+    "⁦∃x ∈ Z, 2x ≠ 5⁩",
+    "⁦∀x ∈ Z, 2x = 5⁩",
+    "⁦∃x ∈ Z, 2x > 5⁩",
+    "⁦∀x ∈ Z, 2x ≠ 5⁩"
+   ],
+   "correct": 3,
+   "explanation": "نقلب ⁦∃⁩ إلى ⁦∀⁩ وننفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q015",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "ترتيب المسوّرات",
+   "question": "على ⁦R⁩، العبارة ⁦∀x, ∃y: x + y = 0⁩:",
+   "options": [
+    "صائبة لأن ⁦y = −x⁩",
+    "خاطئة",
+    "ليست قضية",
+    "صائبة فقط لـ ⁦x = 0⁩"
+   ],
+   "correct": 0,
+   "explanation": "لكل ⁦x⁩ يوجد نظيره الجمعي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q016",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "ترتيب المسوّرات",
+   "question": "على ⁦R⁩، العبارة ⁦∃y, ∀x: x + y = 0⁩:",
+   "options": [
+    "صائبة لأن ⁦y = −x⁩",
+    "صائبة لـ ⁦y = 0⁩",
+    "خاطئة",
+    "ليست قضية"
+   ],
+   "correct": 2,
+   "explanation": "ما في عدد ⁦y⁩ واحد يصلح مع كل ⁦x⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q017",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "نفي المسوّرات",
+   "question": "نفي العبارة ⁦∀x, ∃y: x + y = 0⁩ هو:",
+   "options": [
+    "⁦∀x, ∃y: x + y ≠ 0⁩",
+    "⁦∃x, ∃y: x + y ≠ 0⁩",
+    "⁦∀x, ∀y: x + y = 0⁩",
+    "⁦∃x, ∀y: x + y ≠ 0⁩"
+   ],
+   "correct": 3,
+   "explanation": "نقلب كل مسوّر وننفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q018",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² − 9 = 0⁩ على ⁦N⁩:",
+   "options": [
+    "⁦{3, −3}⁩",
+    "⁦{3}⁩",
+    "⁦{9}⁩",
+    "⁦∅⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦−3 ∉ N⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "التقاطع ⁦A ∩ B⁩ يُعرّف منطقياً بـ:",
+   "options": [
+    "⁦{x : x ∈ A ∨ x ∈ B}⁩",
+    "⁦{x : x ∈ A ∧ x ∈ B}⁩",
+    "⁦{x : x ∈ A ∧ x ∉ B}⁩",
+    "⁦{x : x ∉ A}⁩"
+   ],
+   "correct": 1,
+   "explanation": "التقاطع يقابل الوصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "الاتحاد ⁦A ∪ B⁩ يقابل أداة الربط:",
+   "options": [
+    "الوصل ⁦∧⁩",
+    "الفصل ⁦∨⁩",
+    "النفي ⁦¬⁩",
+    "الشرط ⁦→⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦x ∈ A ∨ x ∈ B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "المكمّلة ⁦A^c⁩ تقابل أداة الربط:",
+   "options": [
+    "النفي ⁦¬⁩",
+    "الوصل ⁦∧⁩",
+    "الفصل ⁦∨⁩",
+    "ثنائي الشرط ⁦↔⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦A^c = {x ∈ U : ¬(x ∈ A)}⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "الاحتواء",
+   "question": "العلاقة ⁦A ⊆ B⁩ تُعرّف منطقياً بـ:",
+   "options": [
+    "⁦∀x (x ∈ B → x ∈ A)⁩",
+    "⁦∀x (x ∈ A → x ∈ B)⁩",
+    "⁦∃x (x ∈ A ∧ x ∈ B)⁩",
+    "⁦∀x (x ∈ A ∧ x ∈ B)⁩"
+   ],
+   "correct": 1,
+   "explanation": "الاحتواء يقابل الشرط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "التساوي",
+   "question": "تساوي مجموعتين ⁦A = B⁩ يقابل:",
+   "options": [
+    "الفصل: ⁦A ⊆ B ∨ B ⊆ A⁩",
+    "النفي",
+    "الوصل ⁦A ∩ B⁩",
+    "ثنائي الشرط: ⁦A ⊆ B ∧ B ⊆ A⁩"
+   ],
+   "correct": 3,
+   "explanation": "كل مجموعة محتواة في الأخرى.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "الفرق",
+   "question": "الفرق ⁦A \\ B⁩ يساوي:",
+   "options": [
+    "⁦A ∪ B^c⁩",
+    "⁦A^c ∩ B⁩",
+    "⁦A ∩ B^c⁩",
+    "⁦A^c ∪ B⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦x ∈ A ∧ x ∉ B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q007",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "إثبات الاحتواء",
+   "question": "في إثبات ⁦A ∩ B ⊆ A⁩ نستخدم قانون:",
+   "options": [
+    "دي مورغان",
+    "التبسيط ⁦(p ∧ q) → p⁩",
+    "التوزيع",
+    "نفي التالي"
+   ],
+   "correct": 1,
+   "explanation": "⁦x ∈ A ∧ x ∈ B ⇒ x ∈ A⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q008",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "دي مورغان للمجموعات",
+   "question": "⁦(A ∪ B)^c⁩ تساوي:",
+   "options": [
+    "⁦A^c ∪ B^c⁩",
+    "⁦A ∩ B⁩",
+    "⁦A^c ∩ B⁩",
+    "⁦A^c ∩ B^c⁩"
+   ],
+   "correct": 3,
+   "explanation": "من ⁦¬(p ∨ q) ≡ ¬p ∧ ¬q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q009",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "دي مورغان للمجموعات",
+   "question": "⁦(A ∩ B)^c⁩ تساوي:",
+   "options": [
+    "⁦A^c ∪ B^c⁩",
+    "⁦A^c ∩ B^c⁩",
+    "⁦A ∪ B⁩",
+    "⁦A ∩ B^c⁩"
+   ],
+   "correct": 0,
+   "explanation": "من ⁦¬(p ∧ q) ≡ ¬p ∨ ¬q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q010",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "إثبات التساوي",
+   "question": "⁦A ∪ (B \\ A)⁩ تساوي:",
+   "options": [
+    "⁦B⁩",
+    "⁦A ∩ B⁩",
+    "⁦A ∪ B⁩",
+    "⁦A⁩"
+   ],
+   "correct": 2,
+   "explanation": "بالتوزيع ثم ⁦x ∈ A ∨ x ∉ A ≡ T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q011",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "إثبات التساوي",
+   "question": "⁦A ∩ (A ∪ B)^c⁩ تساوي:",
+   "options": [
+    "⁦A⁩",
+    "⁦B^c⁩",
+    "⁦∅⁩",
+    "⁦A ∩ B⁩"
+   ],
+   "correct": 2,
+   "explanation": "نصل لـ ⁦x ∈ A ∧ x ∉ A⁩ وهو تناقض.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q012",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "قوانين مستخدمة",
+   "question": "في إثبات ⁦A ∪ (B \\ A) = A ∪ B⁩، العبارة ⁦x ∈ A ∨ x ∉ A⁩:",
+   "options": [
+    "تناقض ⁦F⁩",
+    "جملة مفتوحة",
+    "تحصيل حاصل ⁦T⁩",
+    "تساوي ⁦x ∈ B⁩"
+   ],
+   "correct": 2,
+   "explanation": "صورة ⁦p ∨ ¬p⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q013",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "قوانين مستخدمة",
+   "question": "العبارة ⁦p ∧ T⁩ تكافئ:",
+   "options": [
+    "⁦T⁩",
+    "⁦p⁩",
+    "⁦F⁩",
+    "⁦¬p⁩"
+   ],
+   "correct": 1,
+   "explanation": "الوصل مع الصائب دائماً لا يغيّر القيمة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q014",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "قوانين مستخدمة",
+   "question": "العبارة ⁦p ∧ F⁩ تكافئ:",
+   "options": [
+    "⁦F⁩",
+    "⁦p⁩",
+    "⁦T⁩",
+    "⁦¬p⁩"
+   ],
+   "correct": 0,
+   "explanation": "الوصل مع الخاطئ دائماً خاطئ.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q015",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "⁦x ∉ A⁩ تعني منطقياً:",
+   "options": [
+    "⁦x ∈ A^c ∧ x ∈ A⁩",
+    "⁦x ∈ A⁩",
+    "⁦¬(x ∈ A)⁩",
+    "⁦x ∈ A ∨ x ∈ B⁩"
+   ],
+   "correct": 2,
+   "explanation": "عدم الانتماء = نفي الانتماء.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "الضرب الديكارتي",
+   "question": "الضرب الديكارتي ⁦A × B⁩ هو:",
+   "options": [
+    "⁦{(a, b) : a ∈ A ∧ b ∈ B}⁩",
+    "⁦{(a, b) : a ∈ A ∨ b ∈ B}⁩",
+    "⁦A ∪ B⁩",
+    "⁦A ∩ B⁩"
+   ],
+   "correct": 0,
+   "explanation": "كل الأزواج المرتبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "الضرب الديكارتي",
+   "question": "إذا كانت ⁦|A| = 3⁩ و ⁦|B| = 2⁩ فإن عدد عناصر ⁦A × B⁩:",
+   "options": [
+    "5",
+    "9",
+    "6",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "⁦|A| × |B| = 6⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "العلاقة",
+   "question": "العلاقة ⁦R⁩ من ⁦A⁩ إلى ⁦B⁩ هي:",
+   "options": [
+    "دالة من ⁦A⁩ إلى ⁦B⁩",
+    "⁦A ∪ B⁩",
+    "عنصر من ⁦A⁩",
+    "مجموعة جزئية من ⁦A × B⁩"
+   ],
+   "correct": 3,
+   "explanation": "أي مجموعة أزواج من ⁦A × B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "الانعكاسية",
+   "question": "العلاقة ⁦R⁩ على ⁦A⁩ انعكاسية إذا:",
+   "options": [
+    "⁦∀a ∈ A: (a, a) ∈ R⁩",
+    "⁦(a, b) ∈ R ⇒ (b, a) ∈ R⁩",
+    "⁦(a, b), (b, c) ∈ R ⇒ (a, c) ∈ R⁩",
+    "⁦R = ∅⁩"
+   ],
+   "correct": 0,
+   "explanation": "كل عنصر مرتبط بنفسه.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q005",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "التماثلية",
+   "question": "العلاقة تكون تماثلية إذا:",
+   "options": [
+    "⁦∀a: (a, a) ∈ R⁩",
+    "⁦(a, b), (b, c) ∈ R ⇒ (a, c) ∈ R⁩",
+    "⁦(a, b) ∈ R ⇒ a = b⁩",
+    "⁦(a, b) ∈ R ⇒ (b, a) ∈ R⁩"
+   ],
+   "correct": 3,
+   "explanation": "تعريف التماثل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q006",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "التعدي",
+   "question": "العلاقة تكون متعدية إذا:",
+   "options": [
+    "⁦(a, b) ∈ R ⇒ (b, a) ∈ R⁩",
+    "⁦∀a: (a, a) ∈ R⁩",
+    "⁦(a, b) ∈ R ⇒ (a, a) ∈ R⁩",
+    "⁦(a, b) ∈ R ∧ (b, c) ∈ R ⇒ (a, c) ∈ R⁩"
+   ],
+   "correct": 3,
+   "explanation": "تعريف التعدي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q007",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "علاقة التكافؤ",
+   "question": "العلاقة الانعكاسية والتماثلية والمتعدية تسمى:",
+   "options": [
+    "علاقة ترتيب",
+    "علاقة تكافؤ",
+    "دالة",
+    "علاقة خالية"
+   ],
+   "correct": 1,
+   "explanation": "الشروط التلاتة = تكافؤ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q008",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "التماثلية",
+   "question": "العلاقة ⁦R⁩ **ليست** تماثلية إذا:",
+   "options": [
+    "كل ⁦(a, b) ∈ R⁩ معها ⁦(b, a)⁩",
+    "⁦(a, a) ∉ R⁩",
+    "⁦R⁩ متعدية",
+    "وُجد ⁦(a, b) ∈ R⁩ و ⁦(b, a) ∉ R⁩"
+   ],
+   "correct": 3,
+   "explanation": "مثال مضاد واحد يكفي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q009",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "تحديد الخصائص",
+   "question": "⁦A = {1, 2, 3, 4}⁩ و ⁦R = {(1,1), (2,2), (3,3), (1,2), (2,1)}⁩. العلاقة ⁦R⁩:",
+   "options": [
+    "تماثلية ومتعدية لكنها ليست انعكاسية",
+    "علاقة تكافؤ",
+    "انعكاسية فقط",
+    "ليست تماثلية"
+   ],
+   "correct": 0,
+   "explanation": "⁦(4, 4) ∉ R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q010",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "تحديد الخصائص",
+   "question": "⁦A = {1, 2, 3}⁩ و ⁦R = {(1,1), (2,2), (3,3), (1,2), (2,1)}⁩. العلاقة ⁦R⁩:",
+   "options": [
+    "ليست انعكاسية",
+    "علاقة تكافؤ",
+    "ليست تماثلية",
+    "ليست متعدية"
+   ],
+   "correct": 1,
+   "explanation": "الشروط التلاتة متحققة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q011",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "أي صفين تكافؤ ⁦[a]⁩ و ⁦[b]⁩:",
+   "options": [
+    "متقاطعان دائماً في عنصر واحد",
+    "متساويان دائماً",
+    "إما متطابقان أو منفصلان",
+    "أحدهما خالٍ"
+   ],
+   "correct": 2,
+   "explanation": "⁦[a] = [b]⁩ أو ⁦[a] ∩ [b] = ∅⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q012",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "العلاقة ⁦aRb ⟺ 4 | (a − b)⁩ على ⁦Z⁩ تقسم ⁦Z⁩ إلى:",
+   "options": [
+    "4 صفوف تكافؤ",
+    "صفين",
+    "3 صفوف",
+    "عدد لا نهائي من الصفوف"
+   ],
+   "correct": 0,
+   "explanation": "البواقي ⁦0, 1, 2, 3⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q013",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "في العلاقة ⁦aRb ⟺ 4 | (a − b)⁩، الصف ⁦[5]⁩ يساوي:",
+   "options": [
+    "⁦[5]⁩ صف جديد",
+    "⁦[0]⁩",
+    "⁦[4]⁩",
+    "⁦[1]⁩"
+   ],
+   "correct": 3,
+   "explanation": "باقي قسمة 5 على 4 هو 1.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q014",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "تركيب العلاقات",
+   "question": "⁦R = {(1,2), (2,3)}⁩ و ⁦S = {(2,1), (3,4)}⁩. العلاقة ⁦S ∘ R⁩:",
+   "options": [
+    "⁦{(2,2), (3,3)}⁩",
+    "⁦{(1,3), (2,4)}⁩",
+    "⁦{(1,1), (2,4)}⁩",
+    "⁦{(1,4)}⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦(1,2)⁩ ثم ⁦(2,1)⁩ ⇐ ⁦(1,1)⁩، و ⁦(2,3)⁩ ثم ⁦(3,4)⁩ ⇐ ⁦(2,4)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q015",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "عدّ العلاقات",
+   "question": "عدد العلاقات الثنائية على مجموعة من 3 عناصر:",
+   "options": [
+    "9",
+    "64",
+    "512",
+    "27"
+   ],
+   "correct": 2,
+   "explanation": "⁦2³² = 2⁹ = 512⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q016",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "عدّ العلاقات",
+   "question": "عدد علاقات التكافؤ المختلفة على مجموعة من 3 عناصر:",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "5"
+   ],
+   "correct": 3,
+   "explanation": "يساوي عدد التجزئات المختلفة للمجموعة، وهو 5.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q017",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "⁦A = {1, 2, 3, 4, 5}⁩ والتجزئة ⁦{1, 3}, {2, 4, 5}⁩. عدد أزواج علاقة التكافؤ الناتجة:",
+   "options": [
+    "13",
+    "5",
+    "25",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "⁦2² + 3² = 4 + 9 = 13⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q018",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "علاقة التكافؤ",
+   "question": "العلاقة ⁦aRb ⟺ f(a) = f(b)⁩ على ⁦A⁩ لدالة ⁦f⁩:",
+   "options": [
+    "علاقة ترتيب",
+    "ليست انعكاسية",
+    "ليست متعدية",
+    "علاقة تكافؤ"
+   ],
+   "correct": 3,
+   "explanation": "المساواة انعكاسية وتماثلية ومتعدية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q001",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة",
+   "question": "العلاقة ⁦f: A → B⁩ تكون دالة إذا:",
+   "options": [
+    "كل عنصر في ⁦B⁩ مرتبط بعنصر في ⁦A⁩",
+    "بعض عناصر ⁦A⁩ مرتبطة",
+    "كل عنصر في ⁦A⁩ مرتبط بعنصر وحيد في ⁦B⁩",
+    "كل عنصر في ⁦A⁩ مرتبط بعنصرين"
+   ],
+   "correct": 2,
+   "explanation": "⁦∀a ∈ A, ∃! b ∈ B: f(a) = b⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q002",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "المجال والمدى",
+   "question": "في الدالة ⁦f: A → B⁩، المجموعة ⁦A⁩ تسمى:",
+   "options": [
+    "المجال (Domain)",
+    "المجال المقابل (Codomain)",
+    "المدى (Range)",
+    "الصورة"
+   ],
+   "correct": 0,
+   "explanation": "⁦A⁩ المجال و ⁦B⁩ المجال المقابل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q003",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "المجال والمدى",
+   "question": "مدى الدالة (Range) هو:",
+   "options": [
+    "المجموعة ⁦A⁩",
+    "المجموعة ⁦B⁩ دائماً",
+    "مجموعة الصور الفعلية ⁦f(A)⁩",
+    "المجموعة الخالية"
+   ],
+   "correct": 2,
+   "explanation": "⁦f(A) = {f(a) : a ∈ A} ⊆ B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q004",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة المتباينة",
+   "question": "الدالة ⁦f⁩ متباينة (One-to-one) إذا:",
+   "options": [
+    "⁦∀y ∈ B, ∃x: f(x) = y⁩",
+    "⁦f(x₁) = f(x₂) ⇒ x₁ = x₂⁩",
+    "⁦f(x) = x⁩",
+    "⁦x₁ = x₂ ⇒ f(x₁) ≠ f(x₂)⁩"
+   ],
+   "correct": 1,
+   "explanation": "عنصران مختلفان صورتاهما مختلفتان.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q005",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة الشاملة",
+   "question": "الدالة ⁦f: A → B⁩ شاملة (Onto) إذا:",
+   "options": [
+    "⁦f(x₁) = f(x₂) ⇒ x₁ = x₂⁩",
+    "⁦∀y ∈ B, ∃x ∈ A: f(x) = y⁩",
+    "المدى أصغر من ⁦B⁩",
+    "⁦A = B⁩"
+   ],
+   "correct": 1,
+   "explanation": "المدى = المجال المقابل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q006",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "التقابل",
+   "question": "الدالة التقابل (Bijective) هي:",
+   "options": [
+    "متباينة فقط",
+    "متباينة وشاملة معاً",
+    "شاملة فقط",
+    "لا متباينة ولا شاملة"
+   ],
+   "correct": 1,
+   "explanation": "التقابل ليه دالة عكسية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q007",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "التقابل",
+   "question": "الدالة ⁦f: R → R⁩، ⁦f(x) = 2x + 3⁩:",
+   "options": [
+    "متباينة فقط",
+    "شاملة فقط",
+    "تقابل",
+    "لا متباينة ولا شاملة"
+   ],
+   "correct": 2,
+   "explanation": "⁦2x₁ + 3 = 2x₂ + 3 ⇒ x₁ = x₂⁩، و ⁦x = (y − 3)/2⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q008",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "التقابل",
+   "question": "الدالة ⁦f: R → R⁩، ⁦f(x) = 3x − 5⁩:",
+   "options": [
+    "ليست متباينة",
+    "ليست شاملة",
+    "تقابل",
+    "ليست دالة"
+   ],
+   "correct": 2,
+   "explanation": "دالة خطية ميلها غير صفري.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q009",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة المتباينة",
+   "question": "الدالة ⁦f: R → R⁩، ⁦f(x) = x²⁩:",
+   "options": [
+    "تقابل",
+    "متباينة فقط",
+    "لا متباينة ولا شاملة",
+    "شاملة فقط"
+   ],
+   "correct": 2,
+   "explanation": "⁦f(2) = f(−2)⁩، وما في ⁦x⁩ يعطي ⁦−1⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q010",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة المتباينة",
+   "question": "الدالة ⁦g: Z → Z⁩، ⁦g(n) = n² + 1⁩:",
+   "options": [
+    "لا متباينة ولا شاملة",
+    "تقابل",
+    "متباينة فقط",
+    "شاملة فقط"
+   ],
+   "correct": 0,
+   "explanation": "⁦g(1) = g(−1) = 2⁩، وما في ⁦n⁩ يعطي ⁦0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q011",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة العكسية",
+   "question": "الدالة ⁦f: A → B⁩ ليها دالة عكسية ⁦f^(−1): B → A⁩:",
+   "options": [
+    "دائماً",
+    "فقط إذا كانت تقابلاً",
+    "إذا كانت شاملة فقط",
+    "إذا كانت متباينة فقط"
+   ],
+   "correct": 1,
+   "explanation": "لازم متباينة وشاملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q012",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة العكسية",
+   "question": "الدالة العكسية لـ ⁦f(x) = 2x + 3⁩ هي:",
+   "options": [
+    "⁦f^(−1)(y) = 2y − 3⁩",
+    "⁦f^(−1)(y) = (y − 3)/2⁩",
+    "⁦f^(−1)(y) = (y + 3)/2⁩",
+    "⁦f^(−1)(y) = y/2 + 3⁩"
+   ],
+   "correct": 1,
+   "explanation": "نحل ⁦y = 2x + 3⁩ بالنسبة لـ ⁦x⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q013",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تركيب الدوال",
+   "question": "إذا كانت ⁦f(x) = 2x + 1⁩ و ⁦g(x) = x² − 3⁩ فإن ⁦(g ∘ f)(x)⁩:",
+   "options": [
+    "⁦4x² + 4x − 2⁩",
+    "⁦2x² − 5⁩",
+    "⁦4x² − 2⁩",
+    "⁦2x² + 4x − 2⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦(2x + 1)² − 3 = 4x² + 4x + 1 − 3⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q014",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تركيب الدوال",
+   "question": "⁦(g ∘ f)(x)⁩ تعني:",
+   "options": [
+    "⁦g(f(x))⁩: طبّق ⁦f⁩ أولاً ثم ⁦g⁩",
+    "⁦f(g(x))⁩",
+    "⁦g(x) · f(x)⁩",
+    "⁦g(x) + f(x)⁩"
+   ],
+   "correct": 0,
+   "explanation": "التركيب يبدأ بالدالة اليمنى.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q015",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "دوال التجزئة",
+   "question": "في دوال التجزئة (Hash)، إذا كان ⁦h(k₁) = h(k₂)⁩ مع ⁦k₁ ≠ k₂⁩ يسمى ذلك:",
+   "options": [
+    "تشفير (Encryption)",
+    "تصادم (Collision)",
+    "تعدي (Transitivity)",
+    "انعكاس (Inversion)"
+   ],
+   "correct": 1,
+   "explanation": "مفتاحان مختلفان لنفس الموقع.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q001",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "قابلية القسمة",
+   "question": "⁦a | b⁩ تعني:",
+   "options": [
+    "يوجد ⁦k ∈ Z⁩ بحيث ⁦a = b · k⁩",
+    "يوجد ⁦k ∈ Z⁩ بحيث ⁦b = a · k⁩",
+    "⁦a > b⁩",
+    "⁦a + b⁩ زوجي"
+   ],
+   "correct": 1,
+   "explanation": "⁦a⁩ يقسم ⁦b⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q002",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "قابلية القسمة",
+   "question": "أي العبارات التالية صائبة؟",
+   "options": [
+    "⁦12 | 3⁩",
+    "⁦5 | 12⁩",
+    "⁦3 | 12⁩",
+    "⁦0 | 4⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦12 = 3 × 4⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q003",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خصائص القسمة",
+   "question": "خاصية التعدي في قابلية القسمة:",
+   "options": [
+    "⁦a | b ⇒ b | a⁩",
+    "⁦a | b ⇒ a = b⁩",
+    "⁦a | b ∧ a | c ⇒ b | c⁩",
+    "⁦a | b ∧ b | c ⇒ a | c⁩"
+   ],
+   "correct": 3,
+   "explanation": "القسمة بتنتقل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q004",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خصائص القسمة",
+   "question": "إذا ⁦a | b⁩ و ⁦a | c⁩ فإن:",
+   "options": [
+    "⁦b | c⁩",
+    "⁦a | (bx + cy)⁩ لأي ⁦x, y ∈ Z⁩",
+    "⁦a | bc⁩ فقط",
+    "⁦b = c⁩"
+   ],
+   "correct": 1,
+   "explanation": "خاصية التركيب الخطي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q005",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خصائص القسمة",
+   "question": "إذا ⁦a | b⁩ فإن لأي عدد صحيح ⁦c⁩:",
+   "options": [
+    "⁦a | bc⁩",
+    "⁦b | a⁩",
+    "⁦a | (b + 1)⁩",
+    "⁦c | a⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦bc = a(kc)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q006",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "البرهان المباشر",
+   "question": "في إثبات «إذا ⁦a | b⁩ و ⁦a | (b + c)⁩ فإن ⁦a | c⁩» نكتب:",
+   "options": [
+    "⁦c = a(k₁ + k₂)⁩",
+    "⁦c = a(k₂ − k₁)⁩",
+    "⁦c = k₁ k₂⁩",
+    "⁦c = a / k⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦b = a k₁⁩ و ⁦b + c = a k₂⁩ ثم نطرح.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q007",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "البرهان بالتناقض",
+   "question": "فكرة البرهان بالتناقض:",
+   "options": [
+    "نفرض المطلوب ونثبته",
+    "نفرض نفي المطلوب ونصل لتناقض",
+    "نجرب أمثلة كثيرة",
+    "نثبت العكس"
+   ],
+   "correct": 1,
+   "explanation": "الوصول لـ ⁦p ∧ ¬p⁩ يثبت المطلوب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q008",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خاصية أرخميدس",
+   "question": "الصيغة الأساسية لخاصية أرخميدس:",
+   "options": [
+    "⁦∀x ∈ R, ∃n ∈ N: n > x⁩",
+    "⁦∃x ∈ R, ∀n ∈ N: n ≤ x⁩",
+    "⁦∀n ∈ N, ∃x ∈ R: x > n⁩",
+    "⁦∀x ∈ R: x > 0⁩"
+   ],
+   "correct": 0,
+   "explanation": "ما في عدد حقيقي أكبر من كل الأعداد الطبيعية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q009",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خاصية أرخميدس",
+   "question": "الصيغة العامة لخاصية أرخميدس:",
+   "options": [
+    "⁦∀x, y ∈ R⁺: x > y⁩",
+    "⁦∃n ∈ N, ∀x: n · x > x⁩",
+    "⁦∀x, y ∈ R⁺, ∃n ∈ N: n · x > y⁩",
+    "⁦∀x ∈ R: x · y > n⁩"
+   ],
+   "correct": 2,
+   "explanation": "مضاعفات أي عدد موجب بتتجاوز أي عدد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q010",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "برهان أرخميدس",
+   "question": "الخطوة الأولى في برهان خاصية أرخميدس بالتناقض:",
+   "options": [
+    "نفرض ⁦∃x ∈ R, ∀n ∈ N: n ≤ x⁩",
+    "نفرض ⁦∀x ∈ R, ∃n: n > x⁩",
+    "نفرض ⁦N = ∅⁩",
+    "نفرض ⁦x = 0⁩"
+   ],
+   "correct": 0,
+   "explanation": "نفي العبارة المطلوبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q011",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "برهان أرخميدس",
+   "question": "في برهان أرخميدس نستخدم مسلّمة:",
+   "options": [
+    "التوزيع",
+    "دي مورغان",
+    "التمام (وجود الحد الأعلى الأصغر)",
+    "التعدي"
+   ],
+   "correct": 2,
+   "explanation": "⁦N⁩ محدودة من أعلى ⇐ ليها ⁦sup(N)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q012",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "نتائج أرخميدس",
+   "question": "من نتائج خاصية أرخميدس:",
+   "options": [
+    "⁦∀ε > 0, ∃n ∈ N: 1/n < ε⁩",
+    "⁦∀n ∈ N: 1/n > 1⁩",
+    "⁦∃ε > 0, ∀n: 1/n > ε⁩",
+    "⁦1/n = 0⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦1/n⁩ بتقترب من الصفر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q013",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "نتائج أرخميدس",
+   "question": "خاصية دالة الصحيح (الجزء الصحيح):",
+   "options": [
+    "⁦∀x ∈ R, ∃k ∈ Z: k > x + 1⁩",
+    "⁦∀x ∈ R, ∃!k ∈ Z: k ≤ x < k + 1⁩",
+    "⁦∃x ∈ R, ∀k ∈ Z: k = x⁩",
+    "⁦∀k ∈ Z: k < k + 1⁩ فقط"
+   ],
+   "correct": 1,
+   "explanation": "كل عدد حقيقي بين عددين صحيحين متتاليين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q014",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "نتائج أرخميدس",
+   "question": "كثافة الأعداد النسبية تعني:",
+   "options": [
+    "كل عدد حقيقي نسبي",
+    "الأعداد النسبية منتهية",
+    "لا يوجد عدد نسبي بين 0 و 1",
+    "بين أي عددين حقيقيين مختلفين يوجد عدد نسبي"
+   ],
+   "correct": 3,
+   "explanation": "⁦x < y ⇒ ∃q ∈ Q: x < q < y⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q015",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "طرق البرهان",
+   "question": "لإثبات عبارة صحيحة لكل الأعداد الطبيعية نستخدم غالباً:",
+   "options": [
+    "المثال المضاد",
+    "جدول الصواب فقط",
+    "تركيب الدوال",
+    "الاستقراء الرياضي"
+   ],
+   "correct": 3,
+   "explanation": "الاستقراء مناسب لعبارات الأعداد الطبيعية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "أي الجمل التالية **ليست** قضية؟",
+   "options": [
+    "القاهرة عاصمة مصر",
+    "أغلق النافذة",
+    "⁦3 × 4 = 12⁩",
+    "العدد 9 عدد أولي"
+   ],
+   "correct": 1,
+   "explanation": "الأمر ليس جملة خبرية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "الجملة «العدد 9 عدد أولي»:",
+   "options": [
+    "قضية صائبة",
+    "قضية خاطئة",
+    "ليست قضية",
+    "جملة مفتوحة"
+   ],
+   "correct": 1,
+   "explanation": "9 = 3 × 3 فليس أولياً، والجملة خبرية فهي قضية خاطئة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "الجملة المفتوحة",
+   "question": "لماذا الجملة ⁦x > 3⁩ ليست قضية؟",
+   "options": [
+    "لأنها خاطئة",
+    "لأنها أمر",
+    "لأنها صائبة دائماً",
+    "لأن صوابها يعتمد على قيمة ⁦x⁩"
+   ],
+   "correct": 3,
+   "explanation": "الجملة المفتوحة لا قيمة صواب لها قبل التعويض.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "النفي",
+   "question": "إذا كانت ⁦p⁩: «7 عدد أولي»، فإن ⁦¬p⁩ قيمتها:",
+   "options": [
+    "⁦F⁩",
+    "⁦T⁩",
+    "غير معروفة",
+    "⁦T⁩ و ⁦F⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦p⁩ صائبة، فنفيها خاطئ.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "رموز النفي",
+   "question": "الرمز ⁦p̄⁩ يعني:",
+   "options": [
+    "⁦p⁩ و ⁦q⁩",
+    "⁦p⁩ أو ⁦q⁩",
+    "⁦p⁩ صائبة",
+    "نفي ⁦p⁩"
+   ],
+   "correct": 3,
+   "explanation": "من رموز النفي: ⁦¬p⁩، ⁦~p⁩، ⁦p'⁩، ⁦p̄⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "أي من التالي جملة **استفهامية** وبالتالي ليست قضية؟",
+   "options": [
+    "الخرطوم عاصمة السودان",
+    "ما عاصمة السودان؟",
+    "النيل أطول نهر في إفريقيا",
+    "⁦10 > 3⁩"
+   ],
+   "correct": 1,
+   "explanation": "السؤال لا يحمل قيمة صواب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "النفي",
+   "question": "عدد صفوف جدول صواب النفي ⁦¬p⁩:",
+   "options": [
+    "1",
+    "4",
+    "8",
+    "2"
+   ],
+   "correct": 3,
+   "explanation": "قضية واحدة ⇐ ⁦2¹ = 2⁩ صفوف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "قيم الصواب",
+   "question": "في المنطق الرياضي، القيمة ⁦1⁩ تعني:",
+   "options": [
+    "خاطئة ⁦F⁩",
+    "صائبة ⁦T⁩",
+    "نفي",
+    "جملة مفتوحة"
+   ],
+   "correct": 1,
+   "explanation": "الصائبة 1، والخاطئة 0.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "نفي النفي",
+   "question": "إذا كانت ⁦p⁩ خاطئة، فما قيمة ⁦¬(¬p)⁩؟",
+   "options": [
+    "خاطئة",
+    "صائبة",
+    "غير معروفة",
+    "تحصيل حاصل"
+   ],
+   "correct": 0,
+   "explanation": "⁦¬(¬p) ≡ p⁩، فقيمتها نفس قيمة ⁦p⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "القضايا المنطقية والنفي",
+   "topic": "تمييز القضية",
+   "question": "الجملة «ليتني أنجح بامتياز»:",
+   "options": [
+    "قضية صائبة",
+    "قضية خاطئة",
+    "جملة مفتوحة",
+    "ليست قضية لأنها تمنٍّ"
+   ],
+   "correct": 3,
+   "explanation": "التمني لا يحمل صواباً أو خطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الوصل",
+   "question": "في جدول صواب ⁦p ∧ q⁩، كم صفاً تكون فيه العبارة صائبة؟",
+   "options": [
+    "صف واحد",
+    "صفان",
+    "ثلاثة صفوف",
+    "أربعة صفوف"
+   ],
+   "correct": 0,
+   "explanation": "فقط عندما ⁦p = T⁩ و ⁦q = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل",
+   "question": "في جدول صواب ⁦p ∨ q⁩، كم صفاً تكون فيه العبارة صائبة؟",
+   "options": [
+    "ثلاثة صفوف",
+    "صف واحد",
+    "صفان",
+    "أربعة صفوف"
+   ],
+   "correct": 0,
+   "explanation": "خاطئة فقط في صف ⁦FF⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل المانع",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = T⁩ فإن ⁦p ⊕ q⁩:",
+   "options": [
+    "⁦F⁩",
+    "⁦T⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 1,
+   "explanation": "واحدة فقط صائبة، فالفصل المانع صائب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "عدد الصفوف",
+   "question": "عبارة مركبة فيها 4 قضايا بسيطة، عدد صفوف جدول صوابها:",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "⁦2⁴ = 16⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = T⁩ فإن ⁦(p ∨ q) ∧ ¬p⁩:",
+   "options": [
+    "⁦F⁩",
+    "غير معروفة",
+    "⁦T⁩",
+    "تناقض"
+   ],
+   "correct": 2,
+   "explanation": "⁦F ∨ T = T⁩، و ⁦¬p = T⁩، و ⁦T ∧ T = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = T⁩ و ⁦r = F⁩ فإن ⁦(p ∨ q) ∧ ¬r⁩:",
+   "options": [
+    "⁦T⁩",
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 0,
+   "explanation": "⁦T ∨ T = T⁩، و ⁦¬r = T⁩، و ⁦T ∧ T = T⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "جداول الصواب",
+   "question": "العبارة ⁦¬(p ∧ q)⁩ تكون خاطئة:",
+   "options": [
+    "فقط عندما ⁦p⁩ و ⁦q⁩ خاطئتين",
+    "عندما إحداهما خاطئة",
+    "فقط عندما ⁦p⁩ و ⁦q⁩ صائبتين",
+    "أبداً"
+   ],
+   "correct": 2,
+   "explanation": "⁦p ∧ q⁩ صائبة فقط في ⁦TT⁩، فنفيها خاطئ هناك فقط.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "أولوية العمليات",
+   "question": "في العبارة ⁦¬p ∨ q ∧ r⁩ بدون أقواس، تُحسب أولاً:",
+   "options": [
+    "⁦¬p ∨ q⁩ ثم ⁦∧ r⁩",
+    "⁦q ∧ r⁩ ثم النفي",
+    "من اليسار لليمين",
+    "⁦¬p⁩ ثم ⁦q ∧ r⁩ ثم الفصل"
+   ],
+   "correct": 3,
+   "explanation": "النفي، ثم الوصل، ثم الفصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الوصل",
+   "question": "إذا كانت ⁦p ∧ q⁩ صائبة، فإن:",
+   "options": [
+    "⁦p⁩ صائبة فقط",
+    "إحداهما على الأقل خاطئة",
+    "لا يمكن الحكم",
+    "⁦p⁩ صائبة و ⁦q⁩ صائبة"
+   ],
+   "correct": 3,
+   "explanation": "الوصل صائب فقط إذا كانت القضيتان صائبتين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "أدوات الربط وجداول الصواب",
+   "topic": "الفصل",
+   "question": "إذا كانت ⁦p ∨ q⁩ خاطئة، فإن:",
+   "options": [
+    "⁦p⁩ صائبة",
+    "⁦q⁩ صائبة",
+    "⁦p⁩ خاطئة و ⁦q⁩ خاطئة",
+    "لا يمكن الحكم"
+   ],
+   "correct": 2,
+   "explanation": "الفصل خاطئ فقط في حالة ⁦FF⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = F⁩ فإن ⁦p → q⁩:",
+   "options": [
+    "⁦F⁩",
+    "⁦T⁩",
+    "غير معروفة",
+    "تناقض"
+   ],
+   "correct": 1,
+   "explanation": "الشرط بمقدّم خاطئ صائب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "الشرط",
+   "question": "متى يكون الشرط «إذا ذاكرت فإنك تنجح» خاطئاً؟",
+   "options": [
+    "إذا لم تذاكر ونجحت",
+    "إذا لم تذاكر ولم تنجح",
+    "إذا ذاكرت ولم تنجح",
+    "إذا ذاكرت ونجحت"
+   ],
+   "correct": 2,
+   "explanation": "الحالة الوحيدة: مقدّم صائب وتالٍ خاطئ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "المعاكس الإيجابي للعبارة ⁦¬p → q⁩ هو:",
+   "options": [
+    "⁦q → ¬p⁩",
+    "⁦p → ¬q⁩",
+    "⁦¬q → ¬p⁩",
+    "⁦¬q → p⁩"
+   ],
+   "correct": 3,
+   "explanation": "ننفي التالي والمقدّم ونبدّلهما: ⁦¬q → ¬(¬p) = ¬q → p⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "العكس والمعاكس",
+   "question": "العكس للعبارة «إذا كان العدد زوجياً فإنه يقبل القسمة على 2»:",
+   "options": [
+    "إذا لم يكن العدد زوجياً فإنه لا يقبل القسمة على 2",
+    "إذا كان العدد يقبل القسمة على 2 فإنه زوجي",
+    "إذا كان العدد لا يقبل القسمة على 2 فإنه ليس زوجياً",
+    "العدد زوجي ولا يقبل القسمة على 2"
+   ],
+   "correct": 1,
+   "explanation": "العكس: ⁦q → p⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "ثنائي الشرط",
+   "question": "إذا كانت ⁦p = F⁩ و ⁦q = F⁩ فإن ⁦p ↔ q⁩:",
+   "options": [
+    "⁦F⁩",
+    "غير معروفة",
+    "⁦T⁩",
+    "تناقض"
+   ],
+   "correct": 2,
+   "explanation": "نفس القيمة ⇐ صائبة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "ثنائي الشرط",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = F⁩ فإن ⁦p ↔ q⁩:",
+   "options": [
+    "⁦T⁩",
+    "غير معروفة",
+    "⁦F⁩",
+    "تحصيل حاصل"
+   ],
+   "correct": 2,
+   "explanation": "قيمتان مختلفتان ⇐ خاطئة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "دي مورغان",
+   "question": "نفي العبارة «أحمد طالب وماهر» حسب دي مورغان:",
+   "options": [
+    "أحمد ليس طالباً وليس ماهراً",
+    "أحمد طالب أو ماهر",
+    "أحمد ليس طالباً أو ليس ماهراً",
+    "أحمد طالب وليس ماهراً"
+   ],
+   "correct": 2,
+   "explanation": "⁦¬(p ∧ q) ≡ ¬p ∨ ¬q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "تحصيل الحاصل",
+   "question": "العبارة ⁦[(p → q) ∧ ¬q] → ¬p⁩:",
+   "options": [
+    "تناقض",
+    "تحصيل حاصل",
+    "صائبة فقط عندما ⁦p⁩ صائبة",
+    "ليست قضية"
+   ],
+   "correct": 1,
+   "explanation": "هذه قاعدة نفي التالي، صائبة في كل الصفوف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "التوزيع",
+   "question": "العبارة ⁦p ∨ (q ∧ r)⁩ تكافئ:",
+   "options": [
+    "⁦(p ∧ q) ∨ (p ∧ r)⁩",
+    "⁦(p ∨ q) ∧ (p ∨ r)⁩",
+    "⁦(p ∨ q) ∧ r⁩",
+    "⁦p ∨ q ∨ r⁩"
+   ],
+   "correct": 1,
+   "explanation": "قانون التوزيع للفصل على الوصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "التكافؤ المنطقي",
+   "question": "العبارة ⁦p ∧ ¬p⁩ تسمى:",
+   "options": [
+    "تحصيلاً حاصلاً",
+    "دالة مفتوحة",
+    "عبارة شرطية",
+    "تناقضاً"
+   ],
+   "correct": 3,
+   "explanation": "خاطئة في كل الحالات.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q011",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "صيغة مكافئة",
+   "question": "أي من التالي **لا يكافئ** ⁦p → q⁩؟",
+   "options": [
+    "⁦¬q → ¬p⁩",
+    "⁦¬p ∨ q⁩",
+    "⁦q → p⁩",
+    "⁦¬(p ∧ ¬q)⁩"
+   ],
+   "correct": 2,
+   "explanation": "العكس ⁦q → p⁩ لا يكافئ الشرط الأصلي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q012",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "الشرط وثنائي الشرط والتكافؤ المنطقي",
+   "topic": "حساب القيمة",
+   "question": "إذا كانت ⁦p = T⁩ و ⁦q = T⁩ فإن ⁦(p → q) ∧ (q → p)⁩:",
+   "options": [
+    "⁦F⁩",
+    "غير معروفة",
+    "تناقض",
+    "⁦T⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦T → T = T⁩ في الاتجاهين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "مجموعة صواب ⁦x² − 2 = 0⁩ على ⁦R⁩:",
+   "options": [
+    "⁦∅⁩",
+    "⁦{√2}⁩",
+    "⁦{2, −2}⁩",
+    "⁦{√2, −√2}⁩"
+   ],
+   "correct": 3,
+   "explanation": "على الحقيقية الجذران موجودان.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّر الجزئي",
+   "question": "على ⁦Q⁩، العبارة ⁦∃x, x² − 2 = 0⁩:",
+   "options": [
+    "صائبة",
+    "خاطئة",
+    "ليست قضية",
+    "صائبة لـ ⁦x = √2⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦T_p = ∅⁩ على ⁦Q⁩ لأن ⁦√2⁩ غير نسبي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "المسوّر الكلي",
+   "question": "العبارة ⁦∀x ∈ U, P(x)⁩ تكون خاطئة إذا:",
+   "options": [
+    "وُجد عنصر واحد على الأقل لا يحقق ⁦P(x)⁩",
+    "كانت ⁦T_p ≠ ∅⁩",
+    "كانت ⁦T_p = U⁩",
+    "كان كل العناصر تحقق ⁦P(x)⁩"
+   ],
+   "correct": 0,
+   "explanation": "مثال مضاد واحد يكفي لنقض العبارة الكلية.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "يوجد عنصر وحيد",
+   "question": "على ⁦R⁩، العبارة ⁦∃!x, 2x + 4 = 0⁩:",
+   "options": [
+    "خاطئة",
+    "صائبة لأن الحل الوحيد ⁦x = −2⁩",
+    "صائبة لأن الحلول كثيرة",
+    "ليست قضية"
+   ],
+   "correct": 1,
+   "explanation": "⁦2x = −4 ⇒ x = −2⁩، حل واحد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "نفي المسوّرات",
+   "question": "نفي العبارة ⁦∀x ∈ Z, x + 2 ≠ 5⁩:",
+   "options": [
+    "⁦∃x ∈ Z, x + 2 = 5⁩",
+    "⁦∀x ∈ Z, x + 2 = 5⁩",
+    "⁦∃x ∈ Z, x + 2 ≠ 5⁩",
+    "⁦∀x ∈ Z, x + 2 > 5⁩"
+   ],
+   "correct": 0,
+   "explanation": "نفي ⁦∀⁩ هو ⁦∃⁩ مع نفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "نفي المسوّرات",
+   "question": "القاعدة العامة: ⁦¬(∃x, P(x))⁩ تكافئ:",
+   "options": [
+    "⁦∃x, ¬P(x)⁩",
+    "⁦∀x, ¬P(x)⁩",
+    "⁦∀x, P(x)⁩",
+    "⁦¬∀x, P(x)⁩"
+   ],
+   "correct": 1,
+   "explanation": "ننفي بقلب المسوّر ونفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "جمل بمتغيرين",
+   "question": "إذا كانت ⁦R(x, y): x + y = 0⁩، فإن ⁦R(4, −4)⁩:",
+   "options": [
+    "خاطئة",
+    "ليست قضية",
+    "جملة مفتوحة",
+    "صائبة"
+   ],
+   "correct": 3,
+   "explanation": "⁦4 + (−4) = 0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "جمل بمتغيرين",
+   "question": "على ⁦R⁩، العبارة ⁦∀x, ∀y: x + y = 0⁩:",
+   "options": [
+    "صائبة",
+    "خاطئة",
+    "صائبة لـ ⁦y = −x⁩",
+    "ليست قضية"
+   ],
+   "correct": 1,
+   "explanation": "مثال مضاد: ⁦x = 1, y = 1⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "مجموعة الصواب",
+   "question": "الجملة ⁦|3x − 1| < 4⁩ على ⁦R⁩ مجموعة صوابها:",
+   "options": [
+    "⁦(−5/3, 1)⁩",
+    "⁦(−1, 5)⁩",
+    "⁦(−1, 5/3)⁩",
+    "⁦(1, 5/3)⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦−4 < 3x − 1 < 4 ⇒ −3 < 3x < 5 ⇒ −1 < x < 5/3⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الجمل المفتوحة والمسوّرات",
+   "topic": "ترتيب المسوّرات",
+   "question": "تبديل ترتيب المسوّرين ⁦∀⁩ و ⁦∃⁩ في جملة بمتغيرين:",
+   "options": [
+    "لا يؤثر أبداً",
+    "يجعلها تناقضاً دائماً",
+    "يجعلها تحصيل حاصل دائماً",
+    "ممكن يغيّر قيمة الصواب"
+   ],
+   "correct": 3,
+   "explanation": "مثال: ⁦∀x ∃y⁩ صائبة و ⁦∃y ∀x⁩ خاطئة لـ ⁦x + y = 0⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "التعريف ⁦{x : x ∈ A ∨ x ∈ B}⁩ هو تعريف:",
+   "options": [
+    "التقاطع ⁦A ∩ B⁩",
+    "الفرق ⁦A \\ B⁩",
+    "الاتحاد ⁦A ∪ B⁩",
+    "المكمّلة ⁦A^c⁩"
+   ],
+   "correct": 2,
+   "explanation": "الفصل يقابل الاتحاد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "التعريف ⁦{x : x ∈ A ∧ x ∉ B}⁩ هو تعريف:",
+   "options": [
+    "التقاطع",
+    "الاتحاد",
+    "الفرق ⁦A \\ B⁩",
+    "المكمّلة"
+   ],
+   "correct": 2,
+   "explanation": "عناصر ⁦A⁩ اللي ما في ⁦B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "الاحتواء",
+   "question": "أداة الربط اللي تقابل الاحتواء ⁦⊆⁩:",
+   "options": [
+    "الشرط ⁦→⁩",
+    "ثنائي الشرط ⁦↔⁩",
+    "الوصل ⁦∧⁩",
+    "النفي ⁦¬⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦x ∈ A → x ∈ B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "دي مورغان للمجموعات",
+   "question": "قانون دي مورغان للمجموعات ⁦(A ∪ B)^c = A^c ∩ B^c⁩ مبني على:",
+   "options": [
+    "⁦¬(p ∨ q) ≡ ¬p ∧ ¬q⁩",
+    "⁦¬(p ∧ q) ≡ ¬p ∨ ¬q⁩",
+    "⁦p ∧ (q ∨ r)⁩",
+    "⁦(p ∧ q) → p⁩"
+   ],
+   "correct": 0,
+   "explanation": "نفي الفصل = وصل النفيين.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "إثبات التساوي",
+   "question": "لماذا ⁦A ∩ (A ∪ B)^c = ∅⁩؟",
+   "options": [
+    "لأن الشرط يؤدي إلى ⁦x ∈ A ∧ x ∉ A⁩ وهو تناقض",
+    "لأن ⁦A ⊆ B⁩ دائماً",
+    "لأن ⁦A ∪ B = U⁩",
+    "لأن ⁦B = ∅⁩"
+   ],
+   "correct": 0,
+   "explanation": "صورة ⁦p ∧ ¬p ≡ F⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "قوانين مستخدمة",
+   "question": "في إثبات ⁦A ∪ (B \\ A) = A ∪ B⁩ نستخدم قانون:",
+   "options": [
+    "التوزيع ⁦p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)⁩",
+    "دي مورغان فقط",
+    "المعاكس الإيجابي",
+    "التبسيط"
+   ],
+   "correct": 0,
+   "explanation": "نوزّع الفصل على الوصل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "الفرق",
+   "question": "إذا كانت ⁦A = {1, 2, 3}⁩ و ⁦B = {2, 3, 4}⁩ فإن ⁦A \\ B⁩:",
+   "options": [
+    "⁦{4}⁩",
+    "⁦{2, 3}⁩",
+    "⁦{1}⁩",
+    "⁦{1, 4}⁩"
+   ],
+   "correct": 2,
+   "explanation": "عناصر ⁦A⁩ غير الموجودة في ⁦B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "إثبات الاحتواء",
+   "question": "لإثبات ⁦A ⊆ B⁩ منطقياً نبدأ بـ:",
+   "options": [
+    "ليكن ⁦x ∈ A⁩ ونثبت أن ⁦x ∈ B⁩",
+    "ليكن ⁦x ∈ B⁩ ونثبت أن ⁦x ∈ A⁩",
+    "نفرض ⁦A = ∅⁩",
+    "نثبت ⁦A ∩ B = ∅⁩"
+   ],
+   "correct": 0,
+   "explanation": "تعريف الاحتواء: ⁦x ∈ A → x ∈ B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "عمليات المجموعات",
+   "question": "إذا كانت ⁦A = {1, 2}⁩ و ⁦B = {2, 3}⁩ فإن ⁦A ∩ B⁩:",
+   "options": [
+    "⁦{1, 2, 3}⁩",
+    "⁦{1, 3}⁩",
+    "⁦{2}⁩",
+    "⁦∅⁩"
+   ],
+   "correct": 2,
+   "explanation": "العناصر المشتركة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "المنطق والمجموعات",
+   "topic": "دي مورغان للمجموعات",
+   "question": "نفي ⁦x ∈ A ∩ B⁩ هو:",
+   "options": [
+    "⁦x ∉ A ∧ x ∉ B⁩",
+    "⁦x ∈ A ∨ x ∈ B⁩",
+    "⁦x ∉ A ∨ x ∉ B⁩",
+    "⁦x ∈ A ∧ x ∉ B⁩"
+   ],
+   "correct": 2,
+   "explanation": "⁦¬(p ∧ q) ≡ ¬p ∨ ¬q⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "علاقة التكافؤ",
+   "question": "على ⁦Z⁩: ⁦aRb ⟺ 3 | (a − b)⁩. هذه العلاقة:",
+   "options": [
+    "علاقة تكافؤ",
+    "ليست انعكاسية",
+    "ليست تماثلية",
+    "ليست متعدية"
+   ],
+   "correct": 0,
+   "explanation": "⁦a − a = 0⁩، ⁦b − a = 3(−k)⁩، و ⁦a − c = 3(k₁ + k₂)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "الانعكاسية",
+   "question": "على ⁦A = {1, 2, 3}⁩، أي علاقة انعكاسية؟",
+   "options": [
+    "⁦{(1,1), (2,2)}⁩",
+    "⁦{(1,1), (2,2), (3,3), (1,2)}⁩",
+    "⁦{(1,2), (2,3), (3,1)}⁩",
+    "⁦{(1,1), (3,3)}⁩"
+   ],
+   "correct": 1,
+   "explanation": "لازم ⁦(1,1), (2,2), (3,3)⁩ كلها.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "تركيب العلاقات",
+   "question": "⁦R = {(1,2), (2,1), (3,1)}⁩ و ⁦S = {(1,3), (2,1), (3,2)}⁩. العلاقة ⁦S ∘ R⁩:",
+   "options": [
+    "⁦{(1,3), (2,1), (3,2)}⁩",
+    "⁦{(2,2), (3,1), (1,1)}⁩",
+    "⁦{(1,1), (2,2), (3,3)}⁩",
+    "⁦{(1,1), (2,3), (3,3)}⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦(1,2)(2,1)⁩ ⇐ ⁦(1,1)⁩، ⁦(2,1)(1,3)⁩ ⇐ ⁦(2,3)⁩، ⁦(3,1)(1,3)⁩ ⇐ ⁦(3,3)⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "صف التكافؤ ⁦[a]⁩ يُعرّف بـ:",
+   "options": [
+    "⁦{x ∈ A : (x, a) ∈ R}⁩",
+    "⁦{x ∈ A : (x, a) ∉ R}⁩",
+    "⁦{a}⁩ فقط",
+    "⁦A × A⁩"
+   ],
+   "correct": 0,
+   "explanation": "كل العناصر المرتبطة بـ ⁦a⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "لماذا صف التكافؤ ⁦[a]⁩ غير خالٍ؟",
+   "options": [
+    "لأن ⁦a ∈ [a]⁩ بسبب الانعكاسية",
+    "بسبب التماثلية",
+    "بسبب التعدي",
+    "لأن ⁦A⁩ منتهية"
+   ],
+   "correct": 0,
+   "explanation": "⁦(a, a) ∈ R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "في علاقة تكافؤ، ⁦[a] = [b]⁩ إذا وفقط إذا:",
+   "options": [
+    "⁦a = b⁩ فقط",
+    "⁦[a] ∩ [b] = ∅⁩",
+    "⁦(a, b) ∈ R⁩",
+    "⁦(a, b) ∉ R⁩"
+   ],
+   "correct": 2,
+   "explanation": "العنصران المرتبطان لهما نفس الصف.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "اتحاد كل صفوف التكافؤ لعلاقة على ⁦A⁩ يساوي:",
+   "options": [
+    "⁦A⁩",
+    "⁦∅⁩",
+    "⁦A × A⁩",
+    "صفاً واحداً"
+   ],
+   "correct": 0,
+   "explanation": "الصفوف تجزئة للمجموعة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "صفوف التكافؤ",
+   "question": "في العلاقة ⁦aRb ⟺ 4 | (a − b)⁩، الصف ⁦[2]⁩ يحتوي على:",
+   "options": [
+    "⁦…, −4, 0, 4, 8, …⁩",
+    "⁦…, −3, 1, 5, 9, …⁩",
+    "⁦…, −2, 2, 6, 10, …⁩",
+    "⁦…, −1, 3, 7, 11, …⁩"
+   ],
+   "correct": 2,
+   "explanation": "الأعداد ⁦4k + 2⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q009",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "الضرب الديكارتي",
+   "question": "إذا كانت ⁦A = {1, 2}⁩ و ⁦B = {a}⁩ فإن ⁦A × B⁩:",
+   "options": [
+    "⁦{(a, 1), (a, 2)}⁩",
+    "⁦{(1, a), (2, a)}⁩",
+    "⁦{1, 2, a}⁩",
+    "⁦{(1, 2)}⁩"
+   ],
+   "correct": 1,
+   "explanation": "العنصر الأول من ⁦A⁩ والتاني من ⁦B⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q010",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "العلاقات وعلاقة التكافؤ",
+   "topic": "تحديد الخصائص",
+   "question": "العلاقة ⁦R = {(1,2), (2,3)}⁩ على ⁦{1, 2, 3}⁩:",
+   "options": [
+    "ليست متعدية",
+    "متعدية",
+    "تماثلية",
+    "انعكاسية"
+   ],
+   "correct": 0,
+   "explanation": "⁦(1,2), (2,3) ∈ R⁩ لكن ⁦(1,3) ∉ R⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q001",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة",
+   "question": "العلاقة ⁦{(1, a), (1, b), (2, a)}⁩ من ⁦{1, 2}⁩ إلى ⁦{a, b}⁩:",
+   "options": [
+    "ليست دالة لأن 1 مرتبط بعنصرين",
+    "دالة متباينة",
+    "دالة شاملة",
+    "تقابل"
+   ],
+   "correct": 0,
+   "explanation": "كل عنصر من المجال يرتبط بصورة وحيدة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q002",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "المجال والمدى",
+   "question": "في الدالة ⁦f: A → B⁩، المجموعة ⁦B⁩ تسمى:",
+   "options": [
+    "المجال (Domain)",
+    "المدى دائماً",
+    "مجموعة الصواب",
+    "المجال المقابل (Codomain)"
+   ],
+   "correct": 3,
+   "explanation": "المدى جزء من المجال المقابل.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q003",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة الشاملة",
+   "question": "الدالة الشاملة هي التي فيها:",
+   "options": [
+    "المدى يساوي المجال المقابل",
+    "المجال يساوي المدى",
+    "كل عنصرين لهما صورتان مختلفتان",
+    "المدى خالٍ"
+   ],
+   "correct": 0,
+   "explanation": "كل عنصر في ⁦B⁩ صورة لعنصر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q004",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة المتباينة",
+   "question": "لإثبات أن ⁦f⁩ **ليست** متباينة يكفي:",
+   "options": [
+    "إيجاد ⁦x₁ ≠ x₂⁩ بحيث ⁦f(x₁) = f(x₂)⁩",
+    "إيجاد ⁦y⁩ ليس له أصل",
+    "إثبات أن ⁦f(0) = 0⁩",
+    "إثبات أن ⁦f⁩ شاملة"
+   ],
+   "correct": 0,
+   "explanation": "مثال مضاد واحد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q005",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة الشاملة",
+   "question": "لإثبات أن ⁦f: R → R⁩ **ليست** شاملة يكفي:",
+   "options": [
+    "إيجاد ⁦x₁ ≠ x₂⁩ لهما نفس الصورة",
+    "إثبات أن ⁦f⁩ متباينة",
+    "إيجاد ⁦y ∈ R⁩ لا يوجد ⁦x⁩ بحيث ⁦f(x) = y⁩",
+    "حساب ⁦f(0)⁩"
+   ],
+   "correct": 2,
+   "explanation": "مثلاً ⁦x² = −1⁩ لا حل له.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q006",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تركيب الدوال",
+   "question": "إذا كانت ⁦f(x) = x + 1⁩ و ⁦g(x) = 2x⁩ فإن ⁦(g ∘ f)(3)⁩:",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "9"
+   ],
+   "correct": 1,
+   "explanation": "⁦f(3) = 4⁩، ثم ⁦g(4) = 8⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q007",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "تركيب الدوال",
+   "question": "إذا كانت ⁦f(x) = x + 1⁩ و ⁦g(x) = 2x⁩ فإن ⁦(f ∘ g)(3)⁩:",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "correct": 2,
+   "explanation": "⁦g(3) = 6⁩، ثم ⁦f(6) = 7⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q008",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "الدالة العكسية",
+   "question": "الدالة العكسية لـ ⁦f(x) = 3x − 5⁩:",
+   "options": [
+    "⁦f^(−1)(y) = (y − 5)/3⁩",
+    "⁦f^(−1)(y) = 3y + 5⁩",
+    "⁦f^(−1)(y) = y/3 − 5⁩",
+    "⁦f^(−1)(y) = (y + 5)/3⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦y = 3x − 5 ⇒ x = (y + 5)/3⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q009",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "التقابل",
+   "question": "الدالة ⁦f: R → R⁩، ⁦f(x) = x³⁩:",
+   "options": [
+    "ليست متباينة",
+    "تقابل",
+    "ليست شاملة",
+    "لا متباينة ولا شاملة"
+   ],
+   "correct": 1,
+   "explanation": "لكل ⁦y⁩ يوجد جذر تكعيبي وحيد.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q010",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "الدوال",
+   "topic": "دوال التجزئة",
+   "question": "التصادم في دالة التجزئة يعني أن الدالة:",
+   "options": [
+    "ليست دالة",
+    "شاملة",
+    "تقابل",
+    "ليست متباينة"
+   ],
+   "correct": 3,
+   "explanation": "مفتاحان مختلفان لهما نفس الصورة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q001",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "قابلية القسمة",
+   "question": "⁦a ∤ b⁩ تعني:",
+   "options": [
+    "⁦∃k ∈ Z: b = a · k⁩",
+    "⁦a < b⁩",
+    "⁦b | a⁩",
+    "⁦∀k ∈ Z: b ≠ a · k⁩"
+   ],
+   "correct": 3,
+   "explanation": "نفي ⁦∃⁩ هو ⁦∀⁩ مع نفي الجملة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q002",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "قابلية القسمة",
+   "question": "أي العبارات التالية **خاطئة**؟",
+   "options": [
+    "⁦2 | 10⁩",
+    "⁦5 | 10⁩",
+    "⁦10 | 10⁩",
+    "⁦4 | 10⁩"
+   ],
+   "correct": 3,
+   "explanation": "10 ليست من مضاعفات 4.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q003",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خصائص القسمة",
+   "question": "خاصية الانعكاس في القسمة:",
+   "options": [
+    "⁦a | 0⁩ فقط",
+    "⁦a | a⁩ لكل ⁦a ≠ 0⁩",
+    "⁦0 | a⁩",
+    "⁦a | b ⇒ b | a⁩"
+   ],
+   "correct": 1,
+   "explanation": "⁦a = a × 1⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q004",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خصائص القسمة",
+   "question": "إذا ⁦3 | 6⁩ و ⁦6 | 18⁩ فإن:",
+   "options": [
+    "⁦18 | 3⁩",
+    "⁦6 | 3⁩",
+    "لا يمكن الحكم",
+    "⁦3 | 18⁩"
+   ],
+   "correct": 3,
+   "explanation": "خاصية التعدي.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q005",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "البرهان المباشر",
+   "question": "في البرهان المباشر للعبارة ⁦p → q⁩:",
+   "options": [
+    "نفرض ⁦q⁩ خاطئة ونصل لتناقض",
+    "نفرض ⁦p⁩ خاطئة",
+    "نفرض ⁦p⁩ صائبة ونستنتج ⁦q⁩",
+    "نجرب أمثلة"
+   ],
+   "correct": 2,
+   "explanation": "من المقدّم للتالي مباشرة.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q006",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "خاصية أرخميدس",
+   "question": "خاصية أرخميدس تعني أن:",
+   "options": [
+    "الأعداد الطبيعية منتهية",
+    "مجموعة الأعداد الطبيعية غير محدودة من أعلى",
+    "يوجد أكبر عدد حقيقي",
+    "⁦N⁩ محدودة من أعلى"
+   ],
+   "correct": 1,
+   "explanation": "لأي ⁦x⁩ يوجد ⁦n > x⁩.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q007",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "برهان أرخميدس",
+   "question": "في برهان أرخميدس، بعد فرض ⁦α = sup(N)⁩ نجد ⁦m ∈ N⁩ بحيث ⁦m > α − 1⁩ فيكون:",
+   "options": [
+    "⁦m + 1 > α⁩ وهذا تناقض",
+    "⁦m < α − 1⁩",
+    "⁦α ∉ R⁩",
+    "⁦m = α⁩"
+   ],
+   "correct": 0,
+   "explanation": "⁦m + 1 ∈ N⁩ وأكبر من الحد الأعلى.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q008",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "نتائج أرخميدس",
+   "question": "حسب خاصية الجزء الصحيح، العدد ⁦x = 3.7⁩ يقع بين:",
+   "options": [
+    "⁦2 ≤ 3.7 < 3⁩",
+    "⁦3.7 ≤ x < 4.7⁩",
+    "⁦4 ≤ 3.7 < 5⁩",
+    "⁦3 ≤ 3.7 < 4⁩"
+   ],
+   "correct": 3,
+   "explanation": "⁦k = 3⁩ هو العدد الصحيح الوحيد المناسب.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q009",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "نتائج أرخميدس",
+   "question": "العبارة ⁦∀ε > 0, ∃n ∈ N: 1/n < ε⁩ تعني:",
+   "options": [
+    "⁦1/n⁩ أكبر من أي عدد",
+    "⁦1/n = ε⁩ دائماً",
+    "⁦1/n⁩ تقترب من الصفر كلما كبرت ⁦n⁩",
+    "لا يوجد ⁦n⁩ يحققها"
+   ],
+   "correct": 2,
+   "explanation": "مهما صغر ⁦ε⁩ في ⁦n⁩ أكبر.",
+   "had_math": true,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q010",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "قابلية القسمة وخاصية أرخميدس",
+   "topic": "البرهان بالتناقض",
+   "question": "البرهان بالتناقض ينتهي عندما نصل إلى عبارة على الصورة:",
+   "options": [
+    "⁦p ∨ ¬p⁩",
+    "⁦p ∧ ¬p⁩",
+    "⁦p → p⁩",
+    "⁦p ↔ p⁩"
+   ],
+   "correct": 1,
+   "explanation": "التناقض خاطئ دائماً.",
+   "had_math": true,
+   "fits_poll": true
+  }
+ ]
+}

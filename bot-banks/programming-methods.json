@@ -1,0 +1,5463 @@
+{
+ "course": "programming-methods",
+ "course_ar": "طرائق البرمجة",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "Computers and Programs",
+   "count": 28
+  },
+  {
+   "n": 2,
+   "title": "Writing Simple Programs",
+   "count": 32
+  },
+  {
+   "n": 3,
+   "title": "Computing with Numbers",
+   "count": 30
+  },
+  {
+   "n": 4,
+   "title": "Objects and Graphics",
+   "count": 20
+  },
+  {
+   "n": 5,
+   "title": "Sequences: Strings, Lists, and Files",
+   "count": 44
+  },
+  {
+   "n": 6,
+   "title": "Defining Functions",
+   "count": 26
+  },
+  {
+   "n": 7,
+   "title": "Decision Structures",
+   "count": 36
+  },
+  {
+   "n": 8,
+   "title": "Loop Structures and Booleans",
+   "count": 32
+  },
+  {
+   "n": 9,
+   "title": "Defining Classes",
+   "count": 16
+  },
+  {
+   "n": 10,
+   "title": "Object-Oriented Design",
+   "count": 16
+  },
+  {
+   "n": 11,
+   "title": "Algorithm Design and Recursion",
+   "count": 20
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-L01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "According to the slides, a modern computer is best defined as:",
+   "options": [
+    "A machine that performs one fixed task that is wired into its hardware circuits",
+    "A device that only displays information that a user types on the keyboard",
+    "A machine that stores and manipulates information under a changeable program",
+    "A collection of programs and files that can run without any need for physical hardware"
+   ],
+   "correct": 2,
+   "explanation": "تعرّف الشرائح الحاسوب الحديث بأنه آلة تخزن المعلومات وتعالجها تحت سيطرة برنامج قابل للتغيير (changeable program). فالآلة تبقى كما هي، وتغيير البرنامج يجعلها تؤدي مهمة مختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "Dijkstra said: \"Computers are to computer science what telescopes are to astronomy.\" What does this mean?",
+   "options": [
+    "Computer science is mainly the study of how to build and repair computers",
+    "Astronomy and computer science use exactly the same scientific methods",
+    "Computers are less important in science today than telescopes once were",
+    "CS studies what can be computed; the computer is only a tool"
+   ],
+   "correct": 3,
+   "explanation": "معنى المقولة أن علم الحاسوب ليس دراسة الأجهزة نفسها، بل دراسة العمليات التي يمكن وصفها وحسابها (What can be computed?). والحاسوب أداة، كما أن التلسكوب أداة لعالم الفلك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "When a problem is too complex for precise mathematical analysis, computer scientists build a system that simulates it and study its behavior. This technique is called:",
+   "options": [
+    "Analysis",
+    "Experimentation",
+    "Design",
+    "Desk checking by hand"
+   ],
+   "correct": 1,
+   "explanation": "تذكر الشرائح ثلاث تقنيات: Design بتصميم خوارزمية تحل المسألة، وAnalysis بفحص الخوارزميات رياضياً، وExperimentation حين تكون المسألة معقدة جداً على التحليل الدقيق، فنبني نظاماً يحاكيها وندرس سلوكه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "Main memory (RAM) is described as \"volatile\". This means:",
+   "options": [
+    "It can only be read and never written to by programs",
+    "It is slower than the hard drive but much cheaper",
+    "Its contents are lost when the power is interrupted",
+    "It keeps data permanently after the computer is turned off"
+   ],
+   "correct": 2,
+   "explanation": "الذاكرة الرئيسية RAM سريعة لكنها متطايرة (volatile)، أي أن محتواها يضيع عند انقطاع الكهرباء. أما التخزين الثانوي (secondary storage) فهو دائم لكنه أبطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "Which storage can the CPU access directly?",
+   "options": [
+    "The hard disk drive",
+    "Main memory (RAM)",
+    "An optical disc such as a DVD",
+    "A USB flash memory stick"
+   ],
+   "correct": 1,
+   "explanation": "تنص الشرائح على أن وحدة المعالجة المركزية CPU لا تصل مباشرة إلا إلى المعلومات المخزنة في الذاكرة الرئيسية RAM. والبرامج والبيانات الموجودة على وسائط التخزين الثانوي تُنقل إلى RAM أولاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "How many bits make up one byte?",
+   "options": [
+    "2",
+    "10",
+    "8",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "البايت (byte) يتكون من 8 بتات (bits)، وكل بت قيمته 0 أو 1، ومحتوى خلايا الذاكرة يُعبَّر عنه بالشيفرة الثنائية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "According to the units of capacity in the slides, one Gigabyte equals:",
+   "options": [
+    "2^20 bytes",
+    "2^30 bytes",
+    "2^10 bytes",
+    "2^40 bytes"
+   ],
+   "correct": 1,
+   "explanation": "الوحدات في الشرائح: Kilobyte = 2^10، وMegabyte = 2^20، وGigabyte = 2^30، وTerabyte = 2^40، وPetabyte = 2^50، وExabyte = 2^60 بايت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "In a programming language, the precise meaning of a structure (what it does) is called its:",
+   "options": [
+    "Syntax",
+    "Source code",
+    "Semantics",
+    "Machine language"
+   ],
+   "correct": 2,
+   "explanation": "لكل تركيب في لغة البرمجة شكل دقيق يسمى syntax، وهو قواعد الكتابة من إملاء وترتيب وعلامات ترقيم، ومعنى دقيق يسمى semantics، وهو ما يفعله التركيب عند تنفيذه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "Which statement about a compiler is correct?",
+   "options": [
+    "It analyzes and executes the source code one instruction at a time",
+    "It translates the whole program to machine language without running it",
+    "It must be present every time the translated program is executed",
+    "It can only be used with low-level languages such as assembly or machine code"
+   ],
+   "correct": 1,
+   "explanation": "المترجم compiler يحوّل البرنامج كاملاً إلى لغة الآلة، ولا ينفّذ الشيفرة. أما المفسّر interpreter فيحلل التعليمات وينفذها واحدة تلو الأخرى، ويلزم وجوده مع الشيفرة المصدرية في كل تشغيل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "Why do compiled programs generally run faster than interpreted ones?",
+   "options": [
+    "The translation of the source code happens only once",
+    "They are always written in a lower-level language than Python",
+    "The interpreter checks the syntax of every line twice",
+    "Compiled programs do not need any main memory to run"
+   ],
+   "correct": 0,
+   "explanation": "البرامج المترجمة (compiled) أسرع عادة لأن ترجمة الشيفرة المصدرية تحدث مرة واحدة فقط. أما المفسَّرة فتُترجم في كل تشغيل، لكنها أكثر مرونة لأنها تُطوَّر وتُشغَّل تفاعلياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "In an IDE, which tool gets the machine code into RAM so it can be run?",
+   "options": [
+    "The editor",
+    "The loader",
+    "The debugger",
+    "The translator"
+   ],
+   "correct": 1,
+   "explanation": "مكونات بيئة التطوير IDE في الشرائح: المترجم (compiler أو interpreter)، والمحرر editor لإنشاء الملفات النصية، والمحمّل loader لنقل شيفرة الآلة إلى RAM لتشغيلها، ومصحح الأخطاء debugger.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "In Python, lines that start with # are:",
+   "options": [
+    "Comments that Python ignores",
+    "Function definitions",
+    "Statements that print to the screen",
+    "Names of module files"
+   ],
+   "correct": 0,
+   "explanation": "الأسطر التي تبدأ بالرمز # تسمى تعليقات (comments)، وهي مكتوبة لقارئ البشر، ويتجاهلها Python من الرمز # حتى نهاية السطر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "How does Python identify the body of a loop?",
+   "options": [
+    "Through curly braces { }",
+    "Through indentation",
+    "Through the keyword end",
+    "Through a semicolon after each line"
+   ],
+   "correct": 1,
+   "explanation": "يحدد Python جسم الحلقة (body of the loop) بالإزاحة (indentation)، فالأسطر المزاحة تحت سطر for هي ما يتكرر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "What is printed by this version of the stars program, where num is set to 5?",
+   "options": [
+    "*****",
+    "*",
+    "5",
+    "*\n**\n***\n****\n*****"
+   ],
+   "correct": 0,
+   "explanation": "يبدأ المتغير stars نصاً فارغاً، وتضيف الحلقة \"*\" في كل دورة، فيصبح 5 نجوم. ثم تُطبع النتيجة مرة واحدة بعد انتهاء الحلقة لأن print غير مزاحة داخلها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "In the software development process, which stage describes exactly WHAT the program will do (inputs, outputs and their relationship) without worrying about HOW?",
+   "options": [
+    "Create a Design",
+    "Implement the Design",
+    "Test/Debug the Program",
+    "Determine Specifications"
+   ],
+   "correct": 3,
+   "explanation": "مرحلة تحديد المواصفات (Determine Specifications) تصف ما سيفعله البرنامج بدقة: المدخلات والمخرجات والعلاقة بينها، دون الاهتمام بكيفية العمل. أما الكيفية فتُعالج في مرحلة التصميم (Create a Design).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "Locating and fixing errors (bugs) found while trying out a program is called:",
+   "options": [
+    "Debugging",
+    "Maintenance",
+    "Specification",
+    "Implementation"
+   ],
+   "correct": 0,
+   "explanation": "في مرحلة Test/Debug نجرب البرنامج، وإذا وُجدت أخطاء (bugs) نحدد مكانها ونصلحها، وهذه العملية تسمى debugging.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "According to the slides, in the real world which stage uses about two thirds of the time spent on a program?",
+   "options": [
+    "Analyzing the problem",
+    "Maintaining the program",
+    "Implementing the design",
+    "Writing the pseudocode"
+   ],
+   "correct": 1,
+   "explanation": "تذكر الشرائح أن صيانة البرنامج (Maintain the Program) تستهلك في الواقع نحو ثلثي الوقت المبذول على البرنامج، لأن معظم البرامج لا تنتهي بل تتطور مع احتياجات المستخدمين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "What is pseudocode?",
+   "options": [
+    "A low-level binary code that the CPU executes directly",
+    "Precise English that describes what a program does, step by step",
+    "Comments placed at the top of a Python file",
+    "A Python program that has been written but has not been tested or debugged yet"
+   ],
+   "correct": 1,
+   "explanation": "الشيفرة الزائفة (pseudocode) لغة إنجليزية دقيقة تصف ما يفعله البرنامج خطوة بخطوة، وتسمح بالتركيز على الخوارزمية بدلاً من لغة البرمجة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "Which of the following is a VALID Python identifier?",
+   "options": [
+    "taxRateY2K",
+    "2000TaxRate",
+    "Age-Of-Cat",
+    "age#"
+   ],
+   "correct": 0,
+   "explanation": "يجب أن يبدأ المعرّف (identifier) بحرف أو شرطة سفلية _، ويليه أي تسلسل من الحروف والأرقام والشرطات السفلية. لذلك 2000TaxRate خطأ لأنه يبدأ برقم، وAge-Of-Cat وage# خطأ بسبب الرمزين - و#.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "Are Spam, spam and spAm the same identifier in Python?",
+   "options": [
+    "Yes, Python ignores the case of letters in identifiers",
+    "Only Spam and spam are the same; spAm is different",
+    "No, identifiers are case sensitive, so these are three names",
+    "No, because mixed-case identifiers are not allowed in Python"
+   ],
+   "correct": 2,
+   "explanation": "المعرّفات في Python حساسة لحالة الأحرف (case sensitive)، ولذلك فإن Spam وspam وspAm أسماء صحيحة ومختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "What is printed by this code from the slides?",
+   "options": [
+    "18",
+    "18.0",
+    "19.0",
+    "2.0"
+   ],
+   "correct": 1,
+   "explanation": "الأقواس أولاً: (5+3)=8 و(5-1)=4، ثم 8/4 = 2.0، ثم 20 - 2.0 = 18.0. والقسمة بالمعامل / تعطي float دائماً في Python 3.\nتنبيه: تكتب الشرائح الناتج 18، لكن Python 3 يطبع 18.0 لأن ناتج / عدد عشري.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "What error do you get when you try to use a variable that has not been assigned a value?",
+   "options": [
+    "Error: TypeError",
+    "Error: NameError",
+    "Error: ValueError",
+    "Error: SyntaxError"
+   ],
+   "correct": 1,
+   "explanation": "عند استخدام متغير لم تُسند إليه قيمة يظهر الخطأ NameError، مثل print(spam) في الشرائح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "34 7",
+    "3, 4, 7",
+    "347",
+    "3 4 7"
+   ],
+   "correct": 3,
+   "explanation": "الوسيط end=\" \" يجعل المؤشر يبقى على نفس السطر بعد طباعة 3 4، فتُطبع 7 بعدها على السطر نفسه. ويفصل print بين القيم بمسافة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What does a bare print() statement do?",
+   "options": [
+    "It causes a SyntaxError",
+    "It prints a blank line",
+    "It prints the word None",
+    "It prints the last value printed again"
+   ],
+   "correct": 1,
+   "explanation": "تعليمة print() بدون وسائط تطبع سطراً فارغاً. وتعليمات print المتتالية تطبع على أسطر منفصلة ما لم نستخدم end=.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "3 4",
+    "4 3",
+    "4 4",
+    "3 3"
+   ],
+   "correct": 1,
+   "explanation": "الإسناد المتزامن (simultaneous assignment) يحسب كل القيم على اليمين أولاً، ثم يسندها إلى المتغيرات على اليسار. لذلك x, y = y, x يبدّل القيمتين دون متغير مؤقت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q012",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output of this attempt to swap x and y?",
+   "options": [
+    "4 3",
+    "4 4",
+    "3 3",
+    "3 4"
+   ],
+   "correct": 1,
+   "explanation": "السطر x = y يجعل x تساوي 4 وتضيع القيمة 3، ثم y = x تجعل y تساوي 4 أيضاً. لذلك تذكر الشرائح أن هذه الطريقة لا تبدّل القيمتين، وأن الحل متغير مؤقت أو x, y = y, x.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q013",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "1",
+    "8",
+    "7",
+    "0"
+   ],
+   "correct": 1,
+   "explanation": "يمكن إعادة إسناد المتغير عدة مرات، والقيمة الجديدة تحل محل القديمة. بعد myVar = 7 يصبح myVar + 1 = 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q014",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "What is the output?",
+   "options": [
+    "1 3 5 7",
+    "2 6 10 14",
+    "1 9 25",
+    "1 9 25 49"
+   ],
+   "correct": 3,
+   "explanation": "متغير الحلقة odd يأخذ كل قيمة من القائمة بالترتيب، ويُطبع مربعها: 1 و9 و25 و49.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q015",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "Why is the for loop called a definite loop?",
+   "options": [
+    "It always executes exactly ten times unless a break is used",
+    "Python knows exactly how many iterations to do when the loop starts",
+    "Its body can contain only one statement",
+    "It stops only when the user enters a special value called the sentinel"
+   ],
+   "correct": 1,
+   "explanation": "الحلقة المحددة (definite loop) تُنفَّذ عدداً محدداً من المرات، أي أن Python يعرف عدد الدورات عند بدء الحلقة، وهو عدد عناصر التسلسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L02-Q016",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "Which type of error is caused by a faulty algorithm and is NOT detected by the interpreter?",
+   "options": [
+    "Syntax errors",
+    "NameError exceptions",
+    "Logic (semantic) errors",
+    "Indentation and spelling errors"
+   ],
+   "correct": 2,
+   "explanation": "الأخطاء المنطقية (logic أو semantic errors) سببها خوارزمية خاطئة، ولا يكتشفها المفسّر، بل تُكتشف بالاختبار فقط. أما أخطاء الصياغة (syntax errors) فيبلّغ عنها المفسّر ولا يعمل البرنامج بوجودها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "<class 'int'>",
+    "<class 'str'>",
+    "<class 'number'>",
+    "<class 'float'>"
+   ],
+   "correct": 3,
+   "explanation": "الرقم الذي يحتوي على نقطة عشرية يكون float حتى لو كان الجزء الكسري صفراً، فالقيمة 3.0 من النوع float.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "3",
+    "3.3333333333333335",
+    "3.0",
+    "1.0"
+   ],
+   "correct": 2,
+   "explanation": "المعامل // يعطي ناتج القسمة الصحيحة، لكن نوع الناتج يتبع نوع المعاملات، فالقسمة بين عددين float تعطي 3.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "3 3",
+    "3.33 1",
+    "3 1",
+    "1 3"
+   ],
+   "correct": 2,
+   "explanation": "10 // 3 = 3 لأن 3 تدخل في 10 ثلاث مرات، والباقي 10 % 3 = 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "Which operation on two ints does NOT produce an int?",
+   "options": [
+    "10 // 2",
+    "10 % 2",
+    "10 * 2",
+    "10 / 2"
+   ],
+   "correct": 3,
+   "explanation": "العمليات على الأعداد الصحيحة تعطي int، والعمليات على float تعطي float، باستثناء القسمة /، فهي تعطي float دائماً، فناتج 10 / 2 هو 5.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "Why do the slides recommend using an int whenever possible?",
+   "options": [
+    "Because float only stores an approximation of the real number",
+    "Because int values can store any fractional part exactly",
+    "Because float values cannot be negative in Python",
+    "Because arithmetic on float values always raises errors in Python 3"
+   ],
+   "correct": 0,
+   "explanation": "النوع float يخزن تقريباً فقط للعدد الحقيقي، وليس قيمة دقيقة، ولذلك تنصح الشرائح باستخدام int كلما أمكن، خاصة للعدّ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "17 False",
+    "16 True",
+    "17 True",
+    "18 True"
+   ],
+   "correct": 2,
+   "explanation": "العلاقة a = (a//b)*b + (a%b) صحيحة دائماً: 17 // 5 = 3، و3*5 = 15، و17 % 5 = 2، والمجموع 17.\nتنبيه: تكتب الشرائح العلاقة (a/b)(b)، والمقصود القسمة الصحيحة //.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "مكتبة math",
+   "question": "Which line correctly computes a square root using the math library?",
+   "options": [
+    "import math, then sqrt.math(x)",
+    "import sqrt, then math(x)",
+    "import math, then math.sqrt(x)",
+    "No import is needed: sqrt(x)"
+   ],
+   "correct": 2,
+   "explanation": "لاستخدام المكتبة نكتب import math، ثم نستدعي الدالة بصيغة النقطة (dot notation) math.sqrt(x).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "مكتبة math",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: ValueError",
+    "Error: TypeError",
+    "Error: NameError",
+    "Error: ZeroDivisionError"
+   ],
+   "correct": 0,
+   "explanation": "المميز b*b - 4*a*c = 4 - 12 = -8 سالب، ولا يقبل math.sqrt عدداً سالباً، فيظهر ValueError: math domain error.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "What is the output?",
+   "options": [
+    "[5, 7, 9, 11]",
+    "[5, 6, 7, 8, 9]",
+    "[5, 7, 9]",
+    "[7, 9]"
+   ],
+   "correct": 2,
+   "explanation": "range(start, n, step) يبدأ من start ويزيد بمقدار step حتى ما قبل n: 5 ثم 7 ثم 9، ولا يصل إلى 10.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "What is the output?",
+   "options": [
+    "24",
+    "60",
+    "0",
+    "120"
+   ],
+   "correct": 3,
+   "explanation": "range(5, 1, -1) يعطي 5 و4 و3 و2، والمُراكم fact يبدأ بـ 1، فالناتج 5*4*3*2 = 120.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "In the factorial accumulator, why is fact initialized to 1 and not 0?",
+   "options": [
+    "Python does not allow a variable to start with 0",
+    "Because the loop starts counting from 1",
+    "Multiplying by 0 would make the result always 0",
+    "Because range() cannot generate the number 0"
+   ],
+   "correct": 2,
+   "explanation": "يُهيّأ المراكم بقيمة لا تغيّر الناتج. في الضرب هذه القيمة 1، فلو بدأ fact بـ 0 لكان الناتج صفراً دائماً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "To count up from 2 to n (including n) for the factorial, which range is used?",
+   "options": [
+    "range(2, n)",
+    "range(n, 2)",
+    "range(1, n-1)",
+    "range(2, n+1)"
+   ],
+   "correct": 3,
+   "explanation": "range لا يشمل القيمة النهائية، ولذلك نستخدم range(2, n+1) لتصل الحلقة إلى n.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "How does Python 3 handle very large integers such as 100!?",
+   "options": [
+    "It raises an OverflowError when a value exceeds 32 bits",
+    "It converts the result to a float automatically and loses the exact digits",
+    "It stores only the last 32 bits of the value",
+    "Ints grow as needed and stay exact, at a cost of speed and memory"
+   ],
+   "correct": 3,
+   "explanation": "حجم int في Python غير ثابت، فهو يتوسع ليحمل أي قيمة. فنحصل على قيم كبيرة جداً ودقيقة مثل 100!، على حساب السرعة والذاكرة. أما OverflowError فكان في إصدارات قديمة مثل Python 1.5.2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "What is the output?",
+   "options": [
+    "4 4",
+    "3 4",
+    "3 3",
+    "4 3"
+   ],
+   "correct": 1,
+   "explanation": "int() يحذف الجزء العشري دون تقريب فيعطي 3، أما round() فيقرّب لأقرب عدد صحيح فيعطي 4.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L03-Q015",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "What is the output?",
+   "options": [
+    "7.0",
+    "7",
+    "5.02",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "في التعبيرات المختلطة يحوّل Python الأعداد الصحيحة int إلى float، فيصبح 5.0 + 2.0 = 7.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "According to the slides, an object:",
+   "options": [
+    "Contains only data and cannot perform any operation on it",
+    "Is a passive value that other functions manipulate",
+    "Combines data and operations: it knows and does stuff",
+    "Is another name for a variable of type int"
+   ],
+   "correct": 2,
+   "explanation": "الكائن (object) نوع بيانات نشط يجمع بين البيانات والعمليات، فهو يعرف أشياء (contain data) ويفعل أشياء (have operations)، والكائنات تتفاعل بإرسال رسائل لبعضها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "To create a new instance of a class, such as p = Point(50, 100), we use a special operation called:",
+   "options": [
+    "A constructor",
+    "An accessor",
+    "A mutator",
+    "An event handler"
+   ],
+   "correct": 0,
+   "explanation": "لإنشاء نسخة جديدة (instance) من صنف نستخدم عملية خاصة تسمى المُنشئ (constructor) بصيغة <class-name>(<args>)، والوسائط تُستخدم لتهيئة الكائن.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "Methods such as p.getX() and p.getY() are called accessors because they:",
+   "options": [
+    "Create a new object from a class",
+    "Allow us to access information from the object",
+    "Change the position of the object on the screen",
+    "Delete the object from memory"
+   ],
+   "correct": 1,
+   "explanation": "الدوال مثل getX وgetY تسمى accessors لأنها تتيح الوصول إلى معلومات الكائن دون تغييرها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "What is the size of the default GraphWin?",
+   "options": [
+    "200 x 200 pixels",
+    "100 x 100 pixels",
+    "640 x 480 pixels",
+    "300 x 200 pixels"
+   ],
+   "correct": 0,
+   "explanation": "النافذة الافتراضية GraphWin حجمها 200 بكسل طولاً في 200 بكسل عرضاً، أي 40,000 بكسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "Where is the origin (0,0) in a default graphics window?",
+   "options": [
+    "The lower left corner",
+    "The center of the window",
+    "The lower right corner",
+    "The upper left corner"
+   ],
+   "correct": 3,
+   "explanation": "نقطة الأصل (0,0) في نافذة الرسوميات هي الزاوية العليا اليسرى، والزاوية السفلى اليمنى هي (199, 199).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "In a default graphics window, how do the x and y values change?",
+   "options": [
+    "x increases from right to left, and y increases from top to bottom",
+    "x increases from left to right, and y increases from bottom to top",
+    "x increases from right to left, and y increases from bottom to top",
+    "x increases from left to right, and y increases from top to bottom"
+   ],
+   "correct": 3,
+   "explanation": "الأصل في الزاوية العليا اليسرى والزاوية السفلى اليمنى (199, 199)، لذلك تزيد x من اليسار إلى اليمين، وتزيد y من الأعلى إلى الأسفل.\nتنبيه: تكتب الشرائح أن قيم X تزيد من اليمين إلى اليسار، وهذا لا يتفق مع موقع الأصل والزاوية (199, 199).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "What does win.setCoords(0.0, 0.0, 10.0, 10.0) do in the triangle program?",
+   "options": [
+    "Draws a square of side 10 in the window",
+    "Resizes the window to 10 by 10 pixels",
+    "Sets coordinates: (0,0) lower left, (10,10) upper right",
+    "Moves the window to position (10, 10) on the screen"
+   ],
+   "correct": 2,
+   "explanation": "الدالة setCoords تغيّر نظام الإحداثيات في النافذة، فتصبح الزاوية السفلى اليسرى (0,0) والزاوية العليا اليمنى (10,10)، دون تغيير حجم النافذة بالبكسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "What does win.getMouse() do?",
+   "options": [
+    "Waits for a click in the window and returns it as a Point",
+    "Draws the mouse pointer inside the graphics window",
+    "Returns True if the mouse is inside the window",
+    "Moves the mouse to the center of the window"
+   ],
+   "correct": 0,
+   "explanation": "عند استدعاء getMouse يتوقف البرنامج وينتظر نقرة الفأرة داخل النافذة، ثم يعيد موقع النقرة على شكل كائن Point.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "Which graphics object draws a box on the screen that gets keyboard input that the user can edit?",
+   "options": [
+    "Text",
+    "Point",
+    "Polygon",
+    "Entry"
+   ],
+   "correct": 3,
+   "explanation": "الكائن Entry يرسم صندوقاً على الشاشة لإدخال النص من لوحة المفاتيح، ويفهم setText وgetText مثل Text، مع فرق أن المستخدم يستطيع تعديل محتواه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L04-Q010",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "In event-driven programming, an event is:",
+   "options": [
+    "An object holding information about what the user just did",
+    "A loop that runs until the program window is closed",
+    "An error that occurs when the user clicks outside the graphics window",
+    "A comment that describes what a button does"
+   ],
+   "correct": 0,
+   "explanation": "الحدث (event) يتولد عند تحريك الفأرة أو النقر أو ضغط مفتاح، وهو كائن يغلّف معلومات عما حدث، ويُرسل إلى الجزء المناسب من البرنامج لمعالجته.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "Hlo",
+    "H l o",
+    "H e l",
+    "e l o"
+   ],
+   "correct": 1,
+   "explanation": "الفهرسة تبدأ من 0: greet[0]='H' وgreet[2]='l' وgreet[4]='o'، ويفصل print بين القيم بمسافة.\nتنبيه: تكتب الشرائح الناتج Hlo دون مسافات، لكن print يضع مسافة بين القيم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "b o",
+    "b B",
+    "H B",
+    "b Bob"
+   ],
+   "correct": 1,
+   "explanation": "الفهرسة السالبة تبدأ من اليمين: greet[-1] آخر حرف 'b'، وgreet[-3] الحرف الثالث من النهاية 'B'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "'Bob'",
+    "' Bo'",
+    "'o Bob'",
+    "' Bob'"
+   ],
+   "correct": 3,
+   "explanation": "التقطيع [5:9] يبدأ من الموقع 5، وهو المسافة، وينتهي قبل الموقع 9، فيعطي ' Bob' مع المسافة في أوله.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "o",
+    "b",
+    "Error: IndexError",
+    "B"
+   ],
+   "correct": 3,
+   "explanation": "x - 2 = 6، وgreet[6] هو الحرف 'B'، لأن المواقع 0 إلى 4 هي Hello، والموقع 5 مسافة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output of the username program?",
+   "options": [
+    "drostenko",
+    "donnarostenk",
+    "drosten",
+    "drostenk"
+   ],
+   "correct": 3,
+   "explanation": "اسم المستخدم هو الحرف الأول من الاسم الأول first[0]='d' مع أول 7 حروف من اسم العائلة last[:7]='rostenk'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "Mar",
+    "May",
+    "prM",
+    "Apr"
+   ],
+   "correct": 3,
+   "explanation": "pos = (4-1)*3 = 9، والتقطيع months[9:12] يعطي 'Apr'. وتذكر الشرائح أن هذه الطريقة تعمل فقط عندما تكون كل المخرجات بنفس الطول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q007",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "spam spam eggs eggs",
+    "spameggsspameggs",
+    "spamspameggseggs",
+    "Error: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "المعامل * يكرر النص (repetition)، والمعامل + يلصق النصوص (concatenation): 2 * \"spam\" ثم \"eggs\" * 2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q008",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "4 1 0",
+    "4 0 0",
+    "4 1 1",
+    "5 1 0"
+   ],
+   "correct": 0,
+   "explanation": "len تعيد عدد الحروف: \"spam\" فيه 4، والمسافة \" \" حرف واحد، والنص الفارغ \"\" طوله 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q009",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "5 0 1",
+    "4 -1 1",
+    "5 -1 7",
+    "5 -1 1"
+   ],
+   "correct": 3,
+   "explanation": "find تعيد موقع أول ظهور من اليسار، و-1 إذا لم يوجد: \"row\" يبدأ في الموقع 5، و\"Joe\" غير موجود، وأول \"o\" في الموقع 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q010",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "[32, 24, 25, 57]",
+    "['32,24,25,57']",
+    "['32', '24', '25', '57']",
+    "['32', ',', '24', ',', '25', ',', '57']"
+   ],
+   "correct": 2,
+   "explanation": "split(\",\") يقسم النص عند الفواصل، ويعيد قائمة من النصوص وليس أرقاماً، فتبقى القيم بين علامات اقتباس.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q011",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "-a-b-c-",
+    "abc-",
+    "['a', 'b', 'c']",
+    "a-b-c"
+   ],
+   "correct": 3,
+   "explanation": "s.join(list) يجمع عناصر القائمة النصية في نص واحد، ويستخدم s فاصلاً بينها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q012",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "Hello world Hello World",
+    "Hello World Hello world",
+    "HELLO WORLD Hello world",
+    "Hello World Hello World"
+   ],
+   "correct": 1,
+   "explanation": "title() يجعل الحرف الأول من كل كلمة كبيراً، أما capitalize() فيجعل الحرف الأول من النص كله فقط كبيراً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q013",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What is the output?",
+   "options": [
+    "[4, 6] [3, 6]",
+    "[1, 2, 3, 4] [1, 2, 1, 2, 1, 2]",
+    "[1, 2, 3, 4] [3, 6]",
+    "[[1, 2], [3, 4]] [1, 2, 1, 2, 1, 2]"
+   ],
+   "correct": 1,
+   "explanation": "القوائم تسلسلات مثل النصوص، فالمعامل + يلصق قائمتين، والمعامل * يكرر القائمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q014",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What is the output?",
+   "options": [
+    "[34, 0, 15, 10]",
+    "[34, 26, 0, 10]",
+    "[34, 26, 15, 10]",
+    "Error: TypeError"
+   ],
+   "correct": 1,
+   "explanation": "القوائم قابلة للتغيير (mutable)، فيمكن تغيير عنصر بالإسناد إلى موقعه: myList[2] هو العنصر الثالث 15، ويصبح 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q015",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: IndexError",
+    "Error: NameError",
+    "Error: ValueError",
+    "Error: TypeError"
+   ],
+   "correct": 3,
+   "explanation": "النصوص غير قابلة للتغيير (immutable)، فلا يمكن الإسناد إلى حرف داخلها، ويظهر TypeError: object doesn't support item assignment.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q016",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "What is the output?",
+   "options": [
+    "97 65",
+    "1 26",
+    "A a",
+    "65 97"
+   ],
+   "correct": 3,
+   "explanation": "ord تعيد الرمز الرقمي للحرف: ord(\"A\") = 65 وord(\"a\") = 97.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q017",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "What is the output?",
+   "options": [
+    "CS",
+    "67 83",
+    "cs",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "chr عكس ord، فهي تحوّل الرمز الرقمي إلى الحرف المقابل: 67 هو C و83 هو S.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q018",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "How many characters does the standard ASCII code define?",
+   "options": [
+    "127 characters, each with an 8-bit code",
+    "128 characters, each with a 7-bit code",
+    "256 characters, each with a 16-bit code",
+    "100,000 characters, like Unicode"
+   ],
+   "correct": 1,
+   "explanation": "نظام ASCII يعرّف 128 رمزاً من 0 إلى 127، وكل رمز يُمثَّل بسبعة بتات، أما Python فيدعم Unicode الذي يضم أكثر من 100,000 رمز.\nتنبيه: تكتب الشرائح أن ASCII يستخدم 127 رمزاً من ثمانية بتات، والصحيح 128 رمزاً من سبعة بتات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q019",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Which file method returns a list of the remaining lines in the file, each including its newline character?",
+   "options": [
+    "readline()",
+    "read()",
+    "split(\"\\n\")",
+    "readlines()"
+   ],
+   "correct": 3,
+   "explanation": "read() تعيد كل المحتوى المتبقي نصاً واحداً، وreadline() تعيد السطر التالي فقط، أما readlines() فتعيد قائمة بالأسطر المتبقية، وكل عنصر يتضمن رمز السطر الجديد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q020",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "What happens when you open an existing file with mode \"w\"?",
+   "options": [
+    "Its contents are wiped out",
+    "New data is added at its end",
+    "Python raises an error because the file exists",
+    "The file is opened for reading only"
+   ],
+   "correct": 0,
+   "explanation": "فتح ملف موجود للكتابة بالوضع \"w\" يمسح محتواه، وإذا لم يكن موجوداً يُنشأ ملف جديد، ولذلك تصفه الشرائح بأنه destructive AND creative.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q021",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Why must output files be closed?",
+   "options": [
+    "So the file can be opened again in read mode only",
+    "Because Python deletes unclosed files when the program ends",
+    "So the last buffer is flushed out to permanent storage",
+    "To convert all the data in the file to strings"
+   ],
+   "correct": 2,
+   "explanation": "البيانات تُكتب أولاً في مخزن مؤقت (buffer)، ولا تُنقل إلى القرص إلا عند امتلائه أو انتهاء البرنامج، لذلك يجب إغلاق الملفات حتى يُفرَّغ آخر buffer إلى التخزين الدائم ولا تضيع البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L05-Q022",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Which statement writes text into a file object named outfile?",
+   "options": [
+    "print(outfile, uname)",
+    "print(uname, file=outfile)",
+    "outfile = print(uname)",
+    "print(uname, sep=outfile, end=\"\\n\")"
+   ],
+   "correct": 1,
+   "explanation": "للكتابة في ملف مفتوح بالوضع \"w\" نضيف الوسيط file إلى print، فتظهر المخرجات في الملف كما كانت ستظهر على الشاشة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "According to the slides, what is the main benefit of using functions?",
+   "options": [
+    "They reduce duplicated code and make programs easier to maintain",
+    "They always make every program run faster than code that has no functions",
+    "They allow a program to work without any variables",
+    "They are required for a program to use loops"
+   ],
+   "correct": 0,
+   "explanation": "الدوال تقلل تكرار الشيفرة وتجعل البرامج أسهل فهماً وصيانة، وتسهل العمل الجماعي وإعادة الاستخدام والاختبار.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "How many times is \"Happy birthday to you!\" printed?",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "الدالة singFred تستدعي happy() ثلاث مرات، وتطبع سطر \"dear Fred\" مرة واحدة بنفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "When Python reaches a function call, which is the FIRST step of the four-step process?",
+   "options": [
+    "The body of the function is executed",
+    "Control returns to the point just after the call",
+    "The caller suspends execution at the point of the call",
+    "The function definition is checked for syntax errors"
+   ],
+   "correct": 2,
+   "explanation": "الخطوات الأربع: يتوقف البرنامج المستدعي عند نقطة الاستدعاء، ثم تُسند قيم الوسائط إلى المعاملات، ثم يُنفَّذ جسم الدالة حتى نهايته أو حتى return، ثم يعود التحكم إلى ما بعد الاستدعاء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "What is the output?",
+   "options": [
+    "helper main",
+    "main helper",
+    "Nothing is printed",
+    "main"
+   ],
+   "correct": 3,
+   "explanation": "تعريف الدالة لا يعني تنفيذها، فالدالة helper لم تُستدعَ، لذلك تُطبع main فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q005",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "Which statement is correct?",
+   "options": [
+    "Parameters appear in function calls; arguments appear in the function heading (def)",
+    "Arguments and parameters must always have the same names",
+    "Arguments appear in function calls; parameters appear in the function heading (def)",
+    "Parameters are values that the function prints to the screen"
+   ],
+   "correct": 2,
+   "explanation": "الوسائط (arguments) تظهر دائماً في استدعاء الدالة، والمعاملات (parameters) تظهر في رأس تعريفها بعد def، ولا يلزم أن تتطابق أسماؤها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q006",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What is the output?",
+   "options": [
+    "3 1",
+    "1 3",
+    "4 4",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "المطابقة بين الوسائط والمعاملات بالموقع: الأول للأول والثاني للثاني. فيصبح a = 1 وb = 3، وتُطبع b ثم a.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q007",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: SyntaxError",
+    "Error: NameError",
+    "It prints 1 None",
+    "Error: TypeError"
+   ],
+   "correct": 3,
+   "explanation": "عدد الوسائط يجب أن يساوي عدد المعاملات، والاستدعاء بوسيط واحد لدالة تحتاج اثنين يسبب TypeError عند التشغيل.\nتنبيه: تكتب الشرائح أن عدم التطابق يعطي syntax error، لكن Python يعطي TypeError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q008",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What is the output?",
+   "options": [
+    "6",
+    "5",
+    "None",
+    "Error: NameError"
+   ],
+   "correct": 1,
+   "explanation": "المعامل x داخل الدالة يستقبل قيمة الوسيط فقط، وإسناد قيمة جديدة إليه لا يغيّر المتغير n في البرنامج المستدعي، فيبقى 5.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q009",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "25",
+    "34",
+    "64",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "square(5) = 25 وsquare(3) = 9، والمجموع 34.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q010",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "The sum is 4 and the difference is 10",
+    "The sum is 10 and the difference is 4",
+    "The sum is (10, 4) and the difference is (10, 4)",
+    "Error: ValueError"
+   ],
+   "correct": 1,
+   "explanation": "يمكن أن تعيد الدالة أكثر من قيمة بكتابتها في return مفصولة بفاصلة، ونستقبلها بالإسناد المتزامن s, d = ...",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q011",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "1 2",
+    "2",
+    "None",
+    "1"
+   ],
+   "correct": 3,
+   "explanation": "عندما يصل Python إلى return يخرج من الدالة فوراً ويعيد التحكم إلى مكان الاستدعاء، فالسطر print(2) لا يُنفَّذ أبداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q012",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "How should a function that does NOT return a value, such as print_stars(25), be called?",
+   "options": [
+    "Only inside an assignment statement such as x = print_stars(25)",
+    "By its name with arguments as a separate statement",
+    "Only inside the condition of an if statement",
+    "It cannot be called without a return statement"
+   ],
+   "correct": 1,
+   "explanation": "الدالة التي لا تعيد قيمة تُستدعى باسمها ووسائطها في تعليمة مستقلة، أما التي تعيد قيمة فتُستدعى داخل تعليمة أخرى: إسناد أو print أو شرط if أو while.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L06-Q013",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "When designing a function, data that ONLY this function needs to know about should be:",
+   "options": [
+    "A local variable",
+    "A parameter",
+    "A return value",
+    "An argument in the call"
+   ],
+   "correct": 0,
+   "explanation": "تسأل الشرائح: هل تأتي المعلومة من دالة أخرى؟ فتكون parameter. وهل تذهب إلى دالة أخرى؟ فتكون parameter أو return value. وهل تحتاجها هذه الدالة فقط؟ فتكون متغيراً محلياً (local).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q001",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output?",
+   "options": [
+    "False False True",
+    "True False True",
+    "True True True",
+    "True False False"
+   ],
+   "correct": 1,
+   "explanation": "3 < 4 صحيح، و3*4 < 3+4 أي 12 < 7 خطأ، و\"Hello\" < \"hello\" صحيح لأن رمز الحرف الكبير H أصغر من رمز الحرف الصغير h.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q002",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "Which Python relational operator means \"not equal to\"?",
+   "options": [
+    "<>",
+    "=/=",
+    "!=",
+    "=!"
+   ],
+   "correct": 2,
+   "explanation": "عوامل المقارنة في Python: < و<= و== و>= و> و!=، والأخير يعني \"لا يساوي\". ولاحظ أن المساواة == وليست =.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q003",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output when celsius is 35?",
+   "options": [
+    "95.0 cold",
+    "95.0",
+    "95.0 hot cold",
+    "95.0 hot"
+   ],
+   "correct": 3,
+   "explanation": "fahrenheit = 9/5*35 + 32 = 95.0، والشرط الأول >= 90 صحيح فتُطبع hot، والشرط الثاني <= 30 خطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q004",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "In a simple (one-way) if statement, what happens when the condition is false?",
+   "options": [
+    "The body is skipped and the next statement after it runs",
+    "The program stops with an error",
+    "The body is executed once anyway",
+    "Python looks for an else clause and raises an error if none exists"
+   ],
+   "correct": 0,
+   "explanation": "في القرار البسيط (one-way decision) يُنفَّذ جسم if إذا كان الشرط صحيحاً فقط، وفي الحالتين ينتقل التحكم بعد ذلك إلى التعليمة التالية بعد if.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q005",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "Why do the slides call quadratic2.py (using only a simple if discrim >= 0) \"almost worse than the version that crashes\"?",
+   "options": [
+    "It prints the wrong roots for every input",
+    "It crashes with a ValueError for every input the user gives",
+    "It runs forever in an infinite loop",
+    "With a negative discriminant it prints nothing at all"
+   ],
+   "correct": 3,
+   "explanation": "عندما يكون المميز سالباً لا يُنفَّذ جسم if، فينتهي البرنامج دون أي رسالة، ولا يعرف المستخدم ما الخطأ. والحل if-else لطباعة رسالة في الحالة الأخرى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q006",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output?",
+   "options": [
+    "no roots",
+    "no roots done",
+    "roots done",
+    "done"
+   ],
+   "correct": 1,
+   "explanation": "الشرط discrim < 0 صحيح لأن 1 - 8 = -7، فيُنفَّذ جسم if ويُتخطى else، ثم تُنفَّذ التعليمة التي بعد if-else في الحالتين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q007",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "The keyword elif combines which two keywords?",
+   "options": [
+    "else followed immediately by if",
+    "else followed by while",
+    "if followed immediately by else",
+    "elif is not a combination of keywords"
+   ],
+   "correct": 0,
+   "explanation": "elif تدمج else متبوعة مباشرة بـ if في كلمة واحدة، وتغني عن تداخل if-else عدة مستويات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q008",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output?",
+   "options": [
+    "B",
+    "A",
+    "B C",
+    "C"
+   ],
+   "correct": 0,
+   "explanation": "يقيّم Python الشروط بالترتيب ويبحث عن أول شرط صحيح. 75 >= 90 خطأ، و75 >= 70 صحيح فتُطبع B، ثم يُتخطى باقي التركيب حتى لو كان 75 >= 50 صحيحاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q009",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "In an if-elif-else structure, what happens if there is no else and none of the conditions is true?",
+   "options": [
+    "The last elif block is executed",
+    "Python raises a SyntaxError",
+    "No indented block is executed",
+    "The first block is executed"
+   ],
+   "correct": 2,
+   "explanation": "الجزء else اختياري، وإذا لم يوجد ولم يتحقق أي شرط فقد لا يُنفَّذ أي جزء مزاح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q010",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output?",
+   "options": [
+    "double -1.0",
+    "two roots",
+    "no roots",
+    "double 1.0"
+   ],
+   "correct": 0,
+   "explanation": "المميز 4 - 4 = 0، فيتحقق شرط elif discrim == 0، والجذر المزدوج -b/(2a) = -2/2 = -1.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q011",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "Which strategy for finding the max of three values uses if-else statements nested inside each other and always makes exactly two comparisons?",
+   "options": [
+    "Compare each to all",
+    "Sequential processing with a loop",
+    "Calling the built-in max()",
+    "The decision tree"
+   ],
+   "correct": 3,
+   "explanation": "شجرة القرار (decision tree) تجري مقارنتين بالضبط مهما كان الترتيب، لكنها أعقد، ويحتاج إيجاد أكبر أربع قيم تداخلاً بثلاثة مستويات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q012",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output of this sequential processing code?",
+   "options": [
+    "4",
+    "7",
+    "4 9 7",
+    "9"
+   ],
+   "correct": 3,
+   "explanation": "المعالجة المتسلسلة: نعتبر x1 هو الأكبر، ثم نقارن كل قيمة به ونحدّثه إذا كانت أكبر. 9 > 4 فيصبح 9، و7 ليس أكبر من 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q013",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "ok error end",
+    "error end",
+    "ok end",
+    "ok"
+   ],
+   "correct": 2,
+   "explanation": "إذا لم يحدث خطأ في جسم try يُتخطى except، وينتقل التحكم إلى التعليمة التالية بعد try...except.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q014",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "No real roots",
+    "-1.0 -1.0",
+    "Error: ValueError",
+    "Nothing is printed"
+   ],
+   "correct": 0,
+   "explanation": "math.sqrt(-3) يسبب ValueError، فيلتقطه except ValueError وينفذ المعالج، فيطبع No real roots بدلاً من توقف البرنامج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q015",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "In a try statement with multiple except clauses, what does a bare except (with no error type) at the bottom do?",
+   "options": [
+    "Catches any error not matched by an earlier except",
+    "Runs only when no error occurs",
+    "Catches only SyntaxError",
+    "Re-raises the error so that the whole program crashes anyway"
+   ],
+   "correct": 0,
+   "explanation": "تعمل عبارات except المتعددة مثل elif، والعبارة except المجردة في النهاية تعمل مثل else، فتلتقط أي خطأ لم يطابق أي عبارة سابقة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q016",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "It prints: bad value",
+    "It prints nothing and continues",
+    "Error: ZeroDivisionError",
+    "Error: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "القسمة على صفر تسبب ZeroDivisionError، ولا توجد عبارة except مطابقة ولا except مجردة، لذلك يتوقف البرنامج ويبلّغ عن الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q017",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "ValueError",
+    "excObj",
+    "math domain error",
+    "No Real Roots"
+   ],
+   "correct": 2,
+   "explanation": "كتابة معرّف بعد نوع الخطأ (as excObj) تسند كائن الاستثناء الفعلي إلى ذلك المعرّف، وstr(excObj) يعطي نص رسالة الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L07-Q018",
+   "source": "trainer",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "Before exception handling, how might a function such as otherSqrt signal an error?",
+   "options": [
+    "By printing the word Error and continuing normally",
+    "By deleting the variables that caused the problem",
+    "By restarting the program from the beginning",
+    "By returning a special value such as -1"
+   ],
+   "correct": 3,
+   "explanation": "بعض الدوال تعيد قيمة خاصة لا يمكن أن تكون نتيجة صحيحة، مثل -1 من دالة جذر تربيعي، فيفحص البرنامج القيمة. وكثرة هذه الفحوص تعقّد الخوارزمية، ولهذا ظهرت معالجة الاستثناءات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q001",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "The while loop is called a pre-test loop because:",
+   "options": [
+    "The body always executes at least once before the condition is tested",
+    "It must always be preceded by a for loop",
+    "It tests the user's input before the program starts",
+    "The condition is tested first, so the body may never run"
+   ],
+   "correct": 3,
+   "explanation": "الشرط في while يُختبر أعلى الحلقة قبل الجسم، ولذلك تسمى pre-test loop، وإذا كان الشرط خاطئاً من البداية فلا يُنفَّذ الجسم أبداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q002",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is the output?",
+   "options": [
+    "0 1 2",
+    "0 1 2 3",
+    "1 2 3",
+    "0 1 2 3 4"
+   ],
+   "correct": 1,
+   "explanation": "i تبدأ بـ 0 وتزيد 1 في نهاية كل دورة، والحلقة تستمر ما دام i <= 3، فتطبع 0 و1 و2 و3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q003",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is wrong with this code?",
+   "options": [
+    "It prints nothing because the condition is false",
+    "It raises a NameError because i is not defined",
+    "It prints 0 to 10 and then stops",
+    "It never ends because i is never incremented"
+   ],
+   "correct": 3,
+   "explanation": "i تبقى 0 دائماً لأنها لا تزيد داخل الحلقة، فالشرط صحيح دائماً والحلقة لا تنتهي (infinite loop). وتقترح الشرائح الضغط على Ctrl+C للخروج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q004",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "Which statement correctly compares for and while loops?",
+   "options": [
+    "for is a definite loop; while is an indefinite loop",
+    "for is an indefinite loop; while is a definite loop",
+    "Both are definite loops with a fixed number of iterations",
+    "while handles the loop variable automatically, unlike for"
+   ],
+   "correct": 0,
+   "explanation": "for حلقة محددة (definite)، وعدد دوراتها معروف عند بدايتها. أما while فحلقة غير محددة (indefinite أو conditional)، تستمر حتى يتحقق شرط معين، ويدير المبرمج متغيرها بنفسه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q005",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is the output?",
+   "options": [
+    "4 4.5",
+    "4.5 4",
+    "4 4",
+    "4.5 4.5"
+   ],
+   "correct": 3,
+   "explanation": "في Python 3 المعامل / يعطي float دائماً، سواء بدأ المراكم بـ 0 أو 0.0، فالناتج 4.5 في الحالتين.\nتنبيه: تقول الشرائح إن sum يُهيّأ بـ 0.0 حتى يعطي sum/n عدداً عشرياً، وهذا كان ضرورياً في Python 2 فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q006",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In a sentinel loop, the sentinel is:",
+   "options": [
+    "A special value that marks the end of the data",
+    "The first data item, read before the loop starts",
+    "A counter that keeps track of how many items were entered",
+    "The variable that accumulates the sum of the data"
+   ],
+   "correct": 0,
+   "explanation": "الحلقة ذات القيمة الحارسة (sentinel loop) تعالج البيانات حتى تصل إلى قيمة خاصة تدل على النهاية، ويجب أن تكون مميزة عن البيانات لأنها لا تُعالج معها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q007",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In a sentinel loop, the first item is read before the loop starts. This is called:",
+   "options": [
+    "The post-test",
+    "Input validation",
+    "The priming read",
+    "The accumulator"
+   ],
+   "correct": 2,
+   "explanation": "يُقرأ العنصر الأول قبل بدء الحلقة لتشغيل العملية، ويسمى priming read. وإذا كان العنصر الأول هو القيمة الحارسة تنتهي الحلقة دون معالجة أي بيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q008",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "What is the output of this sentinel loop?",
+   "options": [
+    "23.333333333333332 3",
+    "30.0 2",
+    "30.0 3",
+    "60.0 2"
+   ],
+   "correct": 1,
+   "explanation": "القيمة الحارسة هنا أي عدد سالب. تُعالج 20 و40 فقط، فـ sum = 60.0 وcount = 2، والمتوسط 30.0. والقيمة -1 لا تُعالج، وما بعدها لا يُقرأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q009",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In the interactive loop, why is the condition while moredata[0] == 'y' used?",
+   "options": [
+    "It accepts any answer starting with y, like yes or yeah",
+    "It accepts only the exact word yes",
+    "It stops the loop as soon as the user enters any negative number",
+    "It counts how many numbers the user has entered"
+   ],
+   "correct": 0,
+   "explanation": "فحص الحرف الأول moredata[0] يقبل أي إجابة تبدأ بـ y مثل y وyes وyeah وyup، ويُهيّأ moredata بـ \"yes\" قبل الحلقة لتدخلها أول مرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q010",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "What is the output?",
+   "options": [
+    "3 2",
+    "2 3",
+    "5 2",
+    "2 2"
+   ],
+   "correct": 0,
+   "explanation": "الحلقة الخارجية تمر على كل سطر، والداخلية تمر على كل رقم في السطر. فيها سطران، الأول فيه 3 أرقام والثاني رقمان، أي 5 أرقام بالمجموع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q011",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the order of precedence of the Boolean operators, from high to low?",
+   "options": [
+    "and, or, not",
+    "or, and, not",
+    "not, or, and",
+    "not, and, or"
+   ],
+   "correct": 3,
+   "explanation": "أولوية العوامل المنطقية من الأعلى للأدنى: not ثم and ثم or. لذلك a or not b and c يكافئ (a or ((not b) and c)).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q012",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "True",
+    "None",
+    "False",
+    "Error: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "التعبير يكافئ a or ((not b) and c). not True = False، وFalse and True = False، وFalse or False = False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q013",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "When is P and Q true?",
+   "options": [
+    "When at least one of P or Q is true",
+    "When P and Q have different values",
+    "Only when both P and Q are true",
+    "When both P and Q are false"
+   ],
+   "correct": 2,
+   "explanation": "جدول الحقيقة لـ and: يكون صحيحاً فقط عندما يكون الطرفان صحيحين. أما or فيكون صحيحاً إذا كان أحد الطرفين على الأقل صحيحاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q014",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "Why is number set to -1 before this input validation loop?\n\nnumber = -1\nwhile number < 0:\n    number = eval(input(\"Enter a positive number: \"))",
+   "options": [
+    "Because -1 is the sentinel that ends the input",
+    "To count how many invalid numbers were entered",
+    "To make the loop body run at least once",
+    "Because eval() needs a starting value"
+   ],
+   "correct": 2,
+   "explanation": "Python لا يملك حلقة تختبر الشرط في النهاية (post-test loop)، فنهيئ الشرط بقيمة تضمن دخول الحلقة مرة واحدة على الأقل، وهي -1 هنا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q015",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "False",
+    "True",
+    "Y",
+    "n"
+   ],
+   "correct": 2,
+   "explanation": "التعبير يُقرأ (response[0] == \"y\") or (\"Y\"). الطرف الأول False، فيعيد or الطرف الثاني \"Y\"، وأي نص غير فارغ يُعتبر صحيحاً، فالشرط صحيح دائماً، وهذا خطأ شائع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L08-Q016",
+   "source": "trainer",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "False chocolate",
+    " chocolate",
+    "vanilla chocolate",
+    "vanilla vanilla"
+   ],
+   "correct": 2,
+   "explanation": "النص الفارغ يُعتبر False وأي نص غير فارغ يُعتبر True. فـ \"\" or \"vanilla\" يعطي القيمة الافتراضية vanilla، و\"chocolate\" or \"vanilla\" يعطي chocolate.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q001",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "Collectively, the instance variables and methods of an object are called its:",
+   "options": [
+    "Attributes",
+    "Parameters",
+    "Constructors",
+    "Modules"
+   ],
+   "correct": 0,
+   "explanation": "المعلومات تُخزن في الكائن في متغيرات النسخة (instance variables)، والعمليات تسمى methods، ومجموعهما يسمى خصائص الكائن (attributes).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q002",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "Which statement best describes a class?",
+   "options": [
+    "A description of what its instances will know and do",
+    "A single object stored in a variable",
+    "A function that returns a value",
+    "A library module such as math or graphics that you import"
+   ],
+   "correct": 0,
+   "explanation": "الصنف (class) وصف لما تعرفه نسخه وما تفعله، وكل كائن نسخة (instance) من صنف ما، والصنف يحدد خصائصه. ويمكن تشبيه الصنف بمصنع لإنتاج النسخ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q003",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "What does myCircle = Circle(Point(0,0), 20) do?",
+   "options": [
+    "Draws a circle of radius 20 centered at (0, 0) in the graphics window",
+    "Defines a new class called myCircle",
+    "Creates a Circle object and makes myCircle refer to it",
+    "Moves an existing circle to the point (0, 0)"
+   ],
+   "correct": 2,
+   "explanation": "هذه التعليمة تستدعي المنشئ (constructor) لإنشاء نسخة جديدة من Circle، وتخزن مرجعاً إليها في myCircle، وتستخدم الوسائط لتهيئة متغيرات النسخة center وradius. والرسم يحتاج draw(win).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q004",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "4500 145",
+    "145 4500",
+    "290 4500",
+    "4500 290"
+   ],
+   "correct": 3,
+   "explanation": "المساحة x*y = 100*45 = 4500، والمحيط 2*x + 2*y = 200 + 90 = 290.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q005",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "2250.0",
+    "1125.0",
+    "4500",
+    "562.5"
+   ],
+   "correct": 1,
+   "explanation": "scaleSize(0.5) يضرب كلاً من x وy في 0.5، فيصبحان 50.0 و22.5، والمساحة 1125.0، أي ربع المساحة الأصلية وليس نصفها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q006",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "In the Shape class, which method is called automatically when Shape(100, 45) is executed?",
+   "options": [
+    "__init__",
+    "area",
+    "scaleSize",
+    "main"
+   ],
+   "correct": 0,
+   "explanation": "الدالة __init__ هي المنشئ (constructor) في Python، وتُستدعى تلقائياً عند إنشاء كائن جديد، وتهيئ متغيرات النسخة self.x وself.y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q007",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "In the Shape class, what does self refer to?",
+   "options": [
+    "The class Shape itself",
+    "The object on which the method is being called",
+    "The first argument passed when calling Shape(100, 45)",
+    "A global variable shared by all objects"
+   ],
+   "correct": 1,
+   "explanation": "self هو المعامل الأول في كل method، ويشير إلى الكائن الذي استُدعيت عليه الدالة، وبه نصل إلى متغيرات النسخة مثل self.x وself.y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L09-Q008",
+   "source": "trainer",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "2 10",
+    "10 10",
+    "10 2",
+    "2 2"
+   ],
+   "correct": 2,
+   "explanation": "لكل كائن نسخته الخاصة من متغيرات النسخة، فتغيير a.x لا يؤثر في b.x.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q001",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "According to the slides, the three principles of the OO approach are:",
+   "options": [
+    "Analysis, Design, Testing",
+    "Syntax, Semantics, Debugging",
+    "Encapsulation, Polymorphism, Inheritance",
+    "Recursion, Iteration, Selection, Sequence"
+   ],
+   "correct": 2,
+   "explanation": "تقوم البرمجة الكائنية (OO) على ثلاثة مبادئ: التغليف (Encapsulation)، وتعدد الأشكال (Polymorphism)، والوراثة (Inheritance).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q002",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "In class Square(Shape):, which class is the superclass?",
+   "options": [
+    "Square",
+    "Shape",
+    "Both Square and Shape",
+    "Neither; this is not inheritance"
+   ],
+   "correct": 1,
+   "explanation": "الصنف الجديد الذي يستعير السلوك يسمى subclass وهو Square، والصنف الذي يُستعار منه يسمى superclass وهو Shape.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q003",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "16 16",
+    "16 8",
+    "8 16",
+    "Error: AttributeError"
+   ],
+   "correct": 0,
+   "explanation": "Square يرث area وperimeter من Shape، ومنشئه يجعل x = y = 4. فالمساحة 4*4 = 16، والمحيط 2*4 + 2*4 = 16.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q004",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "32 24",
+    "16 28",
+    "32 48",
+    "32 28"
+   ],
+   "correct": 3,
+   "explanation": "DoubleSquare(4) يجعل x = 8 وy = 4. المساحة الموروثة 8*4 = 32، والمحيط المعاد تعريفه 2*8 + 3*4 = 28.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q005",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "32 16.0",
+    "32 32",
+    "16 8.0",
+    "32 8.0"
+   ],
+   "correct": 3,
+   "explanation": "DoubleSquare(4) يجعل x = 8 وy = 4 والمساحة 32. والدالة scaleSize موروثة من Shape، فتضرب x وy في 0.5، فيصبحان 4.0 و2.0 والمساحة 8.0.\nتنبيه: في main() بالشرائح استُدعيت yourSquare.scaleSize(0.5) بدلاً من twoSquare، ولذلك طُبعت المساحة الجديدة 32 دون تغيير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q006",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "Literally, polymorphism means:",
+   "options": [
+    "Many forms",
+    "One form",
+    "Many classes",
+    "Hidden data"
+   ],
+   "correct": 0,
+   "explanation": "تعدد الأشكال (polymorphism) معناه حرفياً \"أشكال كثيرة\"، أي أن ما يفعله الكائن عند استدعاء method يعتمد على نوعه أو صنفه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q007",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "In the loop for obj in objects: obj.draw(win), where objects holds Circles, Rectangles and Polygons, which draw method is executed?",
+   "options": [
+    "The draw method of the first object only",
+    "A single draw method defined in the loop",
+    "The draw method of each object's own class",
+    "The draw method of the GraphWin class for every object"
+   ],
+   "correct": 2,
+   "explanation": "بفضل تعدد الأشكال، عندما يكون obj دائرة تُنفَّذ draw الخاصة بصنف Circle، وعندما يكون مستطيلاً تُنفَّذ draw الخاصة بـ Rectangle، فالسطر الواحد قد يستدعي دوالاً مختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L10-Q008",
+   "source": "trainer",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "What is the output?",
+   "options": [
+    "6 6",
+    "8 8",
+    "8 9",
+    "9 8"
+   ],
+   "correct": 2,
+   "explanation": "السطر الواحد s.perimeter() يستدعي دالة مختلفة حسب صنف الكائن، وهذا هو تعدد الأشكال. الكائن Shape(2, 2) يستخدم دالة Shape فيعطي 2*2 + 2*2 = 8، والكائن Tri(3, 3) يستخدم دالته المعاد تعريفها فيعطي 3*3 = 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q001",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "A description of something that refers to itself is called:",
+   "options": [
+    "A recursive definition",
+    "A circular loop",
+    "An accumulator",
+    "A nested decision tree"
+   ],
+   "correct": 0,
+   "explanation": "التعريف الذي يشير إلى نفسه يسمى تعريفاً عودياً (recursive definition)، مثل n! = n(n-1)!.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q002",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "In the recursive definition of factorial, 0! = 1 is called:",
+   "options": [
+    "The recursive case",
+    "The base case",
+    "The accumulator",
+    "The loop index"
+   ],
+   "correct": 1,
+   "explanation": "الحالة 0! = 1 لا تعتمد على تعريف المضروب نفسه، وتسمى الحالة الأساسية (base case). وبفضلها لا يكون التعريف دائرياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q003",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "Which two characteristics do all good recursive definitions have?",
+   "options": [
+    "A while loop, and a counter that decreases each time",
+    "Exactly one parameter, and a return value that is always of type int",
+    "Base cases, and every chain of calls ends at one of them",
+    "A global variable, and a call to another function"
+   ],
+   "correct": 2,
+   "explanation": "كل تعريف عودي جيد له حالة أساسية واحدة أو أكثر لا تُطبق فيها العودية، وكل سلسلة استدعاءات تنتهي في النهاية عند حالة أساسية. وأبسط طريقة لذلك أن يعمل كل استدعاء على نسخة أصغر من المسألة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q004",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "According to the slides, which statement about recursion and iteration is true?",
+   "options": [
+    "Recursion can only be used for computing factorials",
+    "Loops are always simpler and faster than recursion for every problem",
+    "Python does not allow a function to call itself",
+    "Anything done with a loop can be done with recursion"
+   ],
+   "correct": 3,
+   "explanation": "تذكر الشرائح أن أي شيء يُنجز بحلقة يمكن إنجازه بدالة عودية بسيطة، وأن بعض اللغات تعتمد العودية فقط، وأن بعض المسائل سهلة بالعودية وصعبة بالحلقات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q005",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "24",
+    "10",
+    "6",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "fact(4) = 4 * fact(3) = 4 * 3 * fact(2) = 4 * 3 * 2 * fact(1) = 4 * 3 * 2 * 1 * fact(0) = 24.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q006",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "1 1 2 3 5 8",
+    "0 1 1 2 3 5",
+    "1 2 3 5 8 13",
+    "1 1 2 4 8 16"
+   ],
+   "correct": 0,
+   "explanation": "متتالية فيبوناتشي تبدأ بـ 1 و1، وكل عدد بعدها مجموع العددين قبله. والحالة الأساسية n < 3 تعيد 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q007",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "8",
+    "21",
+    "13",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "loopfib تبدأ بـ curr = prev = 1، وتدور n-2 = 5 مرات، والإسناد المتزامن يحسب القيمتين الجديدتين معاً. القيم: 2، 3، 5، 8، 13.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q008",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "When a recursive function calls itself, what happens to its local variables and parameters?",
+   "options": [
+    "All calls share one copy, so each call overwrites the previous values",
+    "Each call gets its own copies of locals and parameters",
+    "The local variables become global variables after the first call",
+    "Python forbids local variables inside recursive functions"
+   ],
+   "correct": 1,
+   "explanation": "كل استدعاء للدالة يبدأ من جديد بنسخه الخاصة من المتغيرات المحلية والمعاملات، ولذلك لا يتداخل n في fact(4) مع n في fact(3).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q009",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "Why does the loop in loopfib(n) execute only n-2 times?",
+   "options": [
+    "Because range() always skips its first two values",
+    "Because the first two values are already known to be 1",
+    "Because the last two Fibonacci numbers are not needed in the result",
+    "Because n-2 is the base case of the recursion"
+   ],
+   "correct": 1,
+   "explanation": "أول قيمتين في المتتالية (1 و1) معروفتان مسبقاً، فتحسب الحلقة القيم من الثالثة إلى n، أي n-2 دورة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-L11-Q010",
+   "source": "trainer",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "3 2 1 go",
+    "1 2 3 go",
+    "go 3 2 1",
+    "3 2 1 0 go"
+   ],
+   "correct": 0,
+   "explanation": "الدالة تفحص الحالة الأساسية أولاً (n == 0)، فإن لم تتحقق تطبع n ثم تستدعي نفسها بـ n-1. فتُطبع 3 ثم 2 ثم 1، وعند 0 تُطبع go.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "According to the slides, a modern computer is best defined as:",
+   "options": [
+    "A machine that performs one fixed task that is wired into its hardware circuits",
+    "A device that only displays information that a user types on the keyboard",
+    "A machine that stores and manipulates information under a changeable program",
+    "A collection of programs and files that can run without any need for physical hardware"
+   ],
+   "correct": 2,
+   "explanation": "تعرّف الشرائح الحاسوب الحديث بأنه آلة تخزن المعلومات وتعالجها تحت سيطرة برنامج قابل للتغيير (changeable program). فالآلة تبقى كما هي، وتغيير البرنامج يجعلها تؤدي مهمة مختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "Dijkstra said: \"Computers are to computer science what telescopes are to astronomy.\" What does this mean?",
+   "options": [
+    "Computer science is mainly the study of how to build and repair computers",
+    "Astronomy and computer science use exactly the same scientific methods",
+    "Computers are less important in science today than telescopes once were",
+    "CS studies what can be computed; the computer is only a tool"
+   ],
+   "correct": 3,
+   "explanation": "معنى المقولة أن علم الحاسوب ليس دراسة الأجهزة نفسها، بل دراسة العمليات التي يمكن وصفها وحسابها (What can be computed?). والحاسوب أداة، كما أن التلسكوب أداة لعالم الفلك.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "الحاسوب والبرنامج وعلم الحاسوب",
+   "question": "When a problem is too complex for precise mathematical analysis, computer scientists build a system that simulates it and study its behavior. This technique is called:",
+   "options": [
+    "Analysis",
+    "Experimentation",
+    "Design",
+    "Desk checking by hand"
+   ],
+   "correct": 1,
+   "explanation": "تذكر الشرائح ثلاث تقنيات: Design بتصميم خوارزمية تحل المسألة، وAnalysis بفحص الخوارزميات رياضياً، وExperimentation حين تكون المسألة معقدة جداً على التحليل الدقيق، فنبني نظاماً يحاكيها وندرس سلوكه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "Main memory (RAM) is described as \"volatile\". This means:",
+   "options": [
+    "It can only be read and never written to by programs",
+    "It is slower than the hard drive but much cheaper",
+    "Its contents are lost when the power is interrupted",
+    "It keeps data permanently after the computer is turned off"
+   ],
+   "correct": 2,
+   "explanation": "الذاكرة الرئيسية RAM سريعة لكنها متطايرة (volatile)، أي أن محتواها يضيع عند انقطاع الكهرباء. أما التخزين الثانوي (secondary storage) فهو دائم لكنه أبطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "Which storage can the CPU access directly?",
+   "options": [
+    "The hard disk drive",
+    "Main memory (RAM)",
+    "An optical disc such as a DVD",
+    "A USB flash memory stick"
+   ],
+   "correct": 1,
+   "explanation": "تنص الشرائح على أن وحدة المعالجة المركزية CPU لا تصل مباشرة إلا إلى المعلومات المخزنة في الذاكرة الرئيسية RAM. والبرامج والبيانات الموجودة على وسائط التخزين الثانوي تُنقل إلى RAM أولاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "How many bits make up one byte?",
+   "options": [
+    "2",
+    "10",
+    "8",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "البايت (byte) يتكون من 8 بتات (bits)، وكل بت قيمته 0 أو 1، ومحتوى خلايا الذاكرة يُعبَّر عنه بالشيفرة الثنائية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "مكونات العتاد (CPU, RAM, Storage)",
+   "question": "According to the units of capacity in the slides, one Gigabyte equals:",
+   "options": [
+    "2^20 bytes",
+    "2^30 bytes",
+    "2^10 bytes",
+    "2^40 bytes"
+   ],
+   "correct": 1,
+   "explanation": "الوحدات في الشرائح: Kilobyte = 2^10، وMegabyte = 2^20، وGigabyte = 2^30، وTerabyte = 2^40، وPetabyte = 2^50، وExabyte = 2^60 بايت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "In a programming language, the precise meaning of a structure (what it does) is called its:",
+   "options": [
+    "Syntax",
+    "Source code",
+    "Semantics",
+    "Machine language"
+   ],
+   "correct": 2,
+   "explanation": "لكل تركيب في لغة البرمجة شكل دقيق يسمى syntax، وهو قواعد الكتابة من إملاء وترتيب وعلامات ترقيم، ومعنى دقيق يسمى semantics، وهو ما يفعله التركيب عند تنفيذه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "Which statement about a compiler is correct?",
+   "options": [
+    "It analyzes and executes the source code one instruction at a time",
+    "It translates the whole program to machine language without running it",
+    "It must be present every time the translated program is executed",
+    "It can only be used with low-level languages such as assembly or machine code"
+   ],
+   "correct": 1,
+   "explanation": "المترجم compiler يحوّل البرنامج كاملاً إلى لغة الآلة، ولا ينفّذ الشيفرة. أما المفسّر interpreter فيحلل التعليمات وينفذها واحدة تلو الأخرى، ويلزم وجوده مع الشيفرة المصدرية في كل تشغيل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "Why do compiled programs generally run faster than interpreted ones?",
+   "options": [
+    "The translation of the source code happens only once",
+    "They are always written in a lower-level language than Python",
+    "The interpreter checks the syntax of every line twice",
+    "Compiled programs do not need any main memory to run"
+   ],
+   "correct": 0,
+   "explanation": "البرامج المترجمة (compiled) أسرع عادة لأن ترجمة الشيفرة المصدرية تحدث مرة واحدة فقط. أما المفسَّرة فتُترجم في كل تشغيل، لكنها أكثر مرونة لأنها تُطوَّر وتُشغَّل تفاعلياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q011",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "لغات البرمجة والترجمة (Compiler, Interpreter)",
+   "question": "In an IDE, which tool gets the machine code into RAM so it can be run?",
+   "options": [
+    "The editor",
+    "The loader",
+    "The debugger",
+    "The translator"
+   ],
+   "correct": 1,
+   "explanation": "مكونات بيئة التطوير IDE في الشرائح: المترجم (compiler أو interpreter)، والمحرر editor لإنشاء الملفات النصية، والمحمّل loader لنقل شيفرة الآلة إلى RAM لتشغيلها، ومصحح الأخطاء debugger.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q012",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "In Python, lines that start with # are:",
+   "options": [
+    "Comments that Python ignores",
+    "Function definitions",
+    "Statements that print to the screen",
+    "Names of module files"
+   ],
+   "correct": 0,
+   "explanation": "الأسطر التي تبدأ بالرمز # تسمى تعليقات (comments)، وهي مكتوبة لقارئ البشر، ويتجاهلها Python من الرمز # حتى نهاية السطر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q013",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "How does Python identify the body of a loop?",
+   "options": [
+    "Through curly braces { }",
+    "Through indentation",
+    "Through the keyword end",
+    "Through a semicolon after each line"
+   ],
+   "correct": 1,
+   "explanation": "يحدد Python جسم الحلقة (body of the loop) بالإزاحة (indentation)، فالأسطر المزاحة تحت سطر for هي ما يتكرر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L01-Q014",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "Computers and Programs",
+   "topic": "داخل برنامج Python",
+   "question": "What is printed by this version of the stars program, where num is set to 5?",
+   "options": [
+    "*****",
+    "*",
+    "5",
+    "*\n**\n***\n****\n*****"
+   ],
+   "correct": 0,
+   "explanation": "يبدأ المتغير stars نصاً فارغاً، وتضيف الحلقة \"*\" في كل دورة، فيصبح 5 نجوم. ثم تُطبع النتيجة مرة واحدة بعد انتهاء الحلقة لأن print غير مزاحة داخلها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "In the software development process, which stage describes exactly WHAT the program will do (inputs, outputs and their relationship) without worrying about HOW?",
+   "options": [
+    "Create a Design",
+    "Implement the Design",
+    "Test/Debug the Program",
+    "Determine Specifications"
+   ],
+   "correct": 3,
+   "explanation": "مرحلة تحديد المواصفات (Determine Specifications) تصف ما سيفعله البرنامج بدقة: المدخلات والمخرجات والعلاقة بينها، دون الاهتمام بكيفية العمل. أما الكيفية فتُعالج في مرحلة التصميم (Create a Design).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "Locating and fixing errors (bugs) found while trying out a program is called:",
+   "options": [
+    "Debugging",
+    "Maintenance",
+    "Specification",
+    "Implementation"
+   ],
+   "correct": 0,
+   "explanation": "في مرحلة Test/Debug نجرب البرنامج، وإذا وُجدت أخطاء (bugs) نحدد مكانها ونصلحها، وهذه العملية تسمى debugging.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "According to the slides, in the real world which stage uses about two thirds of the time spent on a program?",
+   "options": [
+    "Analyzing the problem",
+    "Maintaining the program",
+    "Implementing the design",
+    "Writing the pseudocode"
+   ],
+   "correct": 1,
+   "explanation": "تذكر الشرائح أن صيانة البرنامج (Maintain the Program) تستهلك في الواقع نحو ثلثي الوقت المبذول على البرنامج، لأن معظم البرامج لا تنتهي بل تتطور مع احتياجات المستخدمين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "مراحل تطوير البرمجيات",
+   "question": "What is pseudocode?",
+   "options": [
+    "A low-level binary code that the CPU executes directly",
+    "Precise English that describes what a program does, step by step",
+    "Comments placed at the top of a Python file",
+    "A Python program that has been written but has not been tested or debugged yet"
+   ],
+   "correct": 1,
+   "explanation": "الشيفرة الزائفة (pseudocode) لغة إنجليزية دقيقة تصف ما يفعله البرنامج خطوة بخطوة، وتسمح بالتركيز على الخوارزمية بدلاً من لغة البرمجة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "Which of the following is a VALID Python identifier?",
+   "options": [
+    "taxRateY2K",
+    "2000TaxRate",
+    "Age-Of-Cat",
+    "age#"
+   ],
+   "correct": 0,
+   "explanation": "يجب أن يبدأ المعرّف (identifier) بحرف أو شرطة سفلية _، ويليه أي تسلسل من الحروف والأرقام والشرطات السفلية. لذلك 2000TaxRate خطأ لأنه يبدأ برقم، وAge-Of-Cat وage# خطأ بسبب الرمزين - و#.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "Are Spam, spam and spAm the same identifier in Python?",
+   "options": [
+    "Yes, Python ignores the case of letters in identifiers",
+    "Only Spam and spam are the same; spAm is different",
+    "No, identifiers are case sensitive, so these are three names",
+    "No, because mixed-case identifiers are not allowed in Python"
+   ],
+   "correct": 2,
+   "explanation": "المعرّفات في Python حساسة لحالة الأحرف (case sensitive)، ولذلك فإن Spam وspam وspAm أسماء صحيحة ومختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "What is printed by this code from the slides?",
+   "options": [
+    "18",
+    "18.0",
+    "19.0",
+    "2.0"
+   ],
+   "correct": 1,
+   "explanation": "الأقواس أولاً: (5+3)=8 و(5-1)=4، ثم 8/4 = 2.0، ثم 20 - 2.0 = 18.0. والقسمة بالمعامل / تعطي float دائماً في Python 3.\nتنبيه: تكتب الشرائح الناتج 18، لكن Python 3 يطبع 18.0 لأن ناتج / عدد عشري.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "المعرّفات والتعبيرات (Identifiers, Expressions)",
+   "question": "What error do you get when you try to use a variable that has not been assigned a value?",
+   "options": [
+    "Error: TypeError",
+    "Error: NameError",
+    "Error: ValueError",
+    "Error: SyntaxError"
+   ],
+   "correct": 1,
+   "explanation": "عند استخدام متغير لم تُسند إليه قيمة يظهر الخطأ NameError، مثل print(spam) في الشرائح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "34 7",
+    "3, 4, 7",
+    "347",
+    "3 4 7"
+   ],
+   "correct": 3,
+   "explanation": "الوسيط end=\" \" يجعل المؤشر يبقى على نفس السطر بعد طباعة 3 4، فتُطبع 7 بعدها على السطر نفسه. ويفصل print بين القيم بمسافة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What does a bare print() statement do?",
+   "options": [
+    "It causes a SyntaxError",
+    "It prints a blank line",
+    "It prints the word None",
+    "It prints the last value printed again"
+   ],
+   "correct": 1,
+   "explanation": "تعليمة print() بدون وسائط تطبع سطراً فارغاً. وتعليمات print المتتالية تطبع على أسطر منفصلة ما لم نستخدم end=.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q011",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "3 4",
+    "4 3",
+    "4 4",
+    "3 3"
+   ],
+   "correct": 1,
+   "explanation": "الإسناد المتزامن (simultaneous assignment) يحسب كل القيم على اليمين أولاً، ثم يسندها إلى المتغيرات على اليسار. لذلك x, y = y, x يبدّل القيمتين دون متغير مؤقت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q012",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output of this attempt to swap x and y?",
+   "options": [
+    "4 3",
+    "4 4",
+    "3 3",
+    "3 4"
+   ],
+   "correct": 1,
+   "explanation": "السطر x = y يجعل x تساوي 4 وتضيع القيمة 3، ثم y = x تجعل y تساوي 4 أيضاً. لذلك تذكر الشرائح أن هذه الطريقة لا تبدّل القيمتين، وأن الحل متغير مؤقت أو x, y = y, x.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q013",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الإخراج والإسناد (print, Assignment)",
+   "question": "What is the output?",
+   "options": [
+    "1",
+    "8",
+    "7",
+    "0"
+   ],
+   "correct": 1,
+   "explanation": "يمكن إعادة إسناد المتغير عدة مرات، والقيمة الجديدة تحل محل القديمة. بعد myVar = 7 يصبح myVar + 1 = 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q014",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "What is the output?",
+   "options": [
+    "1 3 5 7",
+    "2 6 10 14",
+    "1 9 25",
+    "1 9 25 49"
+   ],
+   "correct": 3,
+   "explanation": "متغير الحلقة odd يأخذ كل قيمة من القائمة بالترتيب، ويُطبع مربعها: 1 و9 و25 و49.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q015",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "Why is the for loop called a definite loop?",
+   "options": [
+    "It always executes exactly ten times unless a break is used",
+    "Python knows exactly how many iterations to do when the loop starts",
+    "Its body can contain only one statement",
+    "It stops only when the user enters a special value called the sentinel"
+   ],
+   "correct": 1,
+   "explanation": "الحلقة المحددة (definite loop) تُنفَّذ عدداً محدداً من المرات، أي أن Python يعرف عدد الدورات عند بدء الحلقة، وهو عدد عناصر التسلسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L02-Q016",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "Writing Simple Programs",
+   "topic": "الحلقة المحددة والأخطاء",
+   "question": "Which type of error is caused by a faulty algorithm and is NOT detected by the interpreter?",
+   "options": [
+    "Syntax errors",
+    "NameError exceptions",
+    "Logic (semantic) errors",
+    "Indentation and spelling errors"
+   ],
+   "correct": 2,
+   "explanation": "الأخطاء المنطقية (logic أو semantic errors) سببها خوارزمية خاطئة، ولا يكتشفها المفسّر، بل تُكتشف بالاختبار فقط. أما أخطاء الصياغة (syntax errors) فيبلّغ عنها المفسّر ولا يعمل البرنامج بوجودها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "<class 'int'>",
+    "<class 'str'>",
+    "<class 'number'>",
+    "<class 'float'>"
+   ],
+   "correct": 3,
+   "explanation": "الرقم الذي يحتوي على نقطة عشرية يكون float حتى لو كان الجزء الكسري صفراً، فالقيمة 3.0 من النوع float.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "3",
+    "3.3333333333333335",
+    "3.0",
+    "1.0"
+   ],
+   "correct": 2,
+   "explanation": "المعامل // يعطي ناتج القسمة الصحيحة، لكن نوع الناتج يتبع نوع المعاملات، فالقسمة بين عددين float تعطي 3.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "3 3",
+    "3.33 1",
+    "3 1",
+    "1 3"
+   ],
+   "correct": 2,
+   "explanation": "10 // 3 = 3 لأن 3 تدخل في 10 ثلاث مرات، والباقي 10 % 3 = 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "Which operation on two ints does NOT produce an int?",
+   "options": [
+    "10 // 2",
+    "10 % 2",
+    "10 * 2",
+    "10 / 2"
+   ],
+   "correct": 3,
+   "explanation": "العمليات على الأعداد الصحيحة تعطي int، والعمليات على float تعطي float، باستثناء القسمة /، فهي تعطي float دائماً، فناتج 10 / 2 هو 5.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "Why do the slides recommend using an int whenever possible?",
+   "options": [
+    "Because float only stores an approximation of the real number",
+    "Because int values can store any fractional part exactly",
+    "Because float values cannot be negative in Python",
+    "Because arithmetic on float values always raises errors in Python 3"
+   ],
+   "correct": 0,
+   "explanation": "النوع float يخزن تقريباً فقط للعدد الحقيقي، وليس قيمة دقيقة، ولذلك تنصح الشرائح باستخدام int كلما أمكن، خاصة للعدّ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "الأنواع الرقمية والعمليات (int, float)",
+   "question": "What is the output?",
+   "options": [
+    "17 False",
+    "16 True",
+    "17 True",
+    "18 True"
+   ],
+   "correct": 2,
+   "explanation": "العلاقة a = (a//b)*b + (a%b) صحيحة دائماً: 17 // 5 = 3، و3*5 = 15، و17 % 5 = 2، والمجموع 17.\nتنبيه: تكتب الشرائح العلاقة (a/b)(b)، والمقصود القسمة الصحيحة //.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "مكتبة math",
+   "question": "Which line correctly computes a square root using the math library?",
+   "options": [
+    "import math, then sqrt.math(x)",
+    "import sqrt, then math(x)",
+    "import math, then math.sqrt(x)",
+    "No import is needed: sqrt(x)"
+   ],
+   "correct": 2,
+   "explanation": "لاستخدام المكتبة نكتب import math، ثم نستدعي الدالة بصيغة النقطة (dot notation) math.sqrt(x).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "مكتبة math",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: ValueError",
+    "Error: TypeError",
+    "Error: NameError",
+    "Error: ZeroDivisionError"
+   ],
+   "correct": 0,
+   "explanation": "المميز b*b - 4*a*c = 4 - 12 = -8 سالب، ولا يقبل math.sqrt عدداً سالباً، فيظهر ValueError: math domain error.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "What is the output?",
+   "options": [
+    "[5, 7, 9, 11]",
+    "[5, 6, 7, 8, 9]",
+    "[5, 7, 9]",
+    "[7, 9]"
+   ],
+   "correct": 2,
+   "explanation": "range(start, n, step) يبدأ من start ويزيد بمقدار step حتى ما قبل n: 5 ثم 7 ثم 9، ولا يصل إلى 10.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "What is the output?",
+   "options": [
+    "24",
+    "60",
+    "0",
+    "120"
+   ],
+   "correct": 3,
+   "explanation": "range(5, 1, -1) يعطي 5 و4 و3 و2، والمُراكم fact يبدأ بـ 1، فالناتج 5*4*3*2 = 120.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q011",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "In the factorial accumulator, why is fact initialized to 1 and not 0?",
+   "options": [
+    "Python does not allow a variable to start with 0",
+    "Because the loop starts counting from 1",
+    "Multiplying by 0 would make the result always 0",
+    "Because range() cannot generate the number 0"
+   ],
+   "correct": 2,
+   "explanation": "يُهيّأ المراكم بقيمة لا تغيّر الناتج. في الضرب هذه القيمة 1، فلو بدأ fact بـ 0 لكان الناتج صفراً دائماً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q012",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "المُراكم والدالة range",
+   "question": "To count up from 2 to n (including n) for the factorial, which range is used?",
+   "options": [
+    "range(2, n)",
+    "range(n, 2)",
+    "range(1, n-1)",
+    "range(2, n+1)"
+   ],
+   "correct": 3,
+   "explanation": "range لا يشمل القيمة النهائية، ولذلك نستخدم range(2, n+1) لتصل الحلقة إلى n.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q013",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "How does Python 3 handle very large integers such as 100!?",
+   "options": [
+    "It raises an OverflowError when a value exceeds 32 bits",
+    "It converts the result to a float automatically and loses the exact digits",
+    "It stores only the last 32 bits of the value",
+    "Ints grow as needed and stay exact, at a cost of speed and memory"
+   ],
+   "correct": 3,
+   "explanation": "حجم int في Python غير ثابت، فهو يتوسع ليحمل أي قيمة. فنحصل على قيم كبيرة جداً ودقيقة مثل 100!، على حساب السرعة والذاكرة. أما OverflowError فكان في إصدارات قديمة مثل Python 1.5.2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q014",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "What is the output?",
+   "options": [
+    "4 4",
+    "3 4",
+    "3 3",
+    "4 3"
+   ],
+   "correct": 1,
+   "explanation": "int() يحذف الجزء العشري دون تقريب فيعطي 3، أما round() فيقرّب لأقرب عدد صحيح فيعطي 4.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L03-Q015",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "Computing with Numbers",
+   "topic": "حدود int وتحويل الأنواع",
+   "question": "What is the output?",
+   "options": [
+    "7.0",
+    "7",
+    "5.02",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "في التعبيرات المختلطة يحوّل Python الأعداد الصحيحة int إلى float، فيصبح 5.0 + 2.0 = 7.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "According to the slides, an object:",
+   "options": [
+    "Contains only data and cannot perform any operation on it",
+    "Is a passive value that other functions manipulate",
+    "Combines data and operations: it knows and does stuff",
+    "Is another name for a variable of type int"
+   ],
+   "correct": 2,
+   "explanation": "الكائن (object) نوع بيانات نشط يجمع بين البيانات والعمليات، فهو يعرف أشياء (contain data) ويفعل أشياء (have operations)، والكائنات تتفاعل بإرسال رسائل لبعضها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "To create a new instance of a class, such as p = Point(50, 100), we use a special operation called:",
+   "options": [
+    "A constructor",
+    "An accessor",
+    "A mutator",
+    "An event handler"
+   ],
+   "correct": 0,
+   "explanation": "لإنشاء نسخة جديدة (instance) من صنف نستخدم عملية خاصة تسمى المُنشئ (constructor) بصيغة <class-name>(<args>)، والوسائط تُستخدم لتهيئة الكائن.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الكائنات والمُنشئ (Objects, Constructor)",
+   "question": "Methods such as p.getX() and p.getY() are called accessors because they:",
+   "options": [
+    "Create a new object from a class",
+    "Allow us to access information from the object",
+    "Change the position of the object on the screen",
+    "Delete the object from memory"
+   ],
+   "correct": 1,
+   "explanation": "الدوال مثل getX وgetY تسمى accessors لأنها تتيح الوصول إلى معلومات الكائن دون تغييرها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "What is the size of the default GraphWin?",
+   "options": [
+    "200 x 200 pixels",
+    "100 x 100 pixels",
+    "640 x 480 pixels",
+    "300 x 200 pixels"
+   ],
+   "correct": 0,
+   "explanation": "النافذة الافتراضية GraphWin حجمها 200 بكسل طولاً في 200 بكسل عرضاً، أي 40,000 بكسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "Where is the origin (0,0) in a default graphics window?",
+   "options": [
+    "The lower left corner",
+    "The center of the window",
+    "The lower right corner",
+    "The upper left corner"
+   ],
+   "correct": 3,
+   "explanation": "نقطة الأصل (0,0) في نافذة الرسوميات هي الزاوية العليا اليسرى، والزاوية السفلى اليمنى هي (199, 199).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "In a default graphics window, how do the x and y values change?",
+   "options": [
+    "x increases from right to left, and y increases from top to bottom",
+    "x increases from left to right, and y increases from bottom to top",
+    "x increases from right to left, and y increases from bottom to top",
+    "x increases from left to right, and y increases from top to bottom"
+   ],
+   "correct": 3,
+   "explanation": "الأصل في الزاوية العليا اليسرى والزاوية السفلى اليمنى (199, 199)، لذلك تزيد x من اليسار إلى اليمين، وتزيد y من الأعلى إلى الأسفل.\nتنبيه: تكتب الشرائح أن قيم X تزيد من اليمين إلى اليسار، وهذا لا يتفق مع موقع الأصل والزاوية (199, 199).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "نافذة الرسوميات والإحداثيات (GraphWin)",
+   "question": "What does win.setCoords(0.0, 0.0, 10.0, 10.0) do in the triangle program?",
+   "options": [
+    "Draws a square of side 10 in the window",
+    "Resizes the window to 10 by 10 pixels",
+    "Sets coordinates: (0,0) lower left, (10,10) upper right",
+    "Moves the window to position (10, 10) on the screen"
+   ],
+   "correct": 2,
+   "explanation": "الدالة setCoords تغيّر نظام الإحداثيات في النافذة، فتصبح الزاوية السفلى اليسرى (0,0) والزاوية العليا اليمنى (10,10)، دون تغيير حجم النافذة بالبكسل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "What does win.getMouse() do?",
+   "options": [
+    "Waits for a click in the window and returns it as a Point",
+    "Draws the mouse pointer inside the graphics window",
+    "Returns True if the mouse is inside the window",
+    "Moves the mouse to the center of the window"
+   ],
+   "correct": 0,
+   "explanation": "عند استدعاء getMouse يتوقف البرنامج وينتظر نقرة الفأرة داخل النافذة، ثم يعيد موقع النقرة على شكل كائن Point.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "Which graphics object draws a box on the screen that gets keyboard input that the user can edit?",
+   "options": [
+    "Text",
+    "Point",
+    "Polygon",
+    "Entry"
+   ],
+   "correct": 3,
+   "explanation": "الكائن Entry يرسم صندوقاً على الشاشة لإدخال النص من لوحة المفاتيح، ويفهم setText وgetText مثل Text، مع فرق أن المستخدم يستطيع تعديل محتواه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "Objects and Graphics",
+   "topic": "الرسوميات التفاعلية (getMouse, Entry)",
+   "question": "In event-driven programming, an event is:",
+   "options": [
+    "An object holding information about what the user just did",
+    "A loop that runs until the program window is closed",
+    "An error that occurs when the user clicks outside the graphics window",
+    "A comment that describes what a button does"
+   ],
+   "correct": 0,
+   "explanation": "الحدث (event) يتولد عند تحريك الفأرة أو النقر أو ضغط مفتاح، وهو كائن يغلّف معلومات عما حدث، ويُرسل إلى الجزء المناسب من البرنامج لمعالجته.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "Hlo",
+    "H l o",
+    "H e l",
+    "e l o"
+   ],
+   "correct": 1,
+   "explanation": "الفهرسة تبدأ من 0: greet[0]='H' وgreet[2]='l' وgreet[4]='o'، ويفصل print بين القيم بمسافة.\nتنبيه: تكتب الشرائح الناتج Hlo دون مسافات، لكن print يضع مسافة بين القيم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "b o",
+    "b B",
+    "H B",
+    "b Bob"
+   ],
+   "correct": 1,
+   "explanation": "الفهرسة السالبة تبدأ من اليمين: greet[-1] آخر حرف 'b'، وgreet[-3] الحرف الثالث من النهاية 'B'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "'Bob'",
+    "' Bo'",
+    "'o Bob'",
+    "' Bob'"
+   ],
+   "correct": 3,
+   "explanation": "التقطيع [5:9] يبدأ من الموقع 5، وهو المسافة، وينتهي قبل الموقع 9، فيعطي ' Bob' مع المسافة في أوله.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "o",
+    "b",
+    "Error: IndexError",
+    "B"
+   ],
+   "correct": 3,
+   "explanation": "x - 2 = 6، وgreet[6] هو الحرف 'B'، لأن المواقع 0 إلى 4 هي Hello، والموقع 5 مسافة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output of the username program?",
+   "options": [
+    "drostenko",
+    "donnarostenk",
+    "drosten",
+    "drostenk"
+   ],
+   "correct": 3,
+   "explanation": "اسم المستخدم هو الحرف الأول من الاسم الأول first[0]='d' مع أول 7 حروف من اسم العائلة last[:7]='rostenk'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الفهرسة والتقطيع (Indexing, Slicing)",
+   "question": "What is the output?",
+   "options": [
+    "Mar",
+    "May",
+    "prM",
+    "Apr"
+   ],
+   "correct": 3,
+   "explanation": "pos = (4-1)*3 = 9، والتقطيع months[9:12] يعطي 'Apr'. وتذكر الشرائح أن هذه الطريقة تعمل فقط عندما تكون كل المخرجات بنفس الطول.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "spam spam eggs eggs",
+    "spameggsspameggs",
+    "spamspameggseggs",
+    "Error: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "المعامل * يكرر النص (repetition)، والمعامل + يلصق النصوص (concatenation): 2 * \"spam\" ثم \"eggs\" * 2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "4 1 0",
+    "4 0 0",
+    "4 1 1",
+    "5 1 0"
+   ],
+   "correct": 0,
+   "explanation": "len تعيد عدد الحروف: \"spam\" فيه 4، والمسافة \" \" حرف واحد، والنص الفارغ \"\" طوله 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "5 0 1",
+    "4 -1 1",
+    "5 -1 7",
+    "5 -1 1"
+   ],
+   "correct": 3,
+   "explanation": "find تعيد موقع أول ظهور من اليسار، و-1 إذا لم يوجد: \"row\" يبدأ في الموقع 5، و\"Joe\" غير موجود، وأول \"o\" في الموقع 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "[32, 24, 25, 57]",
+    "['32,24,25,57']",
+    "['32', '24', '25', '57']",
+    "['32', ',', '24', ',', '25', ',', '57']"
+   ],
+   "correct": 2,
+   "explanation": "split(\",\") يقسم النص عند الفواصل، ويعيد قائمة من النصوص وليس أرقاماً، فتبقى القيم بين علامات اقتباس.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q011",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "-a-b-c-",
+    "abc-",
+    "['a', 'b', 'c']",
+    "a-b-c"
+   ],
+   "correct": 3,
+   "explanation": "s.join(list) يجمع عناصر القائمة النصية في نص واحد، ويستخدم s فاصلاً بينها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q012",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "عمليات النصوص ودوالها (String Methods)",
+   "question": "What is the output?",
+   "options": [
+    "Hello world Hello World",
+    "Hello World Hello world",
+    "HELLO WORLD Hello world",
+    "Hello World Hello World"
+   ],
+   "correct": 1,
+   "explanation": "title() يجعل الحرف الأول من كل كلمة كبيراً، أما capitalize() فيجعل الحرف الأول من النص كله فقط كبيراً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q013",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What is the output?",
+   "options": [
+    "[4, 6] [3, 6]",
+    "[1, 2, 3, 4] [1, 2, 1, 2, 1, 2]",
+    "[1, 2, 3, 4] [3, 6]",
+    "[[1, 2], [3, 4]] [1, 2, 1, 2, 1, 2]"
+   ],
+   "correct": 1,
+   "explanation": "القوائم تسلسلات مثل النصوص، فالمعامل + يلصق قائمتين، والمعامل * يكرر القائمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q014",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What is the output?",
+   "options": [
+    "[34, 0, 15, 10]",
+    "[34, 26, 0, 10]",
+    "[34, 26, 15, 10]",
+    "Error: TypeError"
+   ],
+   "correct": 1,
+   "explanation": "القوائم قابلة للتغيير (mutable)، فيمكن تغيير عنصر بالإسناد إلى موقعه: myList[2] هو العنصر الثالث 15، ويصبح 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q015",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "القوائم وقابلية التغيير (Lists)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: IndexError",
+    "Error: NameError",
+    "Error: ValueError",
+    "Error: TypeError"
+   ],
+   "correct": 3,
+   "explanation": "النصوص غير قابلة للتغيير (immutable)، فلا يمكن الإسناد إلى حرف داخلها، ويظهر TypeError: object doesn't support item assignment.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q016",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "What is the output?",
+   "options": [
+    "97 65",
+    "1 26",
+    "A a",
+    "65 97"
+   ],
+   "correct": 3,
+   "explanation": "ord تعيد الرمز الرقمي للحرف: ord(\"A\") = 65 وord(\"a\") = 97.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q017",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "What is the output?",
+   "options": [
+    "CS",
+    "67 83",
+    "cs",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "chr عكس ord، فهي تحوّل الرمز الرقمي إلى الحرف المقابل: 67 هو C و83 هو S.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q018",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الترميز (ord, chr)",
+   "question": "How many characters does the standard ASCII code define?",
+   "options": [
+    "127 characters, each with an 8-bit code",
+    "128 characters, each with a 7-bit code",
+    "256 characters, each with a 16-bit code",
+    "100,000 characters, like Unicode"
+   ],
+   "correct": 1,
+   "explanation": "نظام ASCII يعرّف 128 رمزاً من 0 إلى 127، وكل رمز يُمثَّل بسبعة بتات، أما Python فيدعم Unicode الذي يضم أكثر من 100,000 رمز.\nتنبيه: تكتب الشرائح أن ASCII يستخدم 127 رمزاً من ثمانية بتات، والصحيح 128 رمزاً من سبعة بتات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q019",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Which file method returns a list of the remaining lines in the file, each including its newline character?",
+   "options": [
+    "readline()",
+    "read()",
+    "split(\"\\n\")",
+    "readlines()"
+   ],
+   "correct": 3,
+   "explanation": "read() تعيد كل المحتوى المتبقي نصاً واحداً، وreadline() تعيد السطر التالي فقط، أما readlines() فتعيد قائمة بالأسطر المتبقية، وكل عنصر يتضمن رمز السطر الجديد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q020",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "What happens when you open an existing file with mode \"w\"?",
+   "options": [
+    "Its contents are wiped out",
+    "New data is added at its end",
+    "Python raises an error because the file exists",
+    "The file is opened for reading only"
+   ],
+   "correct": 0,
+   "explanation": "فتح ملف موجود للكتابة بالوضع \"w\" يمسح محتواه، وإذا لم يكن موجوداً يُنشأ ملف جديد، ولذلك تصفه الشرائح بأنه destructive AND creative.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q021",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Why must output files be closed?",
+   "options": [
+    "So the file can be opened again in read mode only",
+    "Because Python deletes unclosed files when the program ends",
+    "So the last buffer is flushed out to permanent storage",
+    "To convert all the data in the file to strings"
+   ],
+   "correct": 2,
+   "explanation": "البيانات تُكتب أولاً في مخزن مؤقت (buffer)، ولا تُنقل إلى القرص إلا عند امتلائه أو انتهاء البرنامج، لذلك يجب إغلاق الملفات حتى يُفرَّغ آخر buffer إلى التخزين الدائم ولا تضيع البيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L05-Q022",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "Sequences: Strings, Lists, and Files",
+   "topic": "الملفات (Files)",
+   "question": "Which statement writes text into a file object named outfile?",
+   "options": [
+    "print(outfile, uname)",
+    "print(uname, file=outfile)",
+    "outfile = print(uname)",
+    "print(uname, sep=outfile, end=\"\\n\")"
+   ],
+   "correct": 1,
+   "explanation": "للكتابة في ملف مفتوح بالوضع \"w\" نضيف الوسيط file إلى print، فتظهر المخرجات في الملف كما كانت ستظهر على الشاشة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "According to the slides, what is the main benefit of using functions?",
+   "options": [
+    "They reduce duplicated code and make programs easier to maintain",
+    "They always make every program run faster than code that has no functions",
+    "They allow a program to work without any variables",
+    "They are required for a program to use loops"
+   ],
+   "correct": 0,
+   "explanation": "الدوال تقلل تكرار الشيفرة وتجعل البرامج أسهل فهماً وصيانة، وتسهل العمل الجماعي وإعادة الاستخدام والاختبار.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "How many times is \"Happy birthday to you!\" printed?",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "الدالة singFred تستدعي happy() ثلاث مرات، وتطبع سطر \"dear Fred\" مرة واحدة بنفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "When Python reaches a function call, which is the FIRST step of the four-step process?",
+   "options": [
+    "The body of the function is executed",
+    "Control returns to the point just after the call",
+    "The caller suspends execution at the point of the call",
+    "The function definition is checked for syntax errors"
+   ],
+   "correct": 2,
+   "explanation": "الخطوات الأربع: يتوقف البرنامج المستدعي عند نقطة الاستدعاء، ثم تُسند قيم الوسائط إلى المعاملات، ثم يُنفَّذ جسم الدالة حتى نهايته أو حتى return، ثم يعود التحكم إلى ما بعد الاستدعاء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "فائدة الدوال وتعريفها واستدعاؤها",
+   "question": "What is the output?",
+   "options": [
+    "helper main",
+    "main helper",
+    "Nothing is printed",
+    "main"
+   ],
+   "correct": 3,
+   "explanation": "تعريف الدالة لا يعني تنفيذها، فالدالة helper لم تُستدعَ، لذلك تُطبع main فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "Which statement is correct?",
+   "options": [
+    "Parameters appear in function calls; arguments appear in the function heading (def)",
+    "Arguments and parameters must always have the same names",
+    "Arguments appear in function calls; parameters appear in the function heading (def)",
+    "Parameters are values that the function prints to the screen"
+   ],
+   "correct": 2,
+   "explanation": "الوسائط (arguments) تظهر دائماً في استدعاء الدالة، والمعاملات (parameters) تظهر في رأس تعريفها بعد def، ولا يلزم أن تتطابق أسماؤها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What is the output?",
+   "options": [
+    "3 1",
+    "1 3",
+    "4 4",
+    "Error: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "المطابقة بين الوسائط والمعاملات بالموقع: الأول للأول والثاني للثاني. فيصبح a = 1 وb = 3، وتُطبع b ثم a.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "Error: SyntaxError",
+    "Error: NameError",
+    "It prints 1 None",
+    "Error: TypeError"
+   ],
+   "correct": 3,
+   "explanation": "عدد الوسائط يجب أن يساوي عدد المعاملات، والاستدعاء بوسيط واحد لدالة تحتاج اثنين يسبب TypeError عند التشغيل.\nتنبيه: تكتب الشرائح أن عدم التطابق يعطي syntax error، لكن Python يعطي TypeError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "المعاملات والوسائط (Parameters, Arguments)",
+   "question": "What is the output?",
+   "options": [
+    "6",
+    "5",
+    "None",
+    "Error: NameError"
+   ],
+   "correct": 1,
+   "explanation": "المعامل x داخل الدالة يستقبل قيمة الوسيط فقط، وإسناد قيمة جديدة إليه لا يغيّر المتغير n في البرنامج المستدعي، فيبقى 5.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q009",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "25",
+    "34",
+    "64",
+    "16"
+   ],
+   "correct": 1,
+   "explanation": "square(5) = 25 وsquare(3) = 9، والمجموع 34.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q010",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "The sum is 4 and the difference is 10",
+    "The sum is 10 and the difference is 4",
+    "The sum is (10, 4) and the difference is (10, 4)",
+    "Error: ValueError"
+   ],
+   "correct": 1,
+   "explanation": "يمكن أن تعيد الدالة أكثر من قيمة بكتابتها في return مفصولة بفاصلة، ونستقبلها بالإسناد المتزامن s, d = ...",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q011",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "What is the output?",
+   "options": [
+    "1 2",
+    "2",
+    "None",
+    "1"
+   ],
+   "correct": 3,
+   "explanation": "عندما يصل Python إلى return يخرج من الدالة فوراً ويعيد التحكم إلى مكان الاستدعاء، فالسطر print(2) لا يُنفَّذ أبداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q012",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "How should a function that does NOT return a value, such as print_stars(25), be called?",
+   "options": [
+    "Only inside an assignment statement such as x = print_stars(25)",
+    "By its name with arguments as a separate statement",
+    "Only inside the condition of an if statement",
+    "It cannot be called without a return statement"
+   ],
+   "correct": 1,
+   "explanation": "الدالة التي لا تعيد قيمة تُستدعى باسمها ووسائطها في تعليمة مستقلة، أما التي تعيد قيمة فتُستدعى داخل تعليمة أخرى: إسناد أو print أو شرط if أو while.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L06-Q013",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "Defining Functions",
+   "topic": "إعادة القيم (return)",
+   "question": "When designing a function, data that ONLY this function needs to know about should be:",
+   "options": [
+    "A local variable",
+    "A parameter",
+    "A return value",
+    "An argument in the call"
+   ],
+   "correct": 0,
+   "explanation": "تسأل الشرائح: هل تأتي المعلومة من دالة أخرى؟ فتكون parameter. وهل تذهب إلى دالة أخرى؟ فتكون parameter أو return value. وهل تحتاجها هذه الدالة فقط؟ فتكون متغيراً محلياً (local).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q001",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output?",
+   "options": [
+    "False False True",
+    "True False True",
+    "True True True",
+    "True False False"
+   ],
+   "correct": 1,
+   "explanation": "3 < 4 صحيح، و3*4 < 3+4 أي 12 < 7 خطأ، و\"Hello\" < \"hello\" صحيح لأن رمز الحرف الكبير H أصغر من رمز الحرف الصغير h.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q002",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "Which Python relational operator means \"not equal to\"?",
+   "options": [
+    "<>",
+    "=/=",
+    "!=",
+    "=!"
+   ],
+   "correct": 2,
+   "explanation": "عوامل المقارنة في Python: < و<= و== و>= و> و!=، والأخير يعني \"لا يساوي\". ولاحظ أن المساواة == وليست =.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q003",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output when celsius is 35?",
+   "options": [
+    "95.0 cold",
+    "95.0",
+    "95.0 hot cold",
+    "95.0 hot"
+   ],
+   "correct": 3,
+   "explanation": "fahrenheit = 9/5*35 + 32 = 95.0، والشرط الأول >= 90 صحيح فتُطبع hot، والشرط الثاني <= 30 خطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q004",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "In a simple (one-way) if statement, what happens when the condition is false?",
+   "options": [
+    "The body is skipped and the next statement after it runs",
+    "The program stops with an error",
+    "The body is executed once anyway",
+    "Python looks for an else clause and raises an error if none exists"
+   ],
+   "correct": 0,
+   "explanation": "في القرار البسيط (one-way decision) يُنفَّذ جسم if إذا كان الشرط صحيحاً فقط، وفي الحالتين ينتقل التحكم بعد ذلك إلى التعليمة التالية بعد if.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q005",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "Why do the slides call quadratic2.py (using only a simple if discrim >= 0) \"almost worse than the version that crashes\"?",
+   "options": [
+    "It prints the wrong roots for every input",
+    "It crashes with a ValueError for every input the user gives",
+    "It runs forever in an infinite loop",
+    "With a negative discriminant it prints nothing at all"
+   ],
+   "correct": 3,
+   "explanation": "عندما يكون المميز سالباً لا يُنفَّذ جسم if، فينتهي البرنامج دون أي رسالة، ولا يعرف المستخدم ما الخطأ. والحل if-else لطباعة رسالة في الحالة الأخرى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q006",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار البسيط والثنائي (if, if-else)",
+   "question": "What is the output?",
+   "options": [
+    "no roots",
+    "no roots done",
+    "roots done",
+    "done"
+   ],
+   "correct": 1,
+   "explanation": "الشرط discrim < 0 صحيح لأن 1 - 8 = -7، فيُنفَّذ جسم if ويُتخطى else، ثم تُنفَّذ التعليمة التي بعد if-else في الحالتين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q007",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "The keyword elif combines which two keywords?",
+   "options": [
+    "else followed immediately by if",
+    "else followed by while",
+    "if followed immediately by else",
+    "elif is not a combination of keywords"
+   ],
+   "correct": 0,
+   "explanation": "elif تدمج else متبوعة مباشرة بـ if في كلمة واحدة، وتغني عن تداخل if-else عدة مستويات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q008",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output?",
+   "options": [
+    "B",
+    "A",
+    "B C",
+    "C"
+   ],
+   "correct": 0,
+   "explanation": "يقيّم Python الشروط بالترتيب ويبحث عن أول شرط صحيح. 75 >= 90 خطأ، و75 >= 70 صحيح فتُطبع B، ثم يُتخطى باقي التركيب حتى لو كان 75 >= 50 صحيحاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q009",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "In an if-elif-else structure, what happens if there is no else and none of the conditions is true?",
+   "options": [
+    "The last elif block is executed",
+    "Python raises a SyntaxError",
+    "No indented block is executed",
+    "The first block is executed"
+   ],
+   "correct": 2,
+   "explanation": "الجزء else اختياري، وإذا لم يوجد ولم يتحقق أي شرط فقد لا يُنفَّذ أي جزء مزاح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q010",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output?",
+   "options": [
+    "double -1.0",
+    "two roots",
+    "no roots",
+    "double 1.0"
+   ],
+   "correct": 0,
+   "explanation": "المميز 4 - 4 = 0، فيتحقق شرط elif discrim == 0، والجذر المزدوج -b/(2a) = -2/2 = -1.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q011",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "Which strategy for finding the max of three values uses if-else statements nested inside each other and always makes exactly two comparisons?",
+   "options": [
+    "Compare each to all",
+    "Sequential processing with a loop",
+    "Calling the built-in max()",
+    "The decision tree"
+   ],
+   "correct": 3,
+   "explanation": "شجرة القرار (decision tree) تجري مقارنتين بالضبط مهما كان الترتيب، لكنها أعقد، ويحتاج إيجاد أكبر أربع قيم تداخلاً بثلاثة مستويات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q012",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "القرار المتعدد (if-elif-else)",
+   "question": "What is the output of this sequential processing code?",
+   "options": [
+    "4",
+    "7",
+    "4 9 7",
+    "9"
+   ],
+   "correct": 3,
+   "explanation": "المعالجة المتسلسلة: نعتبر x1 هو الأكبر، ثم نقارن كل قيمة به ونحدّثه إذا كانت أكبر. 9 > 4 فيصبح 9، و7 ليس أكبر من 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q013",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "ok error end",
+    "error end",
+    "ok end",
+    "ok"
+   ],
+   "correct": 2,
+   "explanation": "إذا لم يحدث خطأ في جسم try يُتخطى except، وينتقل التحكم إلى التعليمة التالية بعد try...except.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q014",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "No real roots",
+    "-1.0 -1.0",
+    "Error: ValueError",
+    "Nothing is printed"
+   ],
+   "correct": 0,
+   "explanation": "math.sqrt(-3) يسبب ValueError، فيلتقطه except ValueError وينفذ المعالج، فيطبع No real roots بدلاً من توقف البرنامج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q015",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "In a try statement with multiple except clauses, what does a bare except (with no error type) at the bottom do?",
+   "options": [
+    "Catches any error not matched by an earlier except",
+    "Runs only when no error occurs",
+    "Catches only SyntaxError",
+    "Re-raises the error so that the whole program crashes anyway"
+   ],
+   "correct": 0,
+   "explanation": "تعمل عبارات except المتعددة مثل elif، والعبارة except المجردة في النهاية تعمل مثل else، فتلتقط أي خطأ لم يطابق أي عبارة سابقة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q016",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What happens when this code runs?",
+   "options": [
+    "It prints: bad value",
+    "It prints nothing and continues",
+    "Error: ZeroDivisionError",
+    "Error: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "القسمة على صفر تسبب ZeroDivisionError، ولا توجد عبارة except مطابقة ولا except مجردة، لذلك يتوقف البرنامج ويبلّغ عن الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q017",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "What is the output?",
+   "options": [
+    "ValueError",
+    "excObj",
+    "math domain error",
+    "No Real Roots"
+   ],
+   "correct": 2,
+   "explanation": "كتابة معرّف بعد نوع الخطأ (as excObj) تسند كائن الاستثناء الفعلي إلى ذلك المعرّف، وstr(excObj) يعطي نص رسالة الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L07-Q018",
+   "source": "bank",
+   "lecture": 7,
+   "lecture_title": "Decision Structures",
+   "topic": "معالجة الاستثناءات (try, except)",
+   "question": "Before exception handling, how might a function such as otherSqrt signal an error?",
+   "options": [
+    "By printing the word Error and continuing normally",
+    "By deleting the variables that caused the problem",
+    "By restarting the program from the beginning",
+    "By returning a special value such as -1"
+   ],
+   "correct": 3,
+   "explanation": "بعض الدوال تعيد قيمة خاصة لا يمكن أن تكون نتيجة صحيحة، مثل -1 من دالة جذر تربيعي، فيفحص البرنامج القيمة. وكثرة هذه الفحوص تعقّد الخوارزمية، ولهذا ظهرت معالجة الاستثناءات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q001",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "The while loop is called a pre-test loop because:",
+   "options": [
+    "The body always executes at least once before the condition is tested",
+    "It must always be preceded by a for loop",
+    "It tests the user's input before the program starts",
+    "The condition is tested first, so the body may never run"
+   ],
+   "correct": 3,
+   "explanation": "الشرط في while يُختبر أعلى الحلقة قبل الجسم، ولذلك تسمى pre-test loop، وإذا كان الشرط خاطئاً من البداية فلا يُنفَّذ الجسم أبداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q002",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is the output?",
+   "options": [
+    "0 1 2",
+    "0 1 2 3",
+    "1 2 3",
+    "0 1 2 3 4"
+   ],
+   "correct": 1,
+   "explanation": "i تبدأ بـ 0 وتزيد 1 في نهاية كل دورة، والحلقة تستمر ما دام i <= 3، فتطبع 0 و1 و2 و3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q003",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is wrong with this code?",
+   "options": [
+    "It prints nothing because the condition is false",
+    "It raises a NameError because i is not defined",
+    "It prints 0 to 10 and then stops",
+    "It never ends because i is never incremented"
+   ],
+   "correct": 3,
+   "explanation": "i تبقى 0 دائماً لأنها لا تزيد داخل الحلقة، فالشرط صحيح دائماً والحلقة لا تنتهي (infinite loop). وتقترح الشرائح الضغط على Ctrl+C للخروج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q004",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "Which statement correctly compares for and while loops?",
+   "options": [
+    "for is a definite loop; while is an indefinite loop",
+    "for is an indefinite loop; while is a definite loop",
+    "Both are definite loops with a fixed number of iterations",
+    "while handles the loop variable automatically, unlike for"
+   ],
+   "correct": 0,
+   "explanation": "for حلقة محددة (definite)، وعدد دوراتها معروف عند بدايتها. أما while فحلقة غير محددة (indefinite أو conditional)، تستمر حتى يتحقق شرط معين، ويدير المبرمج متغيرها بنفسه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q005",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "الحلقات المحددة وغير المحددة (for, while)",
+   "question": "What is the output?",
+   "options": [
+    "4 4.5",
+    "4.5 4",
+    "4 4",
+    "4.5 4.5"
+   ],
+   "correct": 3,
+   "explanation": "في Python 3 المعامل / يعطي float دائماً، سواء بدأ المراكم بـ 0 أو 0.0، فالناتج 4.5 في الحالتين.\nتنبيه: تقول الشرائح إن sum يُهيّأ بـ 0.0 حتى يعطي sum/n عدداً عشرياً، وهذا كان ضرورياً في Python 2 فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q006",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In a sentinel loop, the sentinel is:",
+   "options": [
+    "A special value that marks the end of the data",
+    "The first data item, read before the loop starts",
+    "A counter that keeps track of how many items were entered",
+    "The variable that accumulates the sum of the data"
+   ],
+   "correct": 0,
+   "explanation": "الحلقة ذات القيمة الحارسة (sentinel loop) تعالج البيانات حتى تصل إلى قيمة خاصة تدل على النهاية، ويجب أن تكون مميزة عن البيانات لأنها لا تُعالج معها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q007",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In a sentinel loop, the first item is read before the loop starts. This is called:",
+   "options": [
+    "The post-test",
+    "Input validation",
+    "The priming read",
+    "The accumulator"
+   ],
+   "correct": 2,
+   "explanation": "يُقرأ العنصر الأول قبل بدء الحلقة لتشغيل العملية، ويسمى priming read. وإذا كان العنصر الأول هو القيمة الحارسة تنتهي الحلقة دون معالجة أي بيانات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q008",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "What is the output of this sentinel loop?",
+   "options": [
+    "23.333333333333332 3",
+    "30.0 2",
+    "30.0 3",
+    "60.0 2"
+   ],
+   "correct": 1,
+   "explanation": "القيمة الحارسة هنا أي عدد سالب. تُعالج 20 و40 فقط، فـ sum = 60.0 وcount = 2، والمتوسط 30.0. والقيمة -1 لا تُعالج، وما بعدها لا يُقرأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q009",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "In the interactive loop, why is the condition while moredata[0] == 'y' used?",
+   "options": [
+    "It accepts any answer starting with y, like yes or yeah",
+    "It accepts only the exact word yes",
+    "It stops the loop as soon as the user enters any negative number",
+    "It counts how many numbers the user has entered"
+   ],
+   "correct": 0,
+   "explanation": "فحص الحرف الأول moredata[0] يقبل أي إجابة تبدأ بـ y مثل y وyes وyeah وyup، ويُهيّأ moredata بـ \"yes\" قبل الحلقة لتدخلها أول مرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q010",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "أنماط الحلقات (Interactive, Sentinel, Nested)",
+   "question": "What is the output?",
+   "options": [
+    "3 2",
+    "2 3",
+    "5 2",
+    "2 2"
+   ],
+   "correct": 0,
+   "explanation": "الحلقة الخارجية تمر على كل سطر، والداخلية تمر على كل رقم في السطر. فيها سطران، الأول فيه 3 أرقام والثاني رقمان، أي 5 أرقام بالمجموع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q011",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the order of precedence of the Boolean operators, from high to low?",
+   "options": [
+    "and, or, not",
+    "or, and, not",
+    "not, or, and",
+    "not, and, or"
+   ],
+   "correct": 3,
+   "explanation": "أولوية العوامل المنطقية من الأعلى للأدنى: not ثم and ثم or. لذلك a or not b and c يكافئ (a or ((not b) and c)).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q012",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "True",
+    "None",
+    "False",
+    "Error: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "التعبير يكافئ a or ((not b) and c). not True = False، وFalse and True = False، وFalse or False = False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q013",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "When is P and Q true?",
+   "options": [
+    "When at least one of P or Q is true",
+    "When P and Q have different values",
+    "Only when both P and Q are true",
+    "When both P and Q are false"
+   ],
+   "correct": 2,
+   "explanation": "جدول الحقيقة لـ and: يكون صحيحاً فقط عندما يكون الطرفان صحيحين. أما or فيكون صحيحاً إذا كان أحد الطرفين على الأقل صحيحاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q014",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "Why is number set to -1 before this input validation loop?\n\nnumber = -1\nwhile number < 0:\n    number = eval(input(\"Enter a positive number: \"))",
+   "options": [
+    "Because -1 is the sentinel that ends the input",
+    "To count how many invalid numbers were entered",
+    "To make the loop body run at least once",
+    "Because eval() needs a starting value"
+   ],
+   "correct": 2,
+   "explanation": "Python لا يملك حلقة تختبر الشرط في النهاية (post-test loop)، فنهيئ الشرط بقيمة تضمن دخول الحلقة مرة واحدة على الأقل، وهي -1 هنا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q015",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "False",
+    "True",
+    "Y",
+    "n"
+   ],
+   "correct": 2,
+   "explanation": "التعبير يُقرأ (response[0] == \"y\") or (\"Y\"). الطرف الأول False، فيعيد or الطرف الثاني \"Y\"، وأي نص غير فارغ يُعتبر صحيحاً، فالشرط صحيح دائماً، وهذا خطأ شائع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L08-Q016",
+   "source": "bank",
+   "lecture": 8,
+   "lecture_title": "Loop Structures and Booleans",
+   "topic": "العوامل المنطقية (and, or, not)",
+   "question": "What is the output?",
+   "options": [
+    "False chocolate",
+    " chocolate",
+    "vanilla chocolate",
+    "vanilla vanilla"
+   ],
+   "correct": 2,
+   "explanation": "النص الفارغ يُعتبر False وأي نص غير فارغ يُعتبر True. فـ \"\" or \"vanilla\" يعطي القيمة الافتراضية vanilla، و\"chocolate\" or \"vanilla\" يعطي chocolate.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q001",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "Collectively, the instance variables and methods of an object are called its:",
+   "options": [
+    "Attributes",
+    "Parameters",
+    "Constructors",
+    "Modules"
+   ],
+   "correct": 0,
+   "explanation": "المعلومات تُخزن في الكائن في متغيرات النسخة (instance variables)، والعمليات تسمى methods، ومجموعهما يسمى خصائص الكائن (attributes).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q002",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "Which statement best describes a class?",
+   "options": [
+    "A description of what its instances will know and do",
+    "A single object stored in a variable",
+    "A function that returns a value",
+    "A library module such as math or graphics that you import"
+   ],
+   "correct": 0,
+   "explanation": "الصنف (class) وصف لما تعرفه نسخه وما تفعله، وكل كائن نسخة (instance) من صنف ما، والصنف يحدد خصائصه. ويمكن تشبيه الصنف بمصنع لإنتاج النسخ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q003",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "مراجعة الكائنات (Objects Review)",
+   "question": "What does myCircle = Circle(Point(0,0), 20) do?",
+   "options": [
+    "Draws a circle of radius 20 centered at (0, 0) in the graphics window",
+    "Defines a new class called myCircle",
+    "Creates a Circle object and makes myCircle refer to it",
+    "Moves an existing circle to the point (0, 0)"
+   ],
+   "correct": 2,
+   "explanation": "هذه التعليمة تستدعي المنشئ (constructor) لإنشاء نسخة جديدة من Circle، وتخزن مرجعاً إليها في myCircle، وتستخدم الوسائط لتهيئة متغيرات النسخة center وradius. والرسم يحتاج draw(win).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q004",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "4500 145",
+    "145 4500",
+    "290 4500",
+    "4500 290"
+   ],
+   "correct": 3,
+   "explanation": "المساحة x*y = 100*45 = 4500، والمحيط 2*x + 2*y = 200 + 90 = 290.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q005",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "2250.0",
+    "1125.0",
+    "4500",
+    "562.5"
+   ],
+   "correct": 1,
+   "explanation": "scaleSize(0.5) يضرب كلاً من x وy في 0.5، فيصبحان 50.0 و22.5، والمساحة 1125.0، أي ربع المساحة الأصلية وليس نصفها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q006",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "In the Shape class, which method is called automatically when Shape(100, 45) is executed?",
+   "options": [
+    "__init__",
+    "area",
+    "scaleSize",
+    "main"
+   ],
+   "correct": 0,
+   "explanation": "الدالة __init__ هي المنشئ (constructor) في Python، وتُستدعى تلقائياً عند إنشاء كائن جديد، وتهيئ متغيرات النسخة self.x وself.y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q007",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "In the Shape class, what does self refer to?",
+   "options": [
+    "The class Shape itself",
+    "The object on which the method is being called",
+    "The first argument passed when calling Shape(100, 45)",
+    "A global variable shared by all objects"
+   ],
+   "correct": 1,
+   "explanation": "self هو المعامل الأول في كل method، ويشير إلى الكائن الذي استُدعيت عليه الدالة، وبه نصل إلى متغيرات النسخة مثل self.x وself.y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L09-Q008",
+   "source": "bank",
+   "lecture": 9,
+   "lecture_title": "Defining Classes",
+   "topic": "تعريف الأصناف (Defining Classes)",
+   "question": "What is the output?",
+   "options": [
+    "2 10",
+    "10 10",
+    "10 2",
+    "2 2"
+   ],
+   "correct": 2,
+   "explanation": "لكل كائن نسخته الخاصة من متغيرات النسخة، فتغيير a.x لا يؤثر في b.x.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q001",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "According to the slides, the three principles of the OO approach are:",
+   "options": [
+    "Analysis, Design, Testing",
+    "Syntax, Semantics, Debugging",
+    "Encapsulation, Polymorphism, Inheritance",
+    "Recursion, Iteration, Selection, Sequence"
+   ],
+   "correct": 2,
+   "explanation": "تقوم البرمجة الكائنية (OO) على ثلاثة مبادئ: التغليف (Encapsulation)، وتعدد الأشكال (Polymorphism)، والوراثة (Inheritance).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q002",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "In class Square(Shape):, which class is the superclass?",
+   "options": [
+    "Square",
+    "Shape",
+    "Both Square and Shape",
+    "Neither; this is not inheritance"
+   ],
+   "correct": 1,
+   "explanation": "الصنف الجديد الذي يستعير السلوك يسمى subclass وهو Square، والصنف الذي يُستعار منه يسمى superclass وهو Shape.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q003",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "16 16",
+    "16 8",
+    "8 16",
+    "Error: AttributeError"
+   ],
+   "correct": 0,
+   "explanation": "Square يرث area وperimeter من Shape، ومنشئه يجعل x = y = 4. فالمساحة 4*4 = 16، والمحيط 2*4 + 2*4 = 16.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q004",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "32 24",
+    "16 28",
+    "32 48",
+    "32 28"
+   ],
+   "correct": 3,
+   "explanation": "DoubleSquare(4) يجعل x = 8 وy = 4. المساحة الموروثة 8*4 = 32، والمحيط المعاد تعريفه 2*8 + 3*4 = 28.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q005",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "مبادئ OO والوراثة (Inheritance)",
+   "question": "What is the output?",
+   "options": [
+    "32 16.0",
+    "32 32",
+    "16 8.0",
+    "32 8.0"
+   ],
+   "correct": 3,
+   "explanation": "DoubleSquare(4) يجعل x = 8 وy = 4 والمساحة 32. والدالة scaleSize موروثة من Shape، فتضرب x وy في 0.5، فيصبحان 4.0 و2.0 والمساحة 8.0.\nتنبيه: في main() بالشرائح استُدعيت yourSquare.scaleSize(0.5) بدلاً من twoSquare، ولذلك طُبعت المساحة الجديدة 32 دون تغيير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q006",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "Literally, polymorphism means:",
+   "options": [
+    "Many forms",
+    "One form",
+    "Many classes",
+    "Hidden data"
+   ],
+   "correct": 0,
+   "explanation": "تعدد الأشكال (polymorphism) معناه حرفياً \"أشكال كثيرة\"، أي أن ما يفعله الكائن عند استدعاء method يعتمد على نوعه أو صنفه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q007",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "In the loop for obj in objects: obj.draw(win), where objects holds Circles, Rectangles and Polygons, which draw method is executed?",
+   "options": [
+    "The draw method of the first object only",
+    "A single draw method defined in the loop",
+    "The draw method of each object's own class",
+    "The draw method of the GraphWin class for every object"
+   ],
+   "correct": 2,
+   "explanation": "بفضل تعدد الأشكال، عندما يكون obj دائرة تُنفَّذ draw الخاصة بصنف Circle، وعندما يكون مستطيلاً تُنفَّذ draw الخاصة بـ Rectangle، فالسطر الواحد قد يستدعي دوالاً مختلفة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L10-Q008",
+   "source": "bank",
+   "lecture": 10,
+   "lecture_title": "Object-Oriented Design",
+   "topic": "تعدد الأشكال (Polymorphism)",
+   "question": "What is the output?",
+   "options": [
+    "6 6",
+    "8 8",
+    "8 9",
+    "9 8"
+   ],
+   "correct": 2,
+   "explanation": "السطر الواحد s.perimeter() يستدعي دالة مختلفة حسب صنف الكائن، وهذا هو تعدد الأشكال. الكائن Shape(2, 2) يستخدم دالة Shape فيعطي 2*2 + 2*2 = 8، والكائن Tri(3, 3) يستخدم دالته المعاد تعريفها فيعطي 3*3 = 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q001",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "A description of something that refers to itself is called:",
+   "options": [
+    "A recursive definition",
+    "A circular loop",
+    "An accumulator",
+    "A nested decision tree"
+   ],
+   "correct": 0,
+   "explanation": "التعريف الذي يشير إلى نفسه يسمى تعريفاً عودياً (recursive definition)، مثل n! = n(n-1)!.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q002",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "In the recursive definition of factorial, 0! = 1 is called:",
+   "options": [
+    "The recursive case",
+    "The base case",
+    "The accumulator",
+    "The loop index"
+   ],
+   "correct": 1,
+   "explanation": "الحالة 0! = 1 لا تعتمد على تعريف المضروب نفسه، وتسمى الحالة الأساسية (base case). وبفضلها لا يكون التعريف دائرياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q003",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "Which two characteristics do all good recursive definitions have?",
+   "options": [
+    "A while loop, and a counter that decreases each time",
+    "Exactly one parameter, and a return value that is always of type int",
+    "Base cases, and every chain of calls ends at one of them",
+    "A global variable, and a call to another function"
+   ],
+   "correct": 2,
+   "explanation": "كل تعريف عودي جيد له حالة أساسية واحدة أو أكثر لا تُطبق فيها العودية، وكل سلسلة استدعاءات تنتهي في النهاية عند حالة أساسية. وأبسط طريقة لذلك أن يعمل كل استدعاء على نسخة أصغر من المسألة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q004",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "التعريفات العودية (Recursive Definitions)",
+   "question": "According to the slides, which statement about recursion and iteration is true?",
+   "options": [
+    "Recursion can only be used for computing factorials",
+    "Loops are always simpler and faster than recursion for every problem",
+    "Python does not allow a function to call itself",
+    "Anything done with a loop can be done with recursion"
+   ],
+   "correct": 3,
+   "explanation": "تذكر الشرائح أن أي شيء يُنجز بحلقة يمكن إنجازه بدالة عودية بسيطة، وأن بعض اللغات تعتمد العودية فقط، وأن بعض المسائل سهلة بالعودية وصعبة بالحلقات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q005",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "24",
+    "10",
+    "6",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "fact(4) = 4 * fact(3) = 4 * 3 * fact(2) = 4 * 3 * 2 * fact(1) = 4 * 3 * 2 * 1 * fact(0) = 24.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q006",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "1 1 2 3 5 8",
+    "0 1 1 2 3 5",
+    "1 2 3 5 8 13",
+    "1 1 2 4 8 16"
+   ],
+   "correct": 0,
+   "explanation": "متتالية فيبوناتشي تبدأ بـ 1 و1، وكل عدد بعدها مجموع العددين قبله. والحالة الأساسية n < 3 تعيد 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q007",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "8",
+    "21",
+    "13",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "loopfib تبدأ بـ curr = prev = 1، وتدور n-2 = 5 مرات، والإسناد المتزامن يحسب القيمتين الجديدتين معاً. القيم: 2، 3، 5، 8، 13.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q008",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "When a recursive function calls itself, what happens to its local variables and parameters?",
+   "options": [
+    "All calls share one copy, so each call overwrites the previous values",
+    "Each call gets its own copies of locals and parameters",
+    "The local variables become global variables after the first call",
+    "Python forbids local variables inside recursive functions"
+   ],
+   "correct": 1,
+   "explanation": "كل استدعاء للدالة يبدأ من جديد بنسخه الخاصة من المتغيرات المحلية والمعاملات، ولذلك لا يتداخل n في fact(4) مع n في fact(3).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q009",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "Why does the loop in loopfib(n) execute only n-2 times?",
+   "options": [
+    "Because range() always skips its first two values",
+    "Because the first two values are already known to be 1",
+    "Because the last two Fibonacci numbers are not needed in the result",
+    "Because n-2 is the base case of the recursion"
+   ],
+   "correct": 1,
+   "explanation": "أول قيمتين في المتتالية (1 و1) معروفتان مسبقاً، فتحسب الحلقة القيم من الثالثة إلى n، أي n-2 دورة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-L11-Q010",
+   "source": "bank",
+   "lecture": 11,
+   "lecture_title": "Algorithm Design and Recursion",
+   "topic": "الدوال العودية (Recursive Functions)",
+   "question": "What is the output?",
+   "options": [
+    "3 2 1 go",
+    "1 2 3 go",
+    "go 3 2 1",
+    "3 2 1 0 go"
+   ],
+   "correct": 0,
+   "explanation": "الدالة تفحص الحالة الأساسية أولاً (n == 0)، فإن لم تتحقق تطبع n ثم تستدعي نفسها بـ n-1. فتُطبع 3 ثم 2 ثم 1، وعند 0 تُطبع go.",
+   "had_math": false,
+   "fits_poll": true
+  }
+ ]
+}

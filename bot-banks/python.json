@@ -1,0 +1,5474 @@
+{
+ "course": "python",
+ "course_ar": "البرمجة بلغة بايثون",
+ "lectures": [
+  {
+   "n": 1,
+   "title": "مقدمة وأساسيات لغة بايثون",
+   "count": 46
+  },
+  {
+   "n": 2,
+   "title": "الشروط المنطقية والحلقات التكرارية",
+   "count": 56
+  },
+  {
+   "n": 3,
+   "title": "هياكل البيانات",
+   "count": 80
+  },
+  {
+   "n": 4,
+   "title": "الدوال",
+   "count": 52
+  },
+  {
+   "n": 5,
+   "title": "الأصناف والوراثة والملفات",
+   "count": 40
+  },
+  {
+   "n": 6,
+   "title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "count": 28
+  }
+ ],
+ "questions": [
+  {
+   "id": "T-P01-Q001",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "لماذا توصف بايثون بأنها لغة متعددة النماذج (Multi-paradigm)؟",
+   "options": [
+    "لأنها تسمح بالبرمجة الإجرائية والكائنية التوجه (OOP) والوظيفية، أو بمزيج منها",
+    "لأنها تعمل على أنظمة تشغيل متعددة مثل Windows وLinux وMac دون أي تعديل في الشفرة المكتوبة",
+    "لأنها تدعم أنواع بيانات متعددة مثل int وstr وfloat وlist داخل البرنامج نفسه",
+    "لأنها تُترجم إلى لغة الآلة ولغة التجميع معاً"
+   ],
+   "correct": 0,
+   "explanation": "تعدد النماذج يعني تعدد أساليب البرمجة: الإجرائية (Procedural) والكائنية (OOP) والوظيفية (Functional)، ولا تجبرك بايثون على أسلوب واحد. أما العمل على عدة أنظمة فهو المحمولية (Portability).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q002",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي من أمثلة اللغات منخفضة المستوى كما في الكتاب؟",
+   "options": [
+    "لغة ++C ولغة Java وPascal",
+    "لغة الآلة ولغة التجميع",
+    "لغة Python ولغة Ruby",
+    "لغة SQL ولغة HTML ولغة CSS"
+   ],
+   "correct": 1,
+   "explanation": "يذكر الكتاب لغة الآلة (0 و1) ولغة التجميع (Assembly) مثالين للغات منخفضة المستوى، وهي مرتبطة بنوع واحد من الأجهزة. أما ++C وJava فمثالان للغات عالية المستوى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q003",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "ماذا تعني خاصية المحمولية (Portability) في بايثون؟",
+   "options": [
+    "إمكانية حفظ البرنامج على ذاكرة فلاش ونقله بين الأجهزة يدوياً دون الحاجة إلى إنترنت",
+    "إسناد قيمة واحدة لعدة متغيرات في سطر واحد مثل a=b=c=10",
+    "تشغيل البرنامج على منصات مثل Windows وLinux وMac دون تغيير الشفرة",
+    "إمكانية تشغيل البرنامج دون مترجم"
+   ],
+   "correct": 2,
+   "explanation": "المحمولية العالية تعني أن الشفرة نفسها تعمل على عدة منصات (Windows وLinux وMacintosh وUnix) دون تعديل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q004",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي ذكره الكتاب ضمن مميزات لغة بايثون؟",
+   "options": [
+    "إلزام المبرمج بالإعلان عن نوع كل متغير قبل استخدامه",
+    "قابلية الإسناد المتعدد مثل a=b=c=23",
+    "العمل على نوع واحد فقط من الحواسيب",
+    "الحاجة إلى استدعاء مكتبة رياضية لإجراء الجمع والطرح"
+   ],
+   "correct": 1,
+   "explanation": "من المميزات المذكورة: سهولة التعلم، والوضوح، والمحمولية، ومرونة المتغيرات، والمصدر المفتوح، وإجراء العمليات الحسابية دون استدعاء مكتبات، وقابلية الإسناد المتعدد a=b=c=23.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q005",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي ليس من مجالات تطبيقات بايثون التي ذكرها الكتاب؟",
+   "options": [
+    "برمجة واجهات المستخدم الرسومية (GUI)",
+    "تصميم الدوائر الإلكترونية",
+    "برمجة قواعد البيانات والتعامل معها",
+    "تطوير الألعاب"
+   ],
+   "correct": 1,
+   "explanation": "يعدد الكتاب من مجالات بايثون: الإنترنت، وواجهات المستخدم الرسومية، وقواعد البيانات، والبرمجة الموزعة، والشبكات، والويب، والوسائط المتعددة، وتطوير الألعاب. ولم يذكر تصميم الدوائر الإلكترونية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q006",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الشفرة التي يستخدمها الكتاب لعرض الكلمات المحجوزة في بايثون؟",
+   "options": [
+    "import keyword ثم print(keyword.kwlist)",
+    "import sys ثم print(sys.keywords)",
+    "help(reserved)",
+    "import os ثم print(os.kwlist())"
+   ],
+   "correct": 0,
+   "explanation": "الكلمات المحجوزة (Keywords) لا يجوز استخدامها أسماءً للمتغيرات، وتُعرض بالقائمة kwlist من الوحدة keyword.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q007",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الرمز المستخدم لكتابة تعليق في سطر واحد في بايثون؟",
+   "options": [
+    "//",
+    "/* */",
+    "#",
+    "--"
+   ],
+   "correct": 2,
+   "explanation": "تستخدم بايثون العلامة # للتعليق، وتتجاهل كل ما بعدها في السطر نفسه. أما // في بايثون فهي معامل القسمة الصحيحة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q008",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الامتداد الأساسي لملف شفرة بايثون المصدري؟",
+   "options": [
+    ".pt",
+    ".py",
+    ".pyth",
+    ".exe"
+   ],
+   "correct": 1,
+   "explanation": "ملف بايثون المصدري يُحفظ بالامتداد .py، ويذكر الكتاب أيضاً .pyc و.pyo، وهي ملفات مترجمة تنتجها بايثون.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q009",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "أيٌّ من الأسماء التالية اسم متغير صحيح في بايثون؟",
+   "options": [
+    "student_no",
+    "2student",
+    "student no",
+    "class"
+   ],
+   "correct": 0,
+   "explanation": "اسم المتغير يبدأ بحرف، ولا يحتوي فراغات (يُستبدل الفراغ بالشرطة السفلية _)، ولا يكون كلمة محجوزة مثل class. لذلك الاسم الصحيح هو student_no.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q010",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "10 10",
+    "5 10",
+    "5 5",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "أسماء المتغيرات حساسة لحالة الأحرف، فالمتغير A يختلف عن a، ولكل منهما قيمته.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q011",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "3",
+    "3.5",
+    "خطأ: ValueError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة int() تحذف الجزء العشري ولا تقرّب، فتصبح 3.5 هي 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q012",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4.0",
+    "4",
+    "'4'",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالة float() تحوّل النص \"4\" إلى عدد عشري، فيُطبع 4.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q013",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "<class 'float'>",
+    "<class 'int'>",
+    "<class 'str'>",
+    "<class 'double'>"
+   ],
+   "correct": 0,
+   "explanation": "نوع المتغير يتحدد بالقيمة المسندة إليه، و4.7 عدد عشري من النوع float. ولا يوجد في بايثون نوع اسمه double.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q014",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "('green', 'black', 'red')",
+    "green",
+    "green black red",
+    "خطأ: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "يسمى هذا تفريغ القيم (Unpacking): كل عنصر من المصفوفة يُسند إلى متغير بالترتيب، فتُطبع القيم الثلاث بينها مسافات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q015",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "كيف تتعامل بايثون مع القيمة عند إسنادها إلى متغير، كما يشرح الكتاب؟",
+   "options": [
+    "تنسخ القيمة داخل اسم المتغير نفسه، فيصبح الاسم هو القيمة",
+    "تحجز مساحة ثابتة في الذاكرة حسب نوع يعلنه المبرمج مسبقاً قبل الإسناد",
+    "تنشئ كائناً في الذاكرة يحمل القيمة، والمتغير مرجع يشير إليه",
+    "تخزن القيمة في ملف مؤقت على القرص"
+   ],
+   "correct": 2,
+   "explanation": "كل قيمة في بايثون كائن (Object)، والمتغير مجرد مرجع (Reference) يشير إلى مكان الكائن في الذاكرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q016",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3",
+    "3.4",
+    "2",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "المعامل //= يقسم قسمة صحيحة ثم يسند الناتج: 17 // 5 = 3، ويُهمل الكسر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q017",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3",
+    "3.4",
+    "0",
+    "2"
+   ],
+   "correct": 3,
+   "explanation": "المعامل % يعطي باقي القسمة: 17 مقسومة على 5 تساوي 3 والباقي 2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q018",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "المعامل ** للأس، فالعبارة x **= 3 تعني x = x ** 3 = 2 × 2 × 2 = 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q019",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False True",
+    "True True",
+    "True False",
+    "False False"
+   ],
+   "correct": 2,
+   "explanation": "معاملا البحث in وnot in يتحققان من وجود قيمة داخل هيكل بيانات. العنصر 3 موجود في القائمة فالأول True، وهو موجود فعلاً فـ not in تعطي False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q020",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True False",
+    "False True",
+    "True True",
+    "False False"
+   ],
+   "correct": 1,
+   "explanation": "مع and يجب أن يتحقق الشرطان معاً، وهنا y > 11 خاطئ فالنتيجة False. ومع or يكفي تحقق شرط واحد، وx < 4 صحيح فالنتيجة True.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q021",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما الدالة المستخدمة لأخذ قيمة من المستخدم عبر لوحة المفاتيح؟",
+   "options": [
+    "input()",
+    "print()",
+    "get()",
+    "read()"
+   ],
+   "correct": 0,
+   "explanation": "الدالة input() تعرض رسالة وتنتظر إدخال المستخدم، وتعيد ما كتبه نصاً (str).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q022",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "Age: 20",
+    "Age: age",
+    "خطأ: TypeError",
+    "Age: \"20\""
+   ],
+   "correct": 2,
+   "explanation": "يحذر الكتاب من أنه لا يمكن دمج نص مع رقم بالعلامة +، فيظهر خطأ TypeError. والحل تحويل الرقم بـ str(age) أو الفصل بفاصلة داخل print.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P01-Q023",
+   "source": "trainer",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما ناتج الشفرة التالية المكتوبة في سطر واحد؟",
+   "options": [
+    "x",
+    "\"kaita\"",
+    "خطأ: SyntaxError",
+    "kaita"
+   ],
+   "correct": 3,
+   "explanation": "يمكن كتابة أكثر من تعليمة في سطر واحد بشرط الفصل بينها بفاصلة منقوطة (;).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q001",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "not well",
+    "x equal to y",
+    "I am doubtful",
+    "لا يُطبع شيء"
+   ],
+   "correct": 1,
+   "explanation": "الشرط الأول x != y خاطئ لأن القيمتين متساويتان (15)، فتنتقل بايثون إلى elif، وشرطها x == y صحيح فتُنفَّذ تعليمتها ويُتجاهل else.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q002",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12",
+    "2.0",
+    "32",
+    "not confirm"
+   ],
+   "correct": 2,
+   "explanation": "الوسيط \"*\" يطابق الفرع الرابع، فيُطبع حاصل الضرب 8 × 4 = 32.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q003",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3 2",
+    "5 0",
+    "2 3",
+    "1 4"
+   ],
+   "correct": 2,
+   "explanation": "الحلقة تمر على كل حرف: الحرفان الكبيران P وY يزيدان uppercase إلى 2، والأحرف الصغيرة y وo وn تزيد lowercase إلى 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q004",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "متى تُنفَّذ تعليمات else في البنية if ... elif ... else؟",
+   "options": [
+    "عندما يكون شرط if صحيحاً",
+    "دائماً بعد تنفيذ تعليمات if، سواء كان الشرط صحيحاً أم خاطئاً",
+    "عندما يكون شرط elif صحيحاً وشرط if خاطئاً",
+    "عندما تكون شروط if وelif جميعها خاطئة"
+   ],
+   "correct": 3,
+   "explanation": "تُختبر الشروط بالترتيب، ويُنفَّذ أول فرع صحيح فقط. أما else فتُنفَّذ إذا لم يتحقق أي شرط قبلها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q005",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "no",
+    "yes no",
+    "خطأ: SyntaxError",
+    "yes"
+   ],
+   "correct": 3,
+   "explanation": "هذا هو الشكل المختصر للشرط في سطر واحد (التعبير الشرطي): تُعاد القيمة الأولى إذا تحقق الشرط، وإلا تُعاد قيمة else. وهنا 10 < 20 صحيح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q006",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False",
+    "لا يُطبع شيء",
+    "خطأ: SyntaxError",
+    "Right"
+   ],
+   "correct": 3,
+   "explanation": "الشرط x < y أي 10 < 5 خاطئ، والمعامل not يعكسه فيصبح صحيحاً، فتُنفَّذ الطباعة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q007",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "لا يُطبع شيء",
+    "False",
+    "خطأ: SyntaxError",
+    "Right"
+   ],
+   "correct": 3,
+   "explanation": "مع or يكفي أن يتحقق شرط واحد. الشرط x > y أي 10 > 5 صحيح، فتُنفَّذ الطباعة حتى لو كان الشرطان الآخران خاطئين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q008",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "مع and يجب أن تتحقق الشروط كلها. الشرطان x > y وz > x صحيحان، لكن y > z أي 5 > 20 خاطئ، فالنتيجة False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q009",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما الفرق بين المعامل == والمعامل is في بايثون؟",
+   "options": [
+    "لا فرق بينهما، فكلاهما يقارن القيم ويعيد True أو False بالطريقة نفسها تماماً",
+    "is يقارن القيم، و== يقارن مواقع الذاكرة",
+    "== يقارن القيم، وis يتحقق من أن المتغيرين يشيران إلى الكائن نفسه في الذاكرة",
+    "is تُستخدم لمقارنة النصوص فقط، أما == فتُستخدم لمقارنة الأرقام فقط"
+   ],
+   "correct": 2,
+   "explanation": "يصف الكتاب is بأنها ترجع True \"إذا كان المتغيران متساويين\". والأدق أن is تتحقق من التطابق في الهوية (الكائن نفسه)، بينما == تقارن القيم. لذلك يُفضَّل == لمقارنة القيم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q010",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "كم رقماً تطبع الشفرة التالية؟",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "حلقة لا نهائية"
+   ],
+   "correct": 0,
+   "explanation": "تبدأ i من 1 وتُطبع ما دامت أقل من 9، أي الأرقام من 1 إلى 8، وعددها 8 أرقام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q011",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "5 4 3 2 1",
+    "5 4 3 2 1 0",
+    "4 3 2 1 0",
+    "1 2 3 4 5"
+   ],
+   "correct": 0,
+   "explanation": "الطباعة تأتي قبل الإنقاص، والحلقة تتوقف عندما تصبح n تساوي 0 لأن الشرط n > 0 لم يعد صحيحاً، فلا يُطبع الصفر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q012",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "لماذا تُعد الحلقة التالية حلقة لا نهائية؟",
+   "options": [
+    "لأن الحلقة while لا تقبل شرطاً يقارن متغيراً بالصفر مثل n > 0",
+    "لأن print داخل الحلقة تمنع بايثون من تحديث قيمة المتغير n تلقائياً",
+    "لأن قيمة n لا تتغير داخل الحلقة فيبقى الشرط صحيحاً دائماً",
+    "لأن n تبدأ بقيمة موجبة"
+   ],
+   "correct": 2,
+   "explanation": "شرط الحلقة اللانهائية أنه لم تُحدَّد لها نهاية متوقعة: لا توجد زيادة أو إنقاص لـ n، فيبقى n > 0 صحيحاً إلى الأبد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q013",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 2 3",
+    "0 1 2",
+    "0 1 2 3",
+    "1 2 3 4"
+   ],
+   "correct": 0,
+   "explanation": "الزيادة تأتي أولاً ثم الطباعة، فأول قيمة تُطبع هي 1. وعندما تصبح a تساوي 3 يتوقف الشرط a < 3، لكن 3 تكون قد طُبعت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q014",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما الذي يجعل حلقة while هي المناسبة في لعبة التخمين في الكتاب؟",
+   "options": [
+    "عدد المحاولات غير معروف مسبقاً ويعتمد على مدخلات المستخدم",
+    "أنها أسرع دائماً من for في كل البرامج التي تحتوي على أرقام عشوائية",
+    "أن الحلقة for لا يمكنها استخدام الدالة input() داخل جسمها",
+    "أن الأرقام العشوائية لا تعمل مع for"
+   ],
+   "correct": 0,
+   "explanation": "تُستخدم while عندما لا نعرف عدد مرات التكرار، فالحلقة تستمر ما دام التخمين خاطئاً. أما for فتناسب عدداً معروفاً من التكرارات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q015",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 3 5 7 9",
+    "2 4 6 8",
+    "1 2 3 4 5 6 7 8",
+    "1 3 5 7"
+   ],
+   "correct": 3,
+   "explanation": "range(start, end, step) تبدأ من 1 وتقفز بخطوة 2، ولا تشمل النهاية 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q016",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6 5 4 3 2 1 0",
+    "5 4 3 2 1 0",
+    "6 5 4 3 2 1",
+    "لا يُطبع شيء"
+   ],
+   "correct": 2,
+   "explanation": "الخطوة السالبة -1 تجعل العد تنازلياً من 6، والنهاية 0 غير مشمولة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q017",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 2 3 4",
+    "0 1 2 3",
+    "0 1 2 3 4",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "عند تمرير قيمة واحدة إلى range() تبدأ السلسلة من 0 وتنتهي قبل القيمة المحددة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q018",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما القيمة الأخيرة التي تطبعها الشفرة التالية؟",
+   "options": [
+    "24",
+    "120",
+    "720",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "الشفرة تحسب مضروب العدد 5 تدريجياً: 1، 2، 6، 24، 120. وتطبع النتيجة في كل دورة لأن print داخل الحلقة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q019",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "5 10 15 20 25",
+    "15",
+    "3 6 9 12 15 18 21 24",
+    "5 10 20 25"
+   ],
+   "correct": 3,
+   "explanation": "تطبع الشفرة الأعداد القابلة للقسمة على 5 وغير القابلة للقسمة على 3، لذلك يُستبعد 15.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q020",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "***\n**\n*",
+    "***",
+    "*\n**\n***",
+    "*\n**\n***\n****"
+   ],
+   "correct": 2,
+   "explanation": "الحلقة الداخلية تطبع i+1 من النجوم في كل سطر، وprint() الفارغة تنقل إلى سطر جديد، فيتكون مثلث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q021",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "P y t h",
+    "P y t o n",
+    "h",
+    "P y t"
+   ],
+   "correct": 3,
+   "explanation": "عند الوصول إلى الحرف h تُنفَّذ break فتنتهي الحلقة كلها قبل طباعة h.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q022",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "P y t",
+    "P y t h o n",
+    "h",
+    "P y t o n"
+   ],
+   "correct": 3,
+   "explanation": "continue تتخطى بقية الدورة الحالية فقط (لا يُطبع h)، ثم تستمر الحلقة مع الحروف التالية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q023",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما وظيفة العبارة pass في بايثون؟",
+   "options": [
+    "تخرج من الحلقة فوراً وينتقل التنفيذ إلى أول تعليمة بعدها",
+    "عبارة لا تنفذ شيئاً (null operation)، وتُستخدم حيث تتطلب البنية وجود تعليمة",
+    "تتخطى بقية الدورة الحالية وتنتقل مباشرة إلى الدورة التالية من الحلقة نفسها",
+    "تعيد القيمة None وتنهي الدالة التي تحتوي الحلقة"
+   ],
+   "correct": 1,
+   "explanation": "pass لا تفعل شيئاً، وتُستخدم مثلاً في صنف أو دالة أو شرط فارغ لتجنب خطأ. بينما تخرج break من الحلقة، وتتخطى continue الدورة الحالية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q024",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ماذا تفعل العبارة break داخل حلقة تكرارية؟",
+   "options": [
+    "تنهي الحلقة كلها وينتقل التنفيذ إلى ما بعدها",
+    "تعيد التنفيذ إلى بداية الحلقة لتبدأ دورة جديدة من أولها",
+    "تتخطى الدورة الحالية فقط ثم تكمل الحلقة بقية دوراتها",
+    "توقف البرنامج كاملاً"
+   ],
+   "correct": 0,
+   "explanation": "تنبيه: يذكر الكتاب في أحد المواضع أن break تنهي الحلقة \"والعودة إلى بداية الحلقة\"، والصحيح أنها تخرج من الحلقة وينتقل التنفيذ إلى ما بعدها، كما في أمثلة الكتاب نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q025",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "0 1 2 3",
+    "0 1",
+    "0 1 3",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "عندما تكون i تساوي 2 يُنفَّذ فرع if وفيه pass التي لا تفعل شيئاً، فلا يُطبع 2، وتستمر الحلقة بشكل طبيعي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q026",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "second",
+    "Two",
+    "unknown",
+    "first"
+   ],
+   "correct": 0,
+   "explanation": "القيمة 2 تطابق case 2 فتُعاد \"second\". تنبيه: يكتب الكتاب في تعليق المثال أن الناتج 'Two'، والصحيح 'second'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q027",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ماذا تعني case _ في عبارة match؟",
+   "options": [
+    "الحالة الافتراضية التي تعالج كل القيم التي لم تطابق الحالات السابقة",
+    "حالة تطابق النص الفارغ فقط، ولا تُنفَّذ إذا وصلت قيمة غير فارغة",
+    "حالة تطابق الشرطة السفلية _ عندما تُمرَّر حرفاً نصياً إلى المتغير المختبَر",
+    "إنهاء عبارة match"
+   ],
+   "correct": 0,
+   "explanation": "الرمز _ يطابق أي قيمة، لذلك تُكتب case _ في النهاية لتعالج كل القيم غير المطابقة، مثل else في الشروط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P02-Q028",
+   "source": "trainer",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Khartoum State",
+    "Unknown City",
+    "Red Sea",
+    "Port Sudan"
+   ],
+   "correct": 2,
+   "explanation": "العلامة | داخل case تعني \"أو\"، فالحالة الأولى تطابق Sawakin أو Port Sudan.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q001",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما الطريقة الصحيحة لإنشاء مجموعة (set) فارغة في بايثون؟",
+   "options": [
+    "s = {} (أقواس معقوفة فارغة)",
+    "s = \" \"",
+    "s = []",
+    "s = set()"
+   ],
+   "correct": 3,
+   "explanation": "تنبيه: يذكر الكتاب أن {} و\" \" تنشئان مجموعة فارغة، والصحيح أن {} تنشئ قاموساً فارغاً (dict)، و\" \" تنشئ نصاً (str). الطريقة الوحيدة لإنشاء مجموعة فارغة هي set().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q002",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "2",
+    "خطأ: ValueError",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "المجموعة لا تقبل التكرار، فتحتفظ بنسخة واحدة من \"doola\" ويصبح عدد العناصر 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q003",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "{'africa', 'doola'}",
+    "{'manno', 'africa'}",
+    "None"
+   ],
+   "correct": 0,
+   "explanation": "عناصر المجموعة غير مرقمة (بلا فهارس)، فلا يمكن الوصول إليها أو تعديلها بموقع، ويظهر الخطأ TypeError: 'set' object does not support item assignment.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q004",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[3]",
+    "[1, 2, 3, 4, 5]",
+    "[1, 2, 4, 5]",
+    "[1, 2]"
+   ],
+   "correct": 1,
+   "explanation": "المعامل | يؤدي عمل union()، فيجمع عناصر المجموعتين دون تكرار. استُخدمت sorted() لعرض الناتج مرتباً في قائمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q005",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2, 3, 4, 5]",
+    "[1, 2, 4, 5]",
+    "[]",
+    "[3]"
+   ],
+   "correct": 3,
+   "explanation": "المعامل & يؤدي عمل intersection()، فيعيد العناصر المشتركة بين المجموعتين فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q006",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[5]",
+    "[1, 2, 3, 4, 5, 6, 7]",
+    "[1, 2, 3, 4, 6, 7]",
+    "[6, 7]"
+   ],
+   "correct": 2,
+   "explanation": "symmetric_difference() أو المعامل ^ يعيد عناصر المجموعتين معاً باستثناء العناصر المشتركة، وهنا العنصر المشترك 5.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q007",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[2, 3]",
+    "[1, 2, 3]",
+    "[1]",
+    "[]"
+   ],
+   "correct": 1,
+   "explanation": "intersection() تعيد مجموعة جديدة ولا تعدّل المجموعة الأصلية، فتبقى a كما هي. تنبيه: يذكر الكتاب أن intersection() \"تعدل المجموعة الأصلية\"، وهذا غير صحيح. الدالة التي تعدّل الأصل هي intersection_update().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q008",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما الفرق بين remove() وdiscard() في المجموعات؟",
+   "options": [
+    "discard() تحذف كل عناصر المجموعة دفعة واحدة، بينما remove() تحذف عنصراً واحداً فقط",
+    "remove() تحذف آخر عنصر أُضيف إلى المجموعة، بينما discard() تحذف أول عنصر أُضيف إليها",
+    "لا فرق بينهما إطلاقاً",
+    "remove() تُظهر خطأ إذا لم يكن العنصر موجوداً، بينما discard() لا تُظهر خطأ"
+   ],
+   "correct": 3,
+   "explanation": "كلتاهما تحذف عنصراً محدداً، لكن remove() تُظهر الخطأ KeyError إذا كان العنصر غير موجود (كما ذكر الكتاب)، أما discard() فلا تفعل شيئاً في هذه الحالة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q009",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ماذا تفعل الدالة pop() عند استدعائها على مجموعة (set)؟",
+   "options": [
+    "تحذف آخر عنصر أُضيف إلى المجموعة دائماً، مثل القائمة",
+    "تحذف أول عنصر أُضيف إلى المجموعة وتعيده دائماً",
+    "تحذف عنصراً غير محدد وتعيده، لأن المجموعة غير مرتبة",
+    "تحذف جميع العناصر"
+   ],
+   "correct": 2,
+   "explanation": "تنبيه: يذكر الكتاب أن pop() تحذف \"العنصر الأخير من المجموعة\"، والصحيح أن المجموعة غير مرتبة وليس فيها أول أو آخر، فتحذف pop() عنصراً غير محدد وتعيده.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q010",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "bofa",
+    "of",
+    "bof",
+    "fan"
+   ],
+   "correct": 2,
+   "explanation": "التقطيع [:3] يبدأ من أول عنصر (الموقع 0) وينتهي قبل الموقع 3، أي الأحرف في المواقع 0 و1 و2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q011",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "a",
+    "bofanabofan",
+    "bofanabofana",
+    "ofanabofana"
+   ],
+   "correct": 1,
+   "explanation": "الفهرس -1 يشير إلى العنصر الأخير، والتقطيع [:-1] يأخذ كل شيء من البداية حتى ما قبل العنصر الأخير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q012",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "'f'",
+    "'' (نص فارغ)",
+    "'fa'",
+    "خطأ: IndexError"
+   ],
+   "correct": 1,
+   "explanation": "عندما تتساوى البداية والنهاية في التقطيع تكون النتيجة خالية من العناصر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q013",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 3, 5, 7]",
+    "[2, 4, 6, 8]",
+    "[2, 4, 6]",
+    "[1, 3, 5, 7, 9]"
+   ],
+   "correct": 1,
+   "explanation": "التقطيع [start:end:step] يبدأ من الموقع 1 (العنصر 2) ويقفز بخطوة 2، وينتهي قبل الموقع 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q014",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['c', 'd', 'e']",
+    "['c', 'd', 'e', 'f']",
+    "['d', 'e', 'f']",
+    "['b', 'c', 'd']"
+   ],
+   "correct": 0,
+   "explanation": "الفهرس -4 هو العنصر 'c' (مشمول)، و-1 هو العنصر الأخير 'f' (غير مشمول).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q015",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[9, 4, 7]",
+    "[7, 4, 9]",
+    "[4, 9, 7]",
+    "[9, 7, 4]"
+   ],
+   "correct": 1,
+   "explanation": "الخطوة -1 مع ترك البداية والنهاية فارغتين تعكس ترتيب المواقع، ولا ترتب القيم تنازلياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q016",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "kofana",
+    "kbfana",
+    "خطأ: TypeError",
+    "kfana"
+   ],
+   "correct": 3,
+   "explanation": "النص لا يُعدَّل مباشرة، لكن يمكن إنشاء نص جديد: title[2:] تعطي \"fana\"، ثم يُضاف \"k\" في بدايتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q017",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['a', 'b', 1, 2]",
+    "['a', 'b', [1, 2]]",
+    "[1, 2, 'a', 'b']",
+    "['a', 'b']"
+   ],
+   "correct": 0,
+   "explanation": "extend() تضيف عناصر القائمة الثانية واحداً واحداً إلى نهاية الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q018",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['a', 'b', 1, 2]",
+    "[1, 2, 'a', 'b']",
+    "['a', 'b', [1, 2]]",
+    "خطأ: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "append() تضيف عنصراً واحداً فقط إلى نهاية القائمة، فإذا كان العنصر قائمة أُضيفت كاملة عنصراً واحداً متداخلاً، على عكس extend().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q019",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['Ahmed', 'Ayman', 'Tahir', 'Gina']",
+    "['Ahmed', 'Tahir', 'Gina', 'Ayman']",
+    "['Ahmed', 'Tahir', 'Ayman', 'Gina']",
+    "['Ayman', 'Ahmed', 'Tahir', 'Gina']"
+   ],
+   "correct": 2,
+   "explanation": "insert(idx, item) تضع العنصر في الموقع المحدد، والموقع 2 هو الثالث لأن العد يبدأ من 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q020",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Toyota ['Nissan', 'Suzuki']",
+    "Nissan ['Toyota', 'Suzuki']",
+    "Suzuki ['Toyota', 'Nissan']",
+    "1 ['Toyota', 'Suzuki']"
+   ],
+   "correct": 1,
+   "explanation": "pop(1) تحذف العنصر في الموقع 1 وتعيده، وهو \"Nissan\"، ويبقى في القائمة عنصران.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q021",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['Toyota', 'Nissan', 'Suzuki']",
+    "['Kawazaki', 'Yamaha']",
+    "['Yamaha']",
+    "['Suzuki', 'Kawazaki', 'Yamaha']"
+   ],
+   "correct": 1,
+   "explanation": "del car[:3] يحذف العناصر من البداية حتى الموقع 3 (غير مشمول)، أي العناصر الثلاثة الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q022",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[9, 6, 3, 2]",
+    "[2, 3, 6, 9]",
+    "[6, 3, 2, 9]",
+    "[9, 2, 3, 6]"
+   ],
+   "correct": 0,
+   "explanation": "sort(reverse=True) ترتب عناصر القائمة تنازلياً، وتعدّل القائمة نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q023",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2, 1, 2]",
+    "[2, 4]",
+    "[1, 2, 2]",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "ضرب القائمة في عدد يكرر عناصرها بالترتيب عدداً من المرات، ولا يضرب القيم نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q024",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['red']",
+    "['red', 'blue']",
+    "['blue']",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "العبارة list2 = list1 لا تنسخ القائمة، بل تجعل الاسمين يشيران إلى القائمة نفسها، فأي تعديل عبر list2 يظهر في list1. تنبيه: يعرضها الكتاب طريقةً للنسخ، والنسخ الحقيقي يكون بـ copy() أو list() أو [:].",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q025",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2]",
+    "[1, 2, 3]",
+    "[3]",
+    "خطأ: AttributeError"
+   ],
+   "correct": 0,
+   "explanation": "copy() تنشئ قائمة جديدة مستقلة، فالإضافة إلى list2 لا تؤثر في list1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q026",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['yousuf', 'yasir']",
+    "['ali', 'mussa', 'yasir']",
+    "[]",
+    "['ali', 'mussa']"
+   ],
+   "correct": 3,
+   "explanation": "هذه طريقة إنشاء قائمة في سطر واحد (List comprehension)، وتختار الأسماء التي لا تحتوي على الحرف y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q027",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "أيٌّ مما يلي ينشئ مصفوفة (tuple) تحتوي على عنصر واحد؟",
+   "options": [
+    "t = (\"habib\") بلا فاصلة",
+    "t = [\"habib\"]",
+    "t = (\"habib\",)",
+    "t = {\"habib\"}"
+   ],
+   "correct": 2,
+   "explanation": "لإنشاء مصفوفة بعنصر واحد يجب وضع فاصلة بعد العنصر، وإلا تعدّها بايثون مجرد نص بين قوسين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q028",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "count() تحسب عدد مرات تكرار العنصر، والقيمة \"ali\" تتكرر مرتين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q029",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "('dula', 'hasoon', 'ali')",
+    "dula",
+    "['dula', 'hasoon', 'ali']",
+    "خطأ: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "النجمة (*) تجمع كل القيم المتبقية في قائمة: b يأخذ الأول وd يأخذ الأخير وc يأخذ ما بينهما.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q030",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "(2, 4)",
+    "((1, 2), (1, 2))",
+    "خطأ: TypeError",
+    "(1, 2, 1, 2)"
+   ],
+   "correct": 3,
+   "explanation": "المعامل * يكرر عناصر المصفوفة عدد المرات المحدد، تماماً كما في القوائم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q031",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما الذي يميز المصفوفة (tuple) عن القائمة (list)؟",
+   "options": [
+    "المصفوفة غير مرتبة ويتغير ترتيب عناصرها في كل مرة، بينما القائمة مرتبة",
+    "المصفوفة غير قابلة للتغيير بعد إنشائها، بينما القائمة قابلة للتعديل",
+    "المصفوفة لا تقبل القيم المكررة",
+    "المصفوفة تحتوي نوعاً واحداً فقط من البيانات، بينما تقبل القائمة أنواعاً مختلفة"
+   ],
+   "correct": 1,
+   "explanation": "كلتاهما مرتبة وتقبل التكرار وأنواعاً مختلفة من البيانات، والفرق الأساسي أن عناصر المصفوفة ثابتة لا تُعدَّل بعد الإنشاء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q032",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "(('a', 'b'), (1, 2))",
+    "['a', 'b', 1, 2]",
+    "خطأ: TypeError",
+    "('a', 'b', 1, 2)"
+   ],
+   "correct": 3,
+   "explanation": "المعامل + يدمج مصفوفتين في مصفوفة جديدة تحتوي عناصرهما بالترتيب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q033",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'ali': '124', 'manno': 'habani'}",
+    "{'ali': '123', 'manno': 'habani'}",
+    "{'ali': '123', 'manno': 'habani', 'ali': '124'}",
+    "خطأ: KeyError"
+   ],
+   "correct": 0,
+   "explanation": "مفاتيح القاموس فريدة، فإذا تكرر المفتاح احتُفظ بآخر قيمة له وتُجاهلت الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q034",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "25 25",
+    "age 25",
+    "25 age",
+    "خطأ: KeyError"
+   ],
+   "correct": 0,
+   "explanation": "get(\"age\") والأقواس [\"age\"] كلاهما يعيد القيمة المرتبطة بالمفتاح age.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q035",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali {'manno': 'habani'}",
+    "('ali', '123') {'manno': 'habani'}",
+    "123 {'ali': '123', 'manno': 'habani'}",
+    "123 {'manno': 'habani'}"
+   ],
+   "correct": 3,
+   "explanation": "pop(\"ali\") تحذف المفتاح وقيمته معاً من القاموس، وتعيد القيمة المحذوفة \"123\".",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q036",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية في إصدارات بايثون الحديثة (3.7 فأحدث)؟",
+   "options": [
+    "('a', 1)",
+    "('c', 3)",
+    "عنصر عشوائي في كل مرة",
+    "خطأ: KeyError"
+   ],
+   "correct": 1,
+   "explanation": "popitem() تحذف آخر زوج أُضيف إلى القاموس وتعيده. تنبيه: يقول الكتاب إنها تحذف عنصراً \"عشوائياً\"، والصحيح منذ بايثون 3.7 أنها تحذف آخر عنصر مُدرج، لأن القواميس تحفظ ترتيب الإدراج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q037",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "name ali. age 25.",
+    "ali name. 25 age.",
+    "name age.",
+    "ali 25."
+   ],
+   "correct": 0,
+   "explanation": "items() تعيد أزواج (المفتاح، القيمة)، فيأخذ x المفتاح وy القيمة في كل دورة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q038",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'name': 'ali', 'country': 'africa'}",
+    "{'name': 'ali', 'age': 25}",
+    "{'country': 'africa'}",
+    "None"
+   ],
+   "correct": 1,
+   "explanation": "del dic2[\"country\"] يحذف المفتاح country مع قيمته، ويبقى الباقي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q039",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "خطأ: KeyError"
+   ],
+   "correct": 1,
+   "explanation": "الإسناد إلى مفتاح موجود يعدّل قيمته فقط، والإسناد إلى مفتاح جديد يضيف زوجاً. هنا عُدّلت age وأُضيفت city، فأصبح عدد العناصر 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P03-Q040",
+   "source": "trainer",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "أي وصف للقاموس (dictionary) هو الصحيح؟",
+   "options": [
+    "غير قابل للتغيير بعد إنشائه، فلا يمكن إضافة أزواج جديدة إليه أو حذفها منه",
+    "يسمح بتكرار المفاتيح بقيم مختلفة",
+    "قابل للتغيير، ويخزن البيانات أزواجاً (مفتاح: قيمة) بمفاتيح فريدة",
+    "يُوصَل إلى قيمه بأرقام المواقع 0 و1 و2 فقط مثل القائمة، وليس بالمفاتيح"
+   ],
+   "correct": 2,
+   "explanation": "القاموس قابل للتغيير (إضافة وحذف وتعديل)، ومفاتيحه فريدة ويُوصَل إلى القيم عبر المفاتيح. تنبيه: جدول الفصل الأول في الكتاب يصف القاموس بأنه \"غير قابل للتغيير\"، وهذا يناقض شرحه في الفصل الثالث، والصحيح أنه قابل للتغيير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q001",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما الكلمة المفتاحية المستخدمة لتعريف دالة في بايثون؟",
+   "options": [
+    "function",
+    "def",
+    "func",
+    "define"
+   ],
+   "correct": 1,
+   "explanation": "تُعرَّف الدالة بالكلمة def، وهي اختصار define، متبوعة باسم الدالة ثم قوسين ثم نقطتين (:).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q002",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما أهمية الإزاحة (Indentation) في جسم الدالة؟",
+   "options": [
+    "مجرد تنسيق جمالي يسهّل القراءة، ولا يؤثر إطلاقاً في طريقة تنفيذ البرنامج",
+    "تجعل الدالة أسرع في التنفيذ",
+    "تُستخدم فقط مع الحلقات التكرارية، أما الدوال فتُحدَّد بالأقواس المعقوفة",
+    "تحدد بداية جسم الدالة ونهايته، وتركها يسبب خطأ"
+   ],
+   "correct": 3,
+   "explanation": "في بايثون تحدد الإزاحة (عادة 4 مسافات) التعليمات التي تنتمي إلى جسم الدالة، ولا توجد أقواس معقوفة كما في لغات أخرى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q003",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "8\n888",
+    "24",
+    "8\n24",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "الدالة تطبع n ثم n * 3. ومع العدد 8 يكون الناتج 8 ثم 24.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q004",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali\nalialiali",
+    "ali\n3",
+    "ali\nali*3",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالة نفسها تعمل مع أي نوع بيانات: ضرب النص في 3 يكرره ثلاث مرات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q005",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "Kamara,",
+    "Kamara,None",
+    "Kamara"
+   ],
+   "correct": 0,
+   "explanation": "الدالة تتوقع وسيطين، فإذا مُرِّر وسيط واحد ظهر الخطأ TypeError: missing 1 required positional argument.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q006",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my name is ali",
+    "my name is yaseen",
+    "my name is omar",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "النجمة (*) قبل اسم الوسيط تجعله يستقبل عدداً غير محدد من القيم في مصفوفة (tuple)، وname[2] هو العنصر الثالث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q007",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ford",
+    "Japan",
+    "america",
+    "خطأ: KeyError"
+   ],
+   "correct": 2,
+   "explanation": "النجمتان (**) تجعلان الوسيط يستقبل أزواج key=value في قاموس، فيُوصَل إلى القيمة بالمفتاح \"ford\".",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q008",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "i am from",
+    "i am from sudan",
+    "i am from None",
+    "خطأ: TypeError"
+   ],
+   "correct": 1,
+   "explanation": "القيمة الافتراضية country=\"sudan\" تُستخدم عندما تُستدعى الدالة دون تمرير قيمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q009",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my name is yasseen",
+    "my name is omar",
+    "خطأ: TypeError",
+    "my name is ali"
+   ],
+   "correct": 3,
+   "explanation": "عند التمرير بصيغة key=value لا يهم ترتيب الوسائط، فكل قيمة تذهب إلى الوسيط الذي يحمل اسمها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q010",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "في تعريف الدالة def mao(name, country): ماذا يُسمى name وcountry عند أغلب المبرمجين؟",
+   "options": [
+    "متغيرات (معاملات) الدالة، أما القيم المرسلة عند الاستدعاء فتُسمى قيم الدالة",
+    "كلمات محجوزة",
+    "دوال مدمجة (Built-in functions) معرَّفة مسبقاً داخل لغة بايثون",
+    "قيم افتراضية تُستخدم فقط إذا لم يمرر المستخدم أي قيم عند استدعاء الدالة"
+   ],
+   "correct": 0,
+   "explanation": "يوضح الكتاب أن المدرجة داخل الأقواس عند التعريف يسميها أغلب المبرمجين متغيرات الدالة (Parameters)، والبيانات المرسلة عند الاستدعاء قيم الدالة (Arguments).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q011",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12",
+    "4x+1",
+    "None",
+    "13"
+   ],
+   "correct": 3,
+   "explanation": "return تعيد القيمة 4 * 3 = 12 إلى مكان الاستدعاء، فيمكن استخدامها في عملية أخرى، فيُضاف إليها 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q012",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'a': 1, 'b': 1}",
+    "{'a': 2, 'b': 1}",
+    "{'a': 2, 'a': 1, 'b': 1}",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "الدالة تبني قاموساً: إذا كان الحرف مفتاحاً موجوداً زادت قيمته، وإلا أُضيف بقيمة 1، ثم تعيد القاموس بـ return.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q013",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما القيمة المخزنة في المتغير r بعد تنفيذ الشفرة التالية؟",
+   "options": [
+    "hi",
+    "0",
+    "خطأ: TypeError",
+    "None"
+   ],
+   "correct": 3,
+   "explanation": "الدالة التي تستخدم print ولا تحتوي return تعيد None تلقائياً. لذلك تُطبع hi أولاً، ثم تحتوي r القيمة None.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q014",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "16",
+    "30",
+    "15",
+    "خطأ: UnboundLocalError"
+   ],
+   "correct": 1,
+   "explanation": "global var تسمح بتعديل المتغير العام داخل الدالة، وvar += var تعني 15 + 15 = 30. تنبيه: يذكر الكتاب في هذا المثال أن الناتج 16 ثم 17، والصحيح 30 ثم 60.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q015",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "20\n20",
+    "15\n15",
+    "20\n15",
+    "15\n20"
+   ],
+   "correct": 2,
+   "explanation": "p داخل الدالة متغير محلي مستقل عن p العام، فتعديله داخل الدالة لا يغيّر p خارجها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q016",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما المتغير المحلي (local)؟",
+   "options": [
+    "متغير يُعرَّف خارج كل الدوال، ويمكن قراءته وتعديله من أي مكان في البرنامج حتى نهايته",
+    "متغير لا يمكن تغيير قيمته",
+    "متغير يُعرَّف داخل الدالة بالكلمة global ليُستخدم داخلها فقط",
+    "متغير يُعرَّف داخل جسم الدالة، ويُستخدم داخلها فقط وينتهي بعد تنفيذها"
+   ],
+   "correct": 3,
+   "explanation": "المتغير المحلي يُعرَّف داخل الدالة ولا يُرى خارجها. أما المتغير العام فيُعرَّف خارج الدوال ويمكن قراءته في أي مكان.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q017",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my number is 5",
+    "my number is",
+    "خطأ: NameError",
+    "my number is var"
+   ],
+   "correct": 0,
+   "explanation": "يمكن قراءة المتغير العام داخل الدالة دون كلمة global. أما تعديله فيحتاج إلى global.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q018",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "10",
+    "24",
+    "4",
+    "خطأ: RecursionError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة تستدعي نفسها (استدعاء ذاتي Recursion): fac(4) = 4 × 3 × 2 × 1 = 24، وشرط التوقف n == 0 أو n == 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q019",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما أهمية الشرط if n == 0 or n == 1: return 1 في دالة المضروب الذاتية؟",
+   "options": [
+    "يجعل الدالة أسرع فقط، ويمكن الاستغناء عنه دون أن يتغير الناتج النهائي للدالة",
+    "يحوّل الناتج النهائي إلى عدد صحيح بدلاً من عدد عشري",
+    "لا أهمية له ويمكن حذفه",
+    "هو شرط التوقف الذي يمنع الاستدعاء الذاتي من الاستمرار بلا نهاية"
+   ],
+   "correct": 3,
+   "explanation": "كل دالة ذاتية الاستدعاء تحتاج إلى حالة أساسية (شرط توقف)، وإلا استمرت الاستدعاءات حتى يظهر الخطأ RecursionError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q020",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "85.0",
+    "78.5",
+    "15.7",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة الداخلية c_area معرَّفة داخل cul_area (دوال متداخلة)، وتحسب مساحة الدائرة 3.14 × 5 × 5 = 78.5. تنبيه: يكتب الكتاب في هذا المثال الثابت 3.4 بدلاً من 3.14 فيظهر عنده الناتج 85.0، وهو خطأ مطبعي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q021",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما الدوال المتداخلة (Nested functions)؟",
+   "options": [
+    "دوال تستدعي نفسها من داخلها",
+    "دوال مدمجة في بايثون",
+    "دوال لا تستقبل أي وسائط ولا تعيد قيمة",
+    "دوال تُعرَّف داخل دالة أخرى"
+   ],
+   "correct": 3,
+   "explanation": "الدالة المتداخلة تُعرَّف داخل جسم دالة أخرى وتُستخدم لبناء دوال أكثر تعقيداً. أما الدالة التي تستدعي نفسها فهي الاستدعاء الذاتي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q022",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "-5",
+    "-4.9",
+    "-4",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "ceil() تقرّب إلى أصغر عدد صحيح أكبر من العدد أو يساويه، و-4 أكبر من -4.9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q023",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "-3",
+    "-3.8",
+    "3",
+    "-4"
+   ],
+   "correct": 3,
+   "explanation": "floor() تقرّب إلى أكبر عدد صحيح أصغر من العدد أو يساويه، و-4 أصغر من -3.8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q024",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6 6 6",
+    "5 5 6",
+    "6 5 5",
+    "6 5 6"
+   ],
+   "correct": 3,
+   "explanation": "round() تقرّب إلى أقرب عدد صحيح فتعطي 6، وfloor() تقرّب للأسفل فتعطي 5، وceil() تقرّب للأعلى فتعطي 6.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q025",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "لماذا تُستخدم math.radians() قبل math.sin() في أمثلة الكتاب؟",
+   "options": [
+    "لأن math.sin() لا تقبل الأعداد الصحيحة، فيجب تحويل الزاوية إلى عدد عشري أولاً",
+    "لتقريب الناتج إلى أقرب عدد صحيح",
+    "لأن دوال المثلثات في math تتعامل مع الزوايا بالراديان وليس بالدرجات",
+    "لتحويل الناتج النهائي من الراديان إلى الدرجات بعد حساب جيب الزاوية بالدرجات"
+   ],
+   "correct": 2,
+   "explanation": "math.sin() وmath.cos() تتوقعان الزاوية بالراديان، لذلك تُحوَّل 30 درجة أولاً بـ math.radians(30).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P04-Q026",
+   "source": "trainer",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "25 12 10",
+    "10 12 10",
+    "25 -12 10",
+    "25 12 1234"
+   ],
+   "correct": 0,
+   "explanation": "pow(5, 2) ترفع 5 للقوة 2، وabs(-12) القيمة المطلقة، وsum() تجمع عناصر القائمة. وكلها دوال مدمجة لا تحتاج import.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q001",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما العلاقة بين الصنف (class) والكائن (object)؟",
+   "options": [
+    "الكائن هو القالب الذي يحدد الخصائص، والصنف نسخة منه تحمل قيماً محددة",
+    "الكائن يُنشأ أولاً، ثم يُشتق منه الصنف ليحمل خصائصه",
+    "لا علاقة بينهما، فكل منهما يُعرَّف ويُستخدم مستقلاً عن الآخر في البرنامج",
+    "الصنف قالب يحدد الخصائص والسلوك، والكائن نسخة منه تحمل تلك الخصائص"
+   ],
+   "correct": 3,
+   "explanation": "الأصناف قوالب، والكائنات نسخ منها. فالحيوان صنف، والأسد والثعلب كائنات منه، واللون والحجم خصائص لها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q002",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "name age",
+    "student",
+    "خطأ: AttributeError",
+    "Ali 20"
+   ],
+   "correct": 3,
+   "explanation": "متغيرات الصنف name وage يمكن الوصول إليها من أي كائن منه بالنقطة: stu.name وstu.age.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q003",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12\n35",
+    "7 + 5\n7 * 5",
+    "12",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالتان sum وmultiple داخل الصنف، وتُستدعيان من الكائن x فتطبعان 12 ثم 35.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q004",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما المقصود بـ self في دوال الصنف؟",
+   "options": [
+    "كلمة محجوزة إلزامية في بايثون، ولا يجوز استخدام أي اسم آخر مكانها في دوال الصنف إطلاقاً",
+    "اسم الصنف الأب في الوراثة",
+    "مرجع إلى الكائن الحالي، يُستخدم للوصول إلى متغيراته ودواله، ويُكتب معاملاً أول في دوال الصنف",
+    "متغير عام يُشارَك بين كل الأصناف والكائنات في البرنامج، ويُعرَّف خارج الصنف"
+   ],
+   "correct": 2,
+   "explanation": "self يشير إلى الكائن الحالي، ويجب أن يكون المعامل الأول في دوال الصنف. وليس من الضروري تسميته self، فيوضح الكتاب أنه يمكن استخدام أسماء مثل rush_obj.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q005",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Hi rush_obj",
+    "Hi taha",
+    "خطأ: NameError",
+    "Hi self"
+   ],
+   "correct": 1,
+   "explanation": "المعامل الأول في دوال الصنف يمثل الكائن الحالي مهما كان اسمه، فـ me هنا تؤدي دور self.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q006",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "متى تُنفَّذ الدالة __init__() في الصنف؟",
+   "options": [
+    "عند طباعة الكائن بـ print() لتحديد شكل النص المعروض",
+    "عند حذف الكائن بـ del",
+    "فقط عند استدعائها صراحة باسمها بعد إنشاء الكائن",
+    "تلقائياً عند إنشاء كل كائن جديد من الصنف"
+   ],
+   "correct": 3,
+   "explanation": "__init__() دالة خاصة تُستدعى تلقائياً عند إنشاء الكائن، وتُستخدم لتعيين القيم الأولية لخصائصه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q007",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali 22",
+    "<__main__.rush_Class1 object>",
+    "خطأ: TypeError",
+    "ali(22)"
+   ],
+   "correct": 3,
+   "explanation": "__str__() تتحكم فيما يظهر عند طباعة الكائن بـ print()، وهنا تعيد الاسم ثم العمر بين قوسين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q008",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "36",
+    "خطأ: AttributeError",
+    "None",
+    "38"
+   ],
+   "correct": 3,
+   "explanation": "يمكن تعديل خصائص الكائن مباشرة بالإسناد obj.age = 38.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q009",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "36",
+    "None",
+    "0",
+    "خطأ: AttributeError"
+   ],
+   "correct": 3,
+   "explanation": "del obj.age تحذف الخاصية age من الكائن، فمحاولة طباعتها بعد الحذف تُظهر الخطأ AttributeError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q010",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "لماذا تُكتب pass داخل صنف فارغ مثل class rush: pass؟",
+   "options": [
+    "لتجاوز الصنف وعدم تحميله في الذاكرة عند تشغيل البرنامج حتى يُستدعى",
+    "لجعل الصنف يرث تلقائياً كل خصائص الصنف الأب الذي عُرِّف قبله",
+    "لأن جسم الصنف لا يمكن أن يكون فارغاً، وpass تمنع حدوث خطأ",
+    "لحذف الصنف بعد إنشائه"
+   ],
+   "correct": 2,
+   "explanation": "لا يجوز أن يكون تعريف الصنف فارغاً، فتُدرج pass التي لا تفعل شيئاً لتجنب الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q011",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "خطأ: AttributeError",
+    "10 20",
+    "20 10",
+    "None 20"
+   ],
+   "correct": 1,
+   "explanation": "B ترث من A، فالكائن b يملك متغير الأب x = 10 إضافة إلى متغيره y = 20. هذه وراثة فردية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q012",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما نوع الوراثة في الشفرة class C(A, B):؟",
+   "options": [
+    "وراثة فردية",
+    "وراثة متعددة المستويات",
+    "وراثة هرمية",
+    "وراثة متعددة"
+   ],
+   "correct": 3,
+   "explanation": "الوراثة المتعددة: صنف ابن واحد يرث من أكثر من صنف أب، كما يرث C هنا من A وB معاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q013",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "صنف أب واحد يرث منه عدة أصناف أبناء، مثل B(A) وC(A). ما نوع هذه الوراثة؟",
+   "options": [
+    "وراثة هرمية",
+    "وراثة متعددة",
+    "وراثة متعددة المستويات",
+    "وراثة فردية"
+   ],
+   "correct": 0,
+   "explanation": "الوراثة الهرمية: أب واحد يورّث مجموعة من الأبناء. أما المتعددة المستويات فسلسلة: ابن من أب من جد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q014",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True False",
+    "False True",
+    "True True",
+    "False False"
+   ],
+   "correct": 0,
+   "explanation": "C ترث من B التي ترث من A، فـ C صنف فرعي من A بشكل غير مباشر (True). أما A فليست صنفاً فرعياً من B (False).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q015",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True True",
+    "True False",
+    "False False",
+    "False True"
+   ],
+   "correct": 1,
+   "explanation": "obj كائن من C التي ترث من B، فهو ينتمي إلى B (True). وA صنف لا علاقة له بـ C، فالنتيجة False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q016",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "أي وضع لفتح الملف ينشئ ملفاً جديداً ويُظهر خطأ إذا كان الملف موجوداً مسبقاً؟",
+   "options": [
+    "\"w\"",
+    "\"a\"",
+    "\"x\"",
+    "\"r\""
+   ],
+   "correct": 2,
+   "explanation": "الوضع \"x\" للإنشاء فقط، ويُظهر خطأ إذا كان الملف موجوداً. أما \"w\" فيكتب فوق المحتوى، و\"a\" يضيف إلى نهايته، و\"r\" للقراءة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q017",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما الفرق بين الوضع \"w\" والوضع \"a\" عند الكتابة في ملف موجود؟",
+   "options": [
+    "\"a\" يستبدل المحتوى، و\"w\" يضيف إلى النهاية",
+    "\"w\" يستبدل كل محتوى الملف، و\"a\" يضيف النص إلى نهايته دون حذف المحتوى",
+    "كلاهما يضيف النص الجديد إلى نهاية الملف دون حذف أي جزء من المحتوى القديم",
+    "\"w\" يفتح الملف للقراءة فقط، و\"a\" يفتحه للكتابة فقط، ولا يمكن الكتابة بالوضع \"w\""
+   ],
+   "correct": 1,
+   "explanation": "في مثال الكتاب أضاف الوضع \"a\" جملة إلى نهاية الملف، بينما استبدل الوضع \"w\" كل المحتوى بالنص الجديد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q018",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ماذا تعيد التعليمة file1.read(12)؟",
+   "options": [
+    "السطر رقم 12 من الملف",
+    "أول 12 سطراً",
+    "أول 12 حرفاً من الملف",
+    "أول 12 كلمة من محتوى الملف"
+   ],
+   "correct": 2,
+   "explanation": "read() تعيد محتوى الملف كاملاً، وإذا مُرِّر لها رقم أعادت ذلك العدد من الأحرف فقط. أما readline() فتعيد سطراً واحداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q019",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما ميزة فتح الملف باستخدام with open(...) as f:؟",
+   "options": [
+    "يُفتح الملف للكتابة والقراءة معاً دون الحاجة إلى تحديد الوضع",
+    "يُغلَق الملف تلقائياً بعد انتهاء الكتلة",
+    "يُنشأ الملف دائماً من جديد ويُحذف محتواه السابق",
+    "لا تحتاج إلى تحديد اسم الملف"
+   ],
+   "correct": 1,
+   "explanation": "يصف الكتاب with بأنها أفضل طريقة لأنها تغلق الملف تلقائياً بعد الانتهاء من معالجته، حتى لو حدث خطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P05-Q020",
+   "source": "trainer",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما الشفرة المستخدمة لحذف ملف في بايثون؟",
+   "options": [
+    "import os ثم os.delete_file(\"file.txt\")",
+    "import os ثم del os.file(\"file.txt\")",
+    "import os ثم os.remove(\"file.txt\")",
+    "open(\"file.txt\", \"d\")"
+   ],
+   "correct": 2,
+   "explanation": "يُحذف الملف بالدالة remove() من وحدة نظام التشغيل os، ويُتحقق من وجوده أولاً بـ os.path.exists(). أما المجلد الفارغ فيُحذف بـ os.rmdir().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q001",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "x",
+    "NameError",
+    "Variable x is not defined",
+    "لا يُطبع شيء"
+   ],
+   "correct": 2,
+   "explanation": "x غير معرَّف، فيحدث الخطأ NameError داخل try، وتلتقطه كتلة except NameError وتنفذ تعليماتها بدلاً من توقف البرنامج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q002",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ok",
+    "there is a mistake",
+    "ok\nno mistake",
+    "ok\nthere is a mistake"
+   ],
+   "correct": 2,
+   "explanation": "كتلة else تُنفَّذ فقط إذا لم يحدث أي خطأ في كتلة try.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q003",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "done",
+    "error",
+    "خطأ: NameError",
+    "error\ndone"
+   ],
+   "correct": 3,
+   "explanation": "يحدث خطأ فتُنفَّذ except، ثم تُنفَّذ finally في كل الأحوال سواء حدث خطأ أم لا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q004",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما وظيفة الكلمة raise؟",
+   "options": [
+    "إصدار استثناء (خطأ) عمداً عند تحقق شرط معين",
+    "تجاهل الخطأ الذي حدث في try ومتابعة التنفيذ دون إظهار أي رسالة للمستخدم",
+    "إنهاء كتلة try والانتقال مباشرة إلى كتلة finally دون تنفيذ except",
+    "إعادة قيمة من الدالة"
+   ],
+   "correct": 0,
+   "explanation": "raise تُصدر استثناء بنوع محدد ورسالة، مثل raise TypeError(\"Only integers are permitted\")، فيتوقف البرنامج إن لم يُعالَج الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q005",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "have a good Friday",
+    "False",
+    "لا يحدث شيء"
+   ],
+   "correct": 0,
+   "explanation": "y نص وليس عدداً صحيحاً، فالشرط not type(y) is int صحيح، فتُنفَّذ raise TypeError ويتوقف البرنامج برسالة الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q006",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "لرسم شكل خماسي منتظم بـ turtle داخل حلقة تتكرر 5 مرات، بكم درجة ينبغي الدوران في كل مرة؟",
+   "options": [
+    "60",
+    "72",
+    "90",
+    "108"
+   ],
+   "correct": 1,
+   "explanation": "زاوية الدوران لأي مضلع منتظم = 360 ÷ عدد الأضلاع، وللخماسي 360 ÷ 5 = 72. وفي الكتاب: المربع 90، والمثلث 120، والسداسي 60.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q007",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "ماذا تفعل التعليمة x.fd(100) في turtle؟",
+   "options": [
+    "تدير السلحفاة 100 درجة إلى اليسار دون أن ترسم أي خط",
+    "ترسم دائرة كاملة نصف قطرها 100 حول موقع السلحفاة",
+    "تحرك السلحفاة إلى الأمام مسافة 100 وترسم خطاً",
+    "ترجع السلحفاة إلى الخلف 100"
+   ],
+   "correct": 2,
+   "explanation": "fd اختصار forward للتقدم إلى الأمام، وlt اختصار left للدوران يساراً بزاوية، وbk أو backward للرجوع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q008",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "ما الشكل الذي ترسمه الشفرة التالية؟",
+   "options": [
+    "مثلث",
+    "خماسي",
+    "مربع",
+    "مستطيل طوله ضعف عرضه"
+   ],
+   "correct": 2,
+   "explanation": "تتكرر الحلقة 4 مرات: تقدّم 100 ثم دوران 90 درجة، فينتج مربع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q009",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما الترتيب الصحيح لخطوات التعامل مع قاعدة بيانات SQLite3 في بايثون؟",
+   "options": [
+    "import sqlite3 ثم connect() ثم cursor() ثم execute() ثم commit() ثم close()",
+    "connect() ثم import sqlite3 ثم commit() ثم cursor() ثم close()",
+    "import sqlite3 ثم cursor() ثم connect() ثم execute() ثم close() ثم commit()",
+    "import sqlite3 ثم connect() ثم execute() ثم cursor() ثم close() ثم commit()"
+   ],
+   "correct": 0,
+   "explanation": "نستورد المكتبة، ثم نتصل بقاعدة البيانات، ثم ننشئ المؤشر (Cursor) لتنفيذ أوامر SQL، ثم نحفظ التغييرات بـ commit()، ثم نغلق الاتصال بـ close().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q010",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما وظيفة conn.commit()؟",
+   "options": [
+    "تأكيد العمليات وحفظ التعديلات في قاعدة البيانات",
+    "إغلاق الاتصال بقاعدة البيانات بعد الانتهاء من كل العمليات عليها",
+    "إنشاء جدول جديد",
+    "استرجاع كل السجلات من الجدول وعرضها في قائمة من المصفوفات"
+   ],
+   "correct": 0,
+   "explanation": "commit() تؤكد عمليات الإضافة والتعديل والحذف وتضمن حفظها، ومن دونها قد تضيع التغييرات عند إغلاق الاتصال.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q011",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما المقصود بعمليات CRUD؟",
+   "options": [
+    "Create وRetrieve وUpdate وDelete",
+    "Create وRun وUpdate وDrop",
+    "Connect وRead وUpdate وDelete",
+    "Create وRead وUnion وDrop"
+   ],
+   "correct": 0,
+   "explanation": "CRUD هي العمليات الأساسية في معالجة البيانات: الإنشاء والاسترجاع والتعديل والحذف.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q012",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[('sudan',), ('chad',)]",
+    "(1, 'sudan')",
+    "[(1, 'sudan'), (2, 'chad')]",
+    "['sudan', 'chad']"
+   ],
+   "correct": 2,
+   "explanation": "fetchall() تعيد كل السجلات في قائمة، وكل سجل مصفوفة (tuple) بحقوله. أما fetchone() فتعيد سجلاً واحداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q013",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "مكتبات بايثون في الذكاء الاصطناعي",
+   "question": "أي مكتبة متخصصة في الرؤية الحاسوبية ومعالجة الصور والفيديو؟",
+   "options": [
+    "Pandas",
+    "OpenCV",
+    "Requests",
+    "Seaborn"
+   ],
+   "correct": 1,
+   "explanation": "OpenCV للرؤية الحاسوبية ومعالجة الصور والفيديو. أما Pandas فلتحليل البيانات وتنظيمها، وRequests للتعامل مع HTTP، وSeaborn للرسوم البيانية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "T-P06-Q014",
+   "source": "trainer",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "مكتبات بايثون في الذكاء الاصطناعي",
+   "question": "إلى أي مكتبة تنتمي الدالة train_test_split() التي تقسم البيانات إلى تدريب واختبار؟",
+   "options": [
+    "Pandas",
+    "TensorFlow",
+    "Matplotlib",
+    "Scikit-learn"
+   ],
+   "correct": 3,
+   "explanation": "train_test_split() من Scikit-learn، وread_csv() من Pandas، وSequential() من TensorFlow لبناء الشبكات العصبية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q001",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "لماذا توصف بايثون بأنها لغة متعددة النماذج (Multi-paradigm)؟",
+   "options": [
+    "لأنها تسمح بالبرمجة الإجرائية والكائنية التوجه (OOP) والوظيفية، أو بمزيج منها",
+    "لأنها تعمل على أنظمة تشغيل متعددة مثل Windows وLinux وMac دون أي تعديل في الشفرة المكتوبة",
+    "لأنها تدعم أنواع بيانات متعددة مثل int وstr وfloat وlist داخل البرنامج نفسه",
+    "لأنها تُترجم إلى لغة الآلة ولغة التجميع معاً"
+   ],
+   "correct": 0,
+   "explanation": "تعدد النماذج يعني تعدد أساليب البرمجة: الإجرائية (Procedural) والكائنية (OOP) والوظيفية (Functional)، ولا تجبرك بايثون على أسلوب واحد. أما العمل على عدة أنظمة فهو المحمولية (Portability).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q002",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي من أمثلة اللغات منخفضة المستوى كما في الكتاب؟",
+   "options": [
+    "لغة ++C ولغة Java وPascal",
+    "لغة الآلة ولغة التجميع",
+    "لغة Python ولغة Ruby",
+    "لغة SQL ولغة HTML ولغة CSS"
+   ],
+   "correct": 1,
+   "explanation": "يذكر الكتاب لغة الآلة (0 و1) ولغة التجميع (Assembly) مثالين للغات منخفضة المستوى، وهي مرتبطة بنوع واحد من الأجهزة. أما ++C وJava فمثالان للغات عالية المستوى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q003",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "ماذا تعني خاصية المحمولية (Portability) في بايثون؟",
+   "options": [
+    "إمكانية حفظ البرنامج على ذاكرة فلاش ونقله بين الأجهزة يدوياً دون الحاجة إلى إنترنت",
+    "إسناد قيمة واحدة لعدة متغيرات في سطر واحد مثل a=b=c=10",
+    "تشغيل البرنامج على منصات مثل Windows وLinux وMac دون تغيير الشفرة",
+    "إمكانية تشغيل البرنامج دون مترجم"
+   ],
+   "correct": 2,
+   "explanation": "المحمولية العالية تعني أن الشفرة نفسها تعمل على عدة منصات (Windows وLinux وMacintosh وUnix) دون تعديل.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q004",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي ذكره الكتاب ضمن مميزات لغة بايثون؟",
+   "options": [
+    "إلزام المبرمج بالإعلان عن نوع كل متغير قبل استخدامه",
+    "قابلية الإسناد المتعدد مثل a=b=c=23",
+    "العمل على نوع واحد فقط من الحواسيب",
+    "الحاجة إلى استدعاء مكتبة رياضية لإجراء الجمع والطرح"
+   ],
+   "correct": 1,
+   "explanation": "من المميزات المذكورة: سهولة التعلم، والوضوح، والمحمولية، ومرونة المتغيرات، والمصدر المفتوح، وإجراء العمليات الحسابية دون استدعاء مكتبات، وقابلية الإسناد المتعدد a=b=c=23.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q005",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "لغات البرمجة ومميزات بايثون",
+   "question": "أيٌّ مما يلي ليس من مجالات تطبيقات بايثون التي ذكرها الكتاب؟",
+   "options": [
+    "برمجة واجهات المستخدم الرسومية (GUI)",
+    "تصميم الدوائر الإلكترونية",
+    "برمجة قواعد البيانات والتعامل معها",
+    "تطوير الألعاب"
+   ],
+   "correct": 1,
+   "explanation": "يعدد الكتاب من مجالات بايثون: الإنترنت، وواجهات المستخدم الرسومية، وقواعد البيانات، والبرمجة الموزعة، والشبكات، والويب، والوسائط المتعددة، وتطوير الألعاب. ولم يذكر تصميم الدوائر الإلكترونية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q006",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الشفرة التي يستخدمها الكتاب لعرض الكلمات المحجوزة في بايثون؟",
+   "options": [
+    "import keyword ثم print(keyword.kwlist)",
+    "import sys ثم print(sys.keywords)",
+    "help(reserved)",
+    "import os ثم print(os.kwlist())"
+   ],
+   "correct": 0,
+   "explanation": "الكلمات المحجوزة (Keywords) لا يجوز استخدامها أسماءً للمتغيرات، وتُعرض بالقائمة kwlist من الوحدة keyword.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q007",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الرمز المستخدم لكتابة تعليق في سطر واحد في بايثون؟",
+   "options": [
+    "//",
+    "/* */",
+    "#",
+    "--"
+   ],
+   "correct": 2,
+   "explanation": "تستخدم بايثون العلامة # للتعليق، وتتجاهل كل ما بعدها في السطر نفسه. أما // في بايثون فهي معامل القسمة الصحيحة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q008",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الكلمات المحجوزة والتعليقات والامتدادات",
+   "question": "ما الامتداد الأساسي لملف شفرة بايثون المصدري؟",
+   "options": [
+    ".pt",
+    ".py",
+    ".pyth",
+    ".exe"
+   ],
+   "correct": 1,
+   "explanation": "ملف بايثون المصدري يُحفظ بالامتداد .py، ويذكر الكتاب أيضاً .pyc و.pyo، وهي ملفات مترجمة تنتجها بايثون.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q009",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "أيٌّ من الأسماء التالية اسم متغير صحيح في بايثون؟",
+   "options": [
+    "student_no",
+    "2student",
+    "student no",
+    "class"
+   ],
+   "correct": 0,
+   "explanation": "اسم المتغير يبدأ بحرف، ولا يحتوي فراغات (يُستبدل الفراغ بالشرطة السفلية _)، ولا يكون كلمة محجوزة مثل class. لذلك الاسم الصحيح هو student_no.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q010",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "10 10",
+    "5 10",
+    "5 5",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "أسماء المتغيرات حساسة لحالة الأحرف، فالمتغير A يختلف عن a، ولكل منهما قيمته.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q011",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "3",
+    "3.5",
+    "خطأ: ValueError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة int() تحذف الجزء العشري ولا تقرّب، فتصبح 3.5 هي 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q012",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4.0",
+    "4",
+    "'4'",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالة float() تحوّل النص \"4\" إلى عدد عشري، فيُطبع 4.0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q013",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "<class 'float'>",
+    "<class 'int'>",
+    "<class 'str'>",
+    "<class 'double'>"
+   ],
+   "correct": 0,
+   "explanation": "نوع المتغير يتحدد بالقيمة المسندة إليه، و4.7 عدد عشري من النوع float. ولا يوجد في بايثون نوع اسمه double.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q014",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "('green', 'black', 'red')",
+    "green",
+    "green black red",
+    "خطأ: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "يسمى هذا تفريغ القيم (Unpacking): كل عنصر من المصفوفة يُسند إلى متغير بالترتيب، فتُطبع القيم الثلاث بينها مسافات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q015",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المتغيرات وأنواع البيانات والتحويل",
+   "question": "كيف تتعامل بايثون مع القيمة عند إسنادها إلى متغير، كما يشرح الكتاب؟",
+   "options": [
+    "تنسخ القيمة داخل اسم المتغير نفسه، فيصبح الاسم هو القيمة",
+    "تحجز مساحة ثابتة في الذاكرة حسب نوع يعلنه المبرمج مسبقاً قبل الإسناد",
+    "تنشئ كائناً في الذاكرة يحمل القيمة، والمتغير مرجع يشير إليه",
+    "تخزن القيمة في ملف مؤقت على القرص"
+   ],
+   "correct": 2,
+   "explanation": "كل قيمة في بايثون كائن (Object)، والمتغير مجرد مرجع (Reference) يشير إلى مكان الكائن في الذاكرة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q016",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3",
+    "3.4",
+    "2",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "المعامل //= يقسم قسمة صحيحة ثم يسند الناتج: 17 // 5 = 3، ويُهمل الكسر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q017",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3",
+    "3.4",
+    "0",
+    "2"
+   ],
+   "correct": 3,
+   "explanation": "المعامل % يعطي باقي القسمة: 17 مقسومة على 5 تساوي 3 والباقي 2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q018",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "correct": 1,
+   "explanation": "المعامل ** للأس، فالعبارة x **= 3 تعني x = x ** 3 = 2 × 2 × 2 = 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q019",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False True",
+    "True True",
+    "True False",
+    "False False"
+   ],
+   "correct": 2,
+   "explanation": "معاملا البحث in وnot in يتحققان من وجود قيمة داخل هيكل بيانات. العنصر 3 موجود في القائمة فالأول True، وهو موجود فعلاً فـ not in تعطي False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q020",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "المعاملات",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True False",
+    "False True",
+    "True True",
+    "False False"
+   ],
+   "correct": 1,
+   "explanation": "مع and يجب أن يتحقق الشرطان معاً، وهنا y > 11 خاطئ فالنتيجة False. ومع or يكفي تحقق شرط واحد، وx < 4 صحيح فالنتيجة True.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q021",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما الدالة المستخدمة لأخذ قيمة من المستخدم عبر لوحة المفاتيح؟",
+   "options": [
+    "input()",
+    "print()",
+    "get()",
+    "read()"
+   ],
+   "correct": 0,
+   "explanation": "الدالة input() تعرض رسالة وتنتظر إدخال المستخدم، وتعيد ما كتبه نصاً (str).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q022",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "Age: 20",
+    "Age: age",
+    "خطأ: TypeError",
+    "Age: \"20\""
+   ],
+   "correct": 2,
+   "explanation": "يحذر الكتاب من أنه لا يمكن دمج نص مع رقم بالعلامة +، فيظهر خطأ TypeError. والحل تحويل الرقم بـ str(age) أو الفصل بفاصلة داخل print.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P01-Q023",
+   "source": "bank",
+   "lecture": 1,
+   "lecture_title": "مقدمة وأساسيات لغة بايثون",
+   "topic": "الإدخال والإخراج",
+   "question": "ما ناتج الشفرة التالية المكتوبة في سطر واحد؟",
+   "options": [
+    "x",
+    "\"kaita\"",
+    "خطأ: SyntaxError",
+    "kaita"
+   ],
+   "correct": 3,
+   "explanation": "يمكن كتابة أكثر من تعليمة في سطر واحد بشرط الفصل بينها بفاصلة منقوطة (;).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q001",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "not well",
+    "x equal to y",
+    "I am doubtful",
+    "لا يُطبع شيء"
+   ],
+   "correct": 1,
+   "explanation": "الشرط الأول x != y خاطئ لأن القيمتين متساويتان (15)، فتنتقل بايثون إلى elif، وشرطها x == y صحيح فتُنفَّذ تعليمتها ويُتجاهل else.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q002",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12",
+    "2.0",
+    "32",
+    "not confirm"
+   ],
+   "correct": 2,
+   "explanation": "الوسيط \"*\" يطابق الفرع الرابع، فيُطبع حاصل الضرب 8 × 4 = 32.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q003",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "3 2",
+    "5 0",
+    "2 3",
+    "1 4"
+   ],
+   "correct": 2,
+   "explanation": "الحلقة تمر على كل حرف: الحرفان الكبيران P وY يزيدان uppercase إلى 2، والأحرف الصغيرة y وo وn تزيد lowercase إلى 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q004",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "متى تُنفَّذ تعليمات else في البنية if ... elif ... else؟",
+   "options": [
+    "عندما يكون شرط if صحيحاً",
+    "دائماً بعد تنفيذ تعليمات if، سواء كان الشرط صحيحاً أم خاطئاً",
+    "عندما يكون شرط elif صحيحاً وشرط if خاطئاً",
+    "عندما تكون شروط if وelif جميعها خاطئة"
+   ],
+   "correct": 3,
+   "explanation": "تُختبر الشروط بالترتيب، ويُنفَّذ أول فرع صحيح فقط. أما else فتُنفَّذ إذا لم يتحقق أي شرط قبلها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q005",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الجمل الشرطية (if, elif, else)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "no",
+    "yes no",
+    "خطأ: SyntaxError",
+    "yes"
+   ],
+   "correct": 3,
+   "explanation": "هذا هو الشكل المختصر للشرط في سطر واحد (التعبير الشرطي): تُعاد القيمة الأولى إذا تحقق الشرط، وإلا تُعاد قيمة else. وهنا 10 < 20 صحيح.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q006",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False",
+    "لا يُطبع شيء",
+    "خطأ: SyntaxError",
+    "Right"
+   ],
+   "correct": 3,
+   "explanation": "الشرط x < y أي 10 < 5 خاطئ، والمعامل not يعكسه فيصبح صحيحاً، فتُنفَّذ الطباعة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q007",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "لا يُطبع شيء",
+    "False",
+    "خطأ: SyntaxError",
+    "Right"
+   ],
+   "correct": 3,
+   "explanation": "مع or يكفي أن يتحقق شرط واحد. الشرط x > y أي 10 > 5 صحيح، فتُنفَّذ الطباعة حتى لو كان الشرطان الآخران خاطئين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q008",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "20"
+   ],
+   "correct": 0,
+   "explanation": "مع and يجب أن تتحقق الشروط كلها. الشرطان x > y وz > x صحيحان، لكن y > z أي 5 > 20 خاطئ، فالنتيجة False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q009",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "المعاملات المنطقية (and, or, not)",
+   "question": "ما الفرق بين المعامل == والمعامل is في بايثون؟",
+   "options": [
+    "لا فرق بينهما، فكلاهما يقارن القيم ويعيد True أو False بالطريقة نفسها تماماً",
+    "is يقارن القيم، و== يقارن مواقع الذاكرة",
+    "== يقارن القيم، وis يتحقق من أن المتغيرين يشيران إلى الكائن نفسه في الذاكرة",
+    "is تُستخدم لمقارنة النصوص فقط، أما == فتُستخدم لمقارنة الأرقام فقط"
+   ],
+   "correct": 2,
+   "explanation": "يصف الكتاب is بأنها ترجع True \"إذا كان المتغيران متساويين\". والأدق أن is تتحقق من التطابق في الهوية (الكائن نفسه)، بينما == تقارن القيم. لذلك يُفضَّل == لمقارنة القيم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q010",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "كم رقماً تطبع الشفرة التالية؟",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "حلقة لا نهائية"
+   ],
+   "correct": 0,
+   "explanation": "تبدأ i من 1 وتُطبع ما دامت أقل من 9، أي الأرقام من 1 إلى 8، وعددها 8 أرقام.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q011",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "5 4 3 2 1",
+    "5 4 3 2 1 0",
+    "4 3 2 1 0",
+    "1 2 3 4 5"
+   ],
+   "correct": 0,
+   "explanation": "الطباعة تأتي قبل الإنقاص، والحلقة تتوقف عندما تصبح n تساوي 0 لأن الشرط n > 0 لم يعد صحيحاً، فلا يُطبع الصفر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q012",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "لماذا تُعد الحلقة التالية حلقة لا نهائية؟",
+   "options": [
+    "لأن الحلقة while لا تقبل شرطاً يقارن متغيراً بالصفر مثل n > 0",
+    "لأن print داخل الحلقة تمنع بايثون من تحديث قيمة المتغير n تلقائياً",
+    "لأن قيمة n لا تتغير داخل الحلقة فيبقى الشرط صحيحاً دائماً",
+    "لأن n تبدأ بقيمة موجبة"
+   ],
+   "correct": 2,
+   "explanation": "شرط الحلقة اللانهائية أنه لم تُحدَّد لها نهاية متوقعة: لا توجد زيادة أو إنقاص لـ n، فيبقى n > 0 صحيحاً إلى الأبد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q013",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 2 3",
+    "0 1 2",
+    "0 1 2 3",
+    "1 2 3 4"
+   ],
+   "correct": 0,
+   "explanation": "الزيادة تأتي أولاً ثم الطباعة، فأول قيمة تُطبع هي 1. وعندما تصبح a تساوي 3 يتوقف الشرط a < 3، لكن 3 تكون قد طُبعت.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q014",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة while",
+   "question": "ما الذي يجعل حلقة while هي المناسبة في لعبة التخمين في الكتاب؟",
+   "options": [
+    "عدد المحاولات غير معروف مسبقاً ويعتمد على مدخلات المستخدم",
+    "أنها أسرع دائماً من for في كل البرامج التي تحتوي على أرقام عشوائية",
+    "أن الحلقة for لا يمكنها استخدام الدالة input() داخل جسمها",
+    "أن الأرقام العشوائية لا تعمل مع for"
+   ],
+   "correct": 0,
+   "explanation": "تُستخدم while عندما لا نعرف عدد مرات التكرار، فالحلقة تستمر ما دام التخمين خاطئاً. أما for فتناسب عدداً معروفاً من التكرارات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q015",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 3 5 7 9",
+    "2 4 6 8",
+    "1 2 3 4 5 6 7 8",
+    "1 3 5 7"
+   ],
+   "correct": 3,
+   "explanation": "range(start, end, step) تبدأ من 1 وتقفز بخطوة 2، ولا تشمل النهاية 9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q016",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6 5 4 3 2 1 0",
+    "5 4 3 2 1 0",
+    "6 5 4 3 2 1",
+    "لا يُطبع شيء"
+   ],
+   "correct": 2,
+   "explanation": "الخطوة السالبة -1 تجعل العد تنازلياً من 6، والنهاية 0 غير مشمولة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q017",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1 2 3 4",
+    "0 1 2 3",
+    "0 1 2 3 4",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "عند تمرير قيمة واحدة إلى range() تبدأ السلسلة من 0 وتنتهي قبل القيمة المحددة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q018",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما القيمة الأخيرة التي تطبعها الشفرة التالية؟",
+   "options": [
+    "24",
+    "120",
+    "720",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "الشفرة تحسب مضروب العدد 5 تدريجياً: 1، 2، 6، 24، 120. وتطبع النتيجة في كل دورة لأن print داخل الحلقة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q019",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "5 10 15 20 25",
+    "15",
+    "3 6 9 12 15 18 21 24",
+    "5 10 20 25"
+   ],
+   "correct": 3,
+   "explanation": "تطبع الشفرة الأعداد القابلة للقسمة على 5 وغير القابلة للقسمة على 3، لذلك يُستبعد 15.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q020",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الحلقة for مع range()",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "***\n**\n*",
+    "***",
+    "*\n**\n***",
+    "*\n**\n***\n****"
+   ],
+   "correct": 2,
+   "explanation": "الحلقة الداخلية تطبع i+1 من النجوم في كل سطر، وprint() الفارغة تنقل إلى سطر جديد، فيتكون مثلث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q021",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "P y t h",
+    "P y t o n",
+    "h",
+    "P y t"
+   ],
+   "correct": 3,
+   "explanation": "عند الوصول إلى الحرف h تُنفَّذ break فتنتهي الحلقة كلها قبل طباعة h.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q022",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "P y t",
+    "P y t h o n",
+    "h",
+    "P y t o n"
+   ],
+   "correct": 3,
+   "explanation": "continue تتخطى بقية الدورة الحالية فقط (لا يُطبع h)، ثم تستمر الحلقة مع الحروف التالية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q023",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما وظيفة العبارة pass في بايثون؟",
+   "options": [
+    "تخرج من الحلقة فوراً وينتقل التنفيذ إلى أول تعليمة بعدها",
+    "عبارة لا تنفذ شيئاً (null operation)، وتُستخدم حيث تتطلب البنية وجود تعليمة",
+    "تتخطى بقية الدورة الحالية وتنتقل مباشرة إلى الدورة التالية من الحلقة نفسها",
+    "تعيد القيمة None وتنهي الدالة التي تحتوي الحلقة"
+   ],
+   "correct": 1,
+   "explanation": "pass لا تفعل شيئاً، وتُستخدم مثلاً في صنف أو دالة أو شرط فارغ لتجنب خطأ. بينما تخرج break من الحلقة، وتتخطى continue الدورة الحالية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q024",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ماذا تفعل العبارة break داخل حلقة تكرارية؟",
+   "options": [
+    "تنهي الحلقة كلها وينتقل التنفيذ إلى ما بعدها",
+    "تعيد التنفيذ إلى بداية الحلقة لتبدأ دورة جديدة من أولها",
+    "تتخطى الدورة الحالية فقط ثم تكمل الحلقة بقية دوراتها",
+    "توقف البرنامج كاملاً"
+   ],
+   "correct": 0,
+   "explanation": "تنبيه: يذكر الكتاب في أحد المواضع أن break تنهي الحلقة \"والعودة إلى بداية الحلقة\"، والصحيح أنها تخرج من الحلقة وينتقل التنفيذ إلى ما بعدها، كما في أمثلة الكتاب نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q025",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "العبارات (break, continue, pass)",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "0 1 2 3",
+    "0 1",
+    "0 1 3",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "عندما تكون i تساوي 2 يُنفَّذ فرع if وفيه pass التي لا تفعل شيئاً، فلا يُطبع 2، وتستمر الحلقة بشكل طبيعي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q026",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "second",
+    "Two",
+    "unknown",
+    "first"
+   ],
+   "correct": 0,
+   "explanation": "القيمة 2 تطابق case 2 فتُعاد \"second\". تنبيه: يكتب الكتاب في تعليق المثال أن الناتج 'Two'، والصحيح 'second'.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q027",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ماذا تعني case _ في عبارة match؟",
+   "options": [
+    "الحالة الافتراضية التي تعالج كل القيم التي لم تطابق الحالات السابقة",
+    "حالة تطابق النص الفارغ فقط، ولا تُنفَّذ إذا وصلت قيمة غير فارغة",
+    "حالة تطابق الشرطة السفلية _ عندما تُمرَّر حرفاً نصياً إلى المتغير المختبَر",
+    "إنهاء عبارة match"
+   ],
+   "correct": 0,
+   "explanation": "الرمز _ يطابق أي قيمة، لذلك تُكتب case _ في النهاية لتعالج كل القيم غير المطابقة، مثل else في الشروط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P02-Q028",
+   "source": "bank",
+   "lecture": 2,
+   "lecture_title": "الشروط المنطقية والحلقات التكرارية",
+   "topic": "الاختيارات المتعددة match",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Khartoum State",
+    "Unknown City",
+    "Red Sea",
+    "Port Sudan"
+   ],
+   "correct": 2,
+   "explanation": "العلامة | داخل case تعني \"أو\"، فالحالة الأولى تطابق Sawakin أو Port Sudan.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q001",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما الطريقة الصحيحة لإنشاء مجموعة (set) فارغة في بايثون؟",
+   "options": [
+    "s = {} (أقواس معقوفة فارغة)",
+    "s = \" \"",
+    "s = []",
+    "s = set()"
+   ],
+   "correct": 3,
+   "explanation": "تنبيه: يذكر الكتاب أن {} و\" \" تنشئان مجموعة فارغة، والصحيح أن {} تنشئ قاموساً فارغاً (dict)، و\" \" تنشئ نصاً (str). الطريقة الوحيدة لإنشاء مجموعة فارغة هي set().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q002",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "2",
+    "خطأ: ValueError",
+    "3"
+   ],
+   "correct": 3,
+   "explanation": "المجموعة لا تقبل التكرار، فتحتفظ بنسخة واحدة من \"doola\" ويصبح عدد العناصر 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q003",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "{'africa', 'doola'}",
+    "{'manno', 'africa'}",
+    "None"
+   ],
+   "correct": 0,
+   "explanation": "عناصر المجموعة غير مرقمة (بلا فهارس)، فلا يمكن الوصول إليها أو تعديلها بموقع، ويظهر الخطأ TypeError: 'set' object does not support item assignment.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q004",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[3]",
+    "[1, 2, 3, 4, 5]",
+    "[1, 2, 4, 5]",
+    "[1, 2]"
+   ],
+   "correct": 1,
+   "explanation": "المعامل | يؤدي عمل union()، فيجمع عناصر المجموعتين دون تكرار. استُخدمت sorted() لعرض الناتج مرتباً في قائمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q005",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2, 3, 4, 5]",
+    "[1, 2, 4, 5]",
+    "[]",
+    "[3]"
+   ],
+   "correct": 3,
+   "explanation": "المعامل & يؤدي عمل intersection()، فيعيد العناصر المشتركة بين المجموعتين فقط.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q006",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[5]",
+    "[1, 2, 3, 4, 5, 6, 7]",
+    "[1, 2, 3, 4, 6, 7]",
+    "[6, 7]"
+   ],
+   "correct": 2,
+   "explanation": "symmetric_difference() أو المعامل ^ يعيد عناصر المجموعتين معاً باستثناء العناصر المشتركة، وهنا العنصر المشترك 5.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q007",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[2, 3]",
+    "[1, 2, 3]",
+    "[1]",
+    "[]"
+   ],
+   "correct": 1,
+   "explanation": "intersection() تعيد مجموعة جديدة ولا تعدّل المجموعة الأصلية، فتبقى a كما هي. تنبيه: يذكر الكتاب أن intersection() \"تعدل المجموعة الأصلية\"، وهذا غير صحيح. الدالة التي تعدّل الأصل هي intersection_update().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q008",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ما الفرق بين remove() وdiscard() في المجموعات؟",
+   "options": [
+    "discard() تحذف كل عناصر المجموعة دفعة واحدة، بينما remove() تحذف عنصراً واحداً فقط",
+    "remove() تحذف آخر عنصر أُضيف إلى المجموعة، بينما discard() تحذف أول عنصر أُضيف إليها",
+    "لا فرق بينهما إطلاقاً",
+    "remove() تُظهر خطأ إذا لم يكن العنصر موجوداً، بينما discard() لا تُظهر خطأ"
+   ],
+   "correct": 3,
+   "explanation": "كلتاهما تحذف عنصراً محدداً، لكن remove() تُظهر الخطأ KeyError إذا كان العنصر غير موجود (كما ذكر الكتاب)، أما discard() فلا تفعل شيئاً في هذه الحالة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q009",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المجموعة set",
+   "question": "ماذا تفعل الدالة pop() عند استدعائها على مجموعة (set)؟",
+   "options": [
+    "تحذف آخر عنصر أُضيف إلى المجموعة دائماً، مثل القائمة",
+    "تحذف أول عنصر أُضيف إلى المجموعة وتعيده دائماً",
+    "تحذف عنصراً غير محدد وتعيده، لأن المجموعة غير مرتبة",
+    "تحذف جميع العناصر"
+   ],
+   "correct": 2,
+   "explanation": "تنبيه: يذكر الكتاب أن pop() تحذف \"العنصر الأخير من المجموعة\"، والصحيح أن المجموعة غير مرتبة وليس فيها أول أو آخر، فتحذف pop() عنصراً غير محدد وتعيده.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q010",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "bofa",
+    "of",
+    "bof",
+    "fan"
+   ],
+   "correct": 2,
+   "explanation": "التقطيع [:3] يبدأ من أول عنصر (الموقع 0) وينتهي قبل الموقع 3، أي الأحرف في المواقع 0 و1 و2.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q011",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "a",
+    "bofanabofan",
+    "bofanabofana",
+    "ofanabofana"
+   ],
+   "correct": 1,
+   "explanation": "الفهرس -1 يشير إلى العنصر الأخير، والتقطيع [:-1] يأخذ كل شيء من البداية حتى ما قبل العنصر الأخير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q012",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "'f'",
+    "'' (نص فارغ)",
+    "'fa'",
+    "خطأ: IndexError"
+   ],
+   "correct": 1,
+   "explanation": "عندما تتساوى البداية والنهاية في التقطيع تكون النتيجة خالية من العناصر.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q013",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 3, 5, 7]",
+    "[2, 4, 6, 8]",
+    "[2, 4, 6]",
+    "[1, 3, 5, 7, 9]"
+   ],
+   "correct": 1,
+   "explanation": "التقطيع [start:end:step] يبدأ من الموقع 1 (العنصر 2) ويقفز بخطوة 2، وينتهي قبل الموقع 8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q014",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['c', 'd', 'e']",
+    "['c', 'd', 'e', 'f']",
+    "['d', 'e', 'f']",
+    "['b', 'c', 'd']"
+   ],
+   "correct": 0,
+   "explanation": "الفهرس -4 هو العنصر 'c' (مشمول)، و-1 هو العنصر الأخير 'f' (غير مشمول).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q015",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[9, 4, 7]",
+    "[7, 4, 9]",
+    "[4, 9, 7]",
+    "[9, 7, 4]"
+   ],
+   "correct": 1,
+   "explanation": "الخطوة -1 مع ترك البداية والنهاية فارغتين تعكس ترتيب المواقع، ولا ترتب القيم تنازلياً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q016",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "الفهرسة والتقطيع",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "kofana",
+    "kbfana",
+    "خطأ: TypeError",
+    "kfana"
+   ],
+   "correct": 3,
+   "explanation": "النص لا يُعدَّل مباشرة، لكن يمكن إنشاء نص جديد: title[2:] تعطي \"fana\"، ثم يُضاف \"k\" في بدايتها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q017",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['a', 'b', 1, 2]",
+    "['a', 'b', [1, 2]]",
+    "[1, 2, 'a', 'b']",
+    "['a', 'b']"
+   ],
+   "correct": 0,
+   "explanation": "extend() تضيف عناصر القائمة الثانية واحداً واحداً إلى نهاية الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q018",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['a', 'b', 1, 2]",
+    "[1, 2, 'a', 'b']",
+    "['a', 'b', [1, 2]]",
+    "خطأ: TypeError"
+   ],
+   "correct": 2,
+   "explanation": "append() تضيف عنصراً واحداً فقط إلى نهاية القائمة، فإذا كان العنصر قائمة أُضيفت كاملة عنصراً واحداً متداخلاً، على عكس extend().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q019",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['Ahmed', 'Ayman', 'Tahir', 'Gina']",
+    "['Ahmed', 'Tahir', 'Gina', 'Ayman']",
+    "['Ahmed', 'Tahir', 'Ayman', 'Gina']",
+    "['Ayman', 'Ahmed', 'Tahir', 'Gina']"
+   ],
+   "correct": 2,
+   "explanation": "insert(idx, item) تضع العنصر في الموقع المحدد، والموقع 2 هو الثالث لأن العد يبدأ من 0.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q020",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Toyota ['Nissan', 'Suzuki']",
+    "Nissan ['Toyota', 'Suzuki']",
+    "Suzuki ['Toyota', 'Nissan']",
+    "1 ['Toyota', 'Suzuki']"
+   ],
+   "correct": 1,
+   "explanation": "pop(1) تحذف العنصر في الموقع 1 وتعيده، وهو \"Nissan\"، ويبقى في القائمة عنصران.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q021",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['Toyota', 'Nissan', 'Suzuki']",
+    "['Kawazaki', 'Yamaha']",
+    "['Yamaha']",
+    "['Suzuki', 'Kawazaki', 'Yamaha']"
+   ],
+   "correct": 1,
+   "explanation": "del car[:3] يحذف العناصر من البداية حتى الموقع 3 (غير مشمول)، أي العناصر الثلاثة الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q022",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[9, 6, 3, 2]",
+    "[2, 3, 6, 9]",
+    "[6, 3, 2, 9]",
+    "[9, 2, 3, 6]"
+   ],
+   "correct": 0,
+   "explanation": "sort(reverse=True) ترتب عناصر القائمة تنازلياً، وتعدّل القائمة نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q023",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2, 1, 2]",
+    "[2, 4]",
+    "[1, 2, 2]",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "ضرب القائمة في عدد يكرر عناصرها بالترتيب عدداً من المرات، ولا يضرب القيم نفسها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q024",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['red']",
+    "['red', 'blue']",
+    "['blue']",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "العبارة list2 = list1 لا تنسخ القائمة، بل تجعل الاسمين يشيران إلى القائمة نفسها، فأي تعديل عبر list2 يظهر في list1. تنبيه: يعرضها الكتاب طريقةً للنسخ، والنسخ الحقيقي يكون بـ copy() أو list() أو [:].",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q025",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[1, 2]",
+    "[1, 2, 3]",
+    "[3]",
+    "خطأ: AttributeError"
+   ],
+   "correct": 0,
+   "explanation": "copy() تنشئ قائمة جديدة مستقلة، فالإضافة إلى list2 لا تؤثر في list1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q026",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القائمة list",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "['yousuf', 'yasir']",
+    "['ali', 'mussa', 'yasir']",
+    "[]",
+    "['ali', 'mussa']"
+   ],
+   "correct": 3,
+   "explanation": "هذه طريقة إنشاء قائمة في سطر واحد (List comprehension)، وتختار الأسماء التي لا تحتوي على الحرف y.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q027",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "أيٌّ مما يلي ينشئ مصفوفة (tuple) تحتوي على عنصر واحد؟",
+   "options": [
+    "t = (\"habib\") بلا فاصلة",
+    "t = [\"habib\"]",
+    "t = (\"habib\",)",
+    "t = {\"habib\"}"
+   ],
+   "correct": 2,
+   "explanation": "لإنشاء مصفوفة بعنصر واحد يجب وضع فاصلة بعد العنصر، وإلا تعدّها بايثون مجرد نص بين قوسين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q028",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "count() تحسب عدد مرات تكرار العنصر، والقيمة \"ali\" تتكرر مرتين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q029",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "('dula', 'hasoon', 'ali')",
+    "dula",
+    "['dula', 'hasoon', 'ali']",
+    "خطأ: ValueError"
+   ],
+   "correct": 2,
+   "explanation": "النجمة (*) تجمع كل القيم المتبقية في قائمة: b يأخذ الأول وd يأخذ الأخير وc يأخذ ما بينهما.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q030",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "(2, 4)",
+    "((1, 2), (1, 2))",
+    "خطأ: TypeError",
+    "(1, 2, 1, 2)"
+   ],
+   "correct": 3,
+   "explanation": "المعامل * يكرر عناصر المصفوفة عدد المرات المحدد، تماماً كما في القوائم.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q031",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما الذي يميز المصفوفة (tuple) عن القائمة (list)؟",
+   "options": [
+    "المصفوفة غير مرتبة ويتغير ترتيب عناصرها في كل مرة، بينما القائمة مرتبة",
+    "المصفوفة غير قابلة للتغيير بعد إنشائها، بينما القائمة قابلة للتعديل",
+    "المصفوفة لا تقبل القيم المكررة",
+    "المصفوفة تحتوي نوعاً واحداً فقط من البيانات، بينما تقبل القائمة أنواعاً مختلفة"
+   ],
+   "correct": 1,
+   "explanation": "كلتاهما مرتبة وتقبل التكرار وأنواعاً مختلفة من البيانات، والفرق الأساسي أن عناصر المصفوفة ثابتة لا تُعدَّل بعد الإنشاء.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q032",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "المصفوفة tuple",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "(('a', 'b'), (1, 2))",
+    "['a', 'b', 1, 2]",
+    "خطأ: TypeError",
+    "('a', 'b', 1, 2)"
+   ],
+   "correct": 3,
+   "explanation": "المعامل + يدمج مصفوفتين في مصفوفة جديدة تحتوي عناصرهما بالترتيب.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q033",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'ali': '124', 'manno': 'habani'}",
+    "{'ali': '123', 'manno': 'habani'}",
+    "{'ali': '123', 'manno': 'habani', 'ali': '124'}",
+    "خطأ: KeyError"
+   ],
+   "correct": 0,
+   "explanation": "مفاتيح القاموس فريدة، فإذا تكرر المفتاح احتُفظ بآخر قيمة له وتُجاهلت الأولى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q034",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "25 25",
+    "age 25",
+    "25 age",
+    "خطأ: KeyError"
+   ],
+   "correct": 0,
+   "explanation": "get(\"age\") والأقواس [\"age\"] كلاهما يعيد القيمة المرتبطة بالمفتاح age.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q035",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali {'manno': 'habani'}",
+    "('ali', '123') {'manno': 'habani'}",
+    "123 {'ali': '123', 'manno': 'habani'}",
+    "123 {'manno': 'habani'}"
+   ],
+   "correct": 3,
+   "explanation": "pop(\"ali\") تحذف المفتاح وقيمته معاً من القاموس، وتعيد القيمة المحذوفة \"123\".",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q036",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية في إصدارات بايثون الحديثة (3.7 فأحدث)؟",
+   "options": [
+    "('a', 1)",
+    "('c', 3)",
+    "عنصر عشوائي في كل مرة",
+    "خطأ: KeyError"
+   ],
+   "correct": 1,
+   "explanation": "popitem() تحذف آخر زوج أُضيف إلى القاموس وتعيده. تنبيه: يقول الكتاب إنها تحذف عنصراً \"عشوائياً\"، والصحيح منذ بايثون 3.7 أنها تحذف آخر عنصر مُدرج، لأن القواميس تحفظ ترتيب الإدراج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q037",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "name ali. age 25.",
+    "ali name. 25 age.",
+    "name age.",
+    "ali 25."
+   ],
+   "correct": 0,
+   "explanation": "items() تعيد أزواج (المفتاح، القيمة)، فيأخذ x المفتاح وy القيمة في كل دورة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q038",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'name': 'ali', 'country': 'africa'}",
+    "{'name': 'ali', 'age': 25}",
+    "{'country': 'africa'}",
+    "None"
+   ],
+   "correct": 1,
+   "explanation": "del dic2[\"country\"] يحذف المفتاح country مع قيمته، ويبقى الباقي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q039",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "خطأ: KeyError"
+   ],
+   "correct": 1,
+   "explanation": "الإسناد إلى مفتاح موجود يعدّل قيمته فقط، والإسناد إلى مفتاح جديد يضيف زوجاً. هنا عُدّلت age وأُضيفت city، فأصبح عدد العناصر 3.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P03-Q040",
+   "source": "bank",
+   "lecture": 3,
+   "lecture_title": "هياكل البيانات",
+   "topic": "القاموس dict",
+   "question": "أي وصف للقاموس (dictionary) هو الصحيح؟",
+   "options": [
+    "غير قابل للتغيير بعد إنشائه، فلا يمكن إضافة أزواج جديدة إليه أو حذفها منه",
+    "يسمح بتكرار المفاتيح بقيم مختلفة",
+    "قابل للتغيير، ويخزن البيانات أزواجاً (مفتاح: قيمة) بمفاتيح فريدة",
+    "يُوصَل إلى قيمه بأرقام المواقع 0 و1 و2 فقط مثل القائمة، وليس بالمفاتيح"
+   ],
+   "correct": 2,
+   "explanation": "القاموس قابل للتغيير (إضافة وحذف وتعديل)، ومفاتيحه فريدة ويُوصَل إلى القيم عبر المفاتيح. تنبيه: جدول الفصل الأول في الكتاب يصف القاموس بأنه \"غير قابل للتغيير\"، وهذا يناقض شرحه في الفصل الثالث، والصحيح أنه قابل للتغيير.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q001",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما الكلمة المفتاحية المستخدمة لتعريف دالة في بايثون؟",
+   "options": [
+    "function",
+    "def",
+    "func",
+    "define"
+   ],
+   "correct": 1,
+   "explanation": "تُعرَّف الدالة بالكلمة def، وهي اختصار define، متبوعة باسم الدالة ثم قوسين ثم نقطتين (:).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q002",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما أهمية الإزاحة (Indentation) في جسم الدالة؟",
+   "options": [
+    "مجرد تنسيق جمالي يسهّل القراءة، ولا يؤثر إطلاقاً في طريقة تنفيذ البرنامج",
+    "تجعل الدالة أسرع في التنفيذ",
+    "تُستخدم فقط مع الحلقات التكرارية، أما الدوال فتُحدَّد بالأقواس المعقوفة",
+    "تحدد بداية جسم الدالة ونهايته، وتركها يسبب خطأ"
+   ],
+   "correct": 3,
+   "explanation": "في بايثون تحدد الإزاحة (عادة 4 مسافات) التعليمات التي تنتمي إلى جسم الدالة، ولا توجد أقواس معقوفة كما في لغات أخرى.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q003",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "8\n888",
+    "24",
+    "8\n24",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "الدالة تطبع n ثم n * 3. ومع العدد 8 يكون الناتج 8 ثم 24.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q004",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "تعريف الدالة واستدعاؤها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali\nalialiali",
+    "ali\n3",
+    "ali\nali*3",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالة نفسها تعمل مع أي نوع بيانات: ضرب النص في 3 يكرره ثلاث مرات.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q005",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "Kamara,",
+    "Kamara,None",
+    "Kamara"
+   ],
+   "correct": 0,
+   "explanation": "الدالة تتوقع وسيطين، فإذا مُرِّر وسيط واحد ظهر الخطأ TypeError: missing 1 required positional argument.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q006",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my name is ali",
+    "my name is yaseen",
+    "my name is omar",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "النجمة (*) قبل اسم الوسيط تجعله يستقبل عدداً غير محدد من القيم في مصفوفة (tuple)، وname[2] هو العنصر الثالث.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q007",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ford",
+    "Japan",
+    "america",
+    "خطأ: KeyError"
+   ],
+   "correct": 2,
+   "explanation": "النجمتان (**) تجعلان الوسيط يستقبل أزواج key=value في قاموس، فيُوصَل إلى القيمة بالمفتاح \"ford\".",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q008",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "i am from",
+    "i am from sudan",
+    "i am from None",
+    "خطأ: TypeError"
+   ],
+   "correct": 1,
+   "explanation": "القيمة الافتراضية country=\"sudan\" تُستخدم عندما تُستدعى الدالة دون تمرير قيمة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q009",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my name is yasseen",
+    "my name is omar",
+    "خطأ: TypeError",
+    "my name is ali"
+   ],
+   "correct": 3,
+   "explanation": "عند التمرير بصيغة key=value لا يهم ترتيب الوسائط، فكل قيمة تذهب إلى الوسيط الذي يحمل اسمها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q010",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الوسائط والقيم الافتراضية",
+   "question": "في تعريف الدالة def mao(name, country): ماذا يُسمى name وcountry عند أغلب المبرمجين؟",
+   "options": [
+    "متغيرات (معاملات) الدالة، أما القيم المرسلة عند الاستدعاء فتُسمى قيم الدالة",
+    "كلمات محجوزة",
+    "دوال مدمجة (Built-in functions) معرَّفة مسبقاً داخل لغة بايثون",
+    "قيم افتراضية تُستخدم فقط إذا لم يمرر المستخدم أي قيم عند استدعاء الدالة"
+   ],
+   "correct": 0,
+   "explanation": "يوضح الكتاب أن المدرجة داخل الأقواس عند التعريف يسميها أغلب المبرمجين متغيرات الدالة (Parameters)، والبيانات المرسلة عند الاستدعاء قيم الدالة (Arguments).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q011",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12",
+    "4x+1",
+    "None",
+    "13"
+   ],
+   "correct": 3,
+   "explanation": "return تعيد القيمة 4 * 3 = 12 إلى مكان الاستدعاء، فيمكن استخدامها في عملية أخرى، فيُضاف إليها 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q012",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "{'a': 1, 'b': 1}",
+    "{'a': 2, 'b': 1}",
+    "{'a': 2, 'a': 1, 'b': 1}",
+    "3"
+   ],
+   "correct": 1,
+   "explanation": "الدالة تبني قاموساً: إذا كان الحرف مفتاحاً موجوداً زادت قيمته، وإلا أُضيف بقيمة 1، ثم تعيد القاموس بـ return.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q013",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "التعليمة return",
+   "question": "ما القيمة المخزنة في المتغير r بعد تنفيذ الشفرة التالية؟",
+   "options": [
+    "hi",
+    "0",
+    "خطأ: TypeError",
+    "None"
+   ],
+   "correct": 3,
+   "explanation": "الدالة التي تستخدم print ولا تحتوي return تعيد None تلقائياً. لذلك تُطبع hi أولاً، ثم تحتوي r القيمة None.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q014",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "16",
+    "30",
+    "15",
+    "خطأ: UnboundLocalError"
+   ],
+   "correct": 1,
+   "explanation": "global var تسمح بتعديل المتغير العام داخل الدالة، وvar += var تعني 15 + 15 = 30. تنبيه: يذكر الكتاب في هذا المثال أن الناتج 16 ثم 17، والصحيح 30 ثم 60.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q015",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "20\n20",
+    "15\n15",
+    "20\n15",
+    "15\n20"
+   ],
+   "correct": 2,
+   "explanation": "p داخل الدالة متغير محلي مستقل عن p العام، فتعديله داخل الدالة لا يغيّر p خارجها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q016",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما المتغير المحلي (local)؟",
+   "options": [
+    "متغير يُعرَّف خارج كل الدوال، ويمكن قراءته وتعديله من أي مكان في البرنامج حتى نهايته",
+    "متغير لا يمكن تغيير قيمته",
+    "متغير يُعرَّف داخل الدالة بالكلمة global ليُستخدم داخلها فقط",
+    "متغير يُعرَّف داخل جسم الدالة، ويُستخدم داخلها فقط وينتهي بعد تنفيذها"
+   ],
+   "correct": 3,
+   "explanation": "المتغير المحلي يُعرَّف داخل الدالة ولا يُرى خارجها. أما المتغير العام فيُعرَّف خارج الدوال ويمكن قراءته في أي مكان.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q017",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "المتغير العام والمحلي",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "my number is 5",
+    "my number is",
+    "خطأ: NameError",
+    "my number is var"
+   ],
+   "correct": 0,
+   "explanation": "يمكن قراءة المتغير العام داخل الدالة دون كلمة global. أما تعديله فيحتاج إلى global.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q018",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "10",
+    "24",
+    "4",
+    "خطأ: RecursionError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة تستدعي نفسها (استدعاء ذاتي Recursion): fac(4) = 4 × 3 × 2 × 1 = 24، وشرط التوقف n == 0 أو n == 1.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q019",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما أهمية الشرط if n == 0 or n == 1: return 1 في دالة المضروب الذاتية؟",
+   "options": [
+    "يجعل الدالة أسرع فقط، ويمكن الاستغناء عنه دون أن يتغير الناتج النهائي للدالة",
+    "يحوّل الناتج النهائي إلى عدد صحيح بدلاً من عدد عشري",
+    "لا أهمية له ويمكن حذفه",
+    "هو شرط التوقف الذي يمنع الاستدعاء الذاتي من الاستمرار بلا نهاية"
+   ],
+   "correct": 3,
+   "explanation": "كل دالة ذاتية الاستدعاء تحتاج إلى حالة أساسية (شرط توقف)، وإلا استمرت الاستدعاءات حتى يظهر الخطأ RecursionError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q020",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "85.0",
+    "78.5",
+    "15.7",
+    "خطأ: NameError"
+   ],
+   "correct": 1,
+   "explanation": "الدالة الداخلية c_area معرَّفة داخل cul_area (دوال متداخلة)، وتحسب مساحة الدائرة 3.14 × 5 × 5 = 78.5. تنبيه: يكتب الكتاب في هذا المثال الثابت 3.4 بدلاً من 3.14 فيظهر عنده الناتج 85.0، وهو خطأ مطبعي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q021",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الاستدعاء الذاتي والدوال المتداخلة",
+   "question": "ما الدوال المتداخلة (Nested functions)؟",
+   "options": [
+    "دوال تستدعي نفسها من داخلها",
+    "دوال مدمجة في بايثون",
+    "دوال لا تستقبل أي وسائط ولا تعيد قيمة",
+    "دوال تُعرَّف داخل دالة أخرى"
+   ],
+   "correct": 3,
+   "explanation": "الدالة المتداخلة تُعرَّف داخل جسم دالة أخرى وتُستخدم لبناء دوال أكثر تعقيداً. أما الدالة التي تستدعي نفسها فهي الاستدعاء الذاتي.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q022",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "-5",
+    "-4.9",
+    "-4",
+    "4"
+   ],
+   "correct": 2,
+   "explanation": "ceil() تقرّب إلى أصغر عدد صحيح أكبر من العدد أو يساويه، و-4 أكبر من -4.9.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q023",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "-3",
+    "-3.8",
+    "3",
+    "-4"
+   ],
+   "correct": 3,
+   "explanation": "floor() تقرّب إلى أكبر عدد صحيح أصغر من العدد أو يساويه، و-4 أصغر من -3.8.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q024",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "6 6 6",
+    "5 5 6",
+    "6 5 5",
+    "6 5 6"
+   ],
+   "correct": 3,
+   "explanation": "round() تقرّب إلى أقرب عدد صحيح فتعطي 6، وfloor() تقرّب للأسفل فتعطي 5، وceil() تقرّب للأعلى فتعطي 6.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q025",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "لماذا تُستخدم math.radians() قبل math.sin() في أمثلة الكتاب؟",
+   "options": [
+    "لأن math.sin() لا تقبل الأعداد الصحيحة، فيجب تحويل الزاوية إلى عدد عشري أولاً",
+    "لتقريب الناتج إلى أقرب عدد صحيح",
+    "لأن دوال المثلثات في math تتعامل مع الزوايا بالراديان وليس بالدرجات",
+    "لتحويل الناتج النهائي من الراديان إلى الدرجات بعد حساب جيب الزاوية بالدرجات"
+   ],
+   "correct": 2,
+   "explanation": "math.sin() وmath.cos() تتوقعان الزاوية بالراديان، لذلك تُحوَّل 30 درجة أولاً بـ math.radians(30).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P04-Q026",
+   "source": "bank",
+   "lecture": 4,
+   "lecture_title": "الدوال",
+   "topic": "الدوال الرياضية ومكتبة math",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "25 12 10",
+    "10 12 10",
+    "25 -12 10",
+    "25 12 1234"
+   ],
+   "correct": 0,
+   "explanation": "pow(5, 2) ترفع 5 للقوة 2، وabs(-12) القيمة المطلقة، وsum() تجمع عناصر القائمة. وكلها دوال مدمجة لا تحتاج import.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q001",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما العلاقة بين الصنف (class) والكائن (object)؟",
+   "options": [
+    "الكائن هو القالب الذي يحدد الخصائص، والصنف نسخة منه تحمل قيماً محددة",
+    "الكائن يُنشأ أولاً، ثم يُشتق منه الصنف ليحمل خصائصه",
+    "لا علاقة بينهما، فكل منهما يُعرَّف ويُستخدم مستقلاً عن الآخر في البرنامج",
+    "الصنف قالب يحدد الخصائص والسلوك، والكائن نسخة منه تحمل تلك الخصائص"
+   ],
+   "correct": 3,
+   "explanation": "الأصناف قوالب، والكائنات نسخ منها. فالحيوان صنف، والأسد والثعلب كائنات منه، واللون والحجم خصائص لها.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q002",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "name age",
+    "student",
+    "خطأ: AttributeError",
+    "Ali 20"
+   ],
+   "correct": 3,
+   "explanation": "متغيرات الصنف name وage يمكن الوصول إليها من أي كائن منه بالنقطة: stu.name وstu.age.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q003",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "12\n35",
+    "7 + 5\n7 * 5",
+    "12",
+    "خطأ: TypeError"
+   ],
+   "correct": 0,
+   "explanation": "الدالتان sum وmultiple داخل الصنف، وتُستدعيان من الكائن x فتطبعان 12 ثم 35.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q004",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما المقصود بـ self في دوال الصنف؟",
+   "options": [
+    "كلمة محجوزة إلزامية في بايثون، ولا يجوز استخدام أي اسم آخر مكانها في دوال الصنف إطلاقاً",
+    "اسم الصنف الأب في الوراثة",
+    "مرجع إلى الكائن الحالي، يُستخدم للوصول إلى متغيراته ودواله، ويُكتب معاملاً أول في دوال الصنف",
+    "متغير عام يُشارَك بين كل الأصناف والكائنات في البرنامج، ويُعرَّف خارج الصنف"
+   ],
+   "correct": 2,
+   "explanation": "self يشير إلى الكائن الحالي، ويجب أن يكون المعامل الأول في دوال الصنف. وليس من الضروري تسميته self، فيوضح الكتاب أنه يمكن استخدام أسماء مثل rush_obj.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q005",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الصنف والكائن وself",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "Hi rush_obj",
+    "Hi taha",
+    "خطأ: NameError",
+    "Hi self"
+   ],
+   "correct": 1,
+   "explanation": "المعامل الأول في دوال الصنف يمثل الكائن الحالي مهما كان اسمه، فـ me هنا تؤدي دور self.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q006",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "متى تُنفَّذ الدالة __init__() في الصنف؟",
+   "options": [
+    "عند طباعة الكائن بـ print() لتحديد شكل النص المعروض",
+    "عند حذف الكائن بـ del",
+    "فقط عند استدعائها صراحة باسمها بعد إنشاء الكائن",
+    "تلقائياً عند إنشاء كل كائن جديد من الصنف"
+   ],
+   "correct": 3,
+   "explanation": "__init__() دالة خاصة تُستدعى تلقائياً عند إنشاء الكائن، وتُستخدم لتعيين القيم الأولية لخصائصه.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q007",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ali 22",
+    "<__main__.rush_Class1 object>",
+    "خطأ: TypeError",
+    "ali(22)"
+   ],
+   "correct": 3,
+   "explanation": "__str__() تتحكم فيما يظهر عند طباعة الكائن بـ print()، وهنا تعيد الاسم ثم العمر بين قوسين.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q008",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "36",
+    "خطأ: AttributeError",
+    "None",
+    "38"
+   ],
+   "correct": 3,
+   "explanation": "يمكن تعديل خصائص الكائن مباشرة بالإسناد obj.age = 38.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q009",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "36",
+    "None",
+    "0",
+    "خطأ: AttributeError"
+   ],
+   "correct": 3,
+   "explanation": "del obj.age تحذف الخاصية age من الكائن، فمحاولة طباعتها بعد الحذف تُظهر الخطأ AttributeError.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q010",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الدالتان (__init__, __str__) وخصائص الكائن",
+   "question": "لماذا تُكتب pass داخل صنف فارغ مثل class rush: pass؟",
+   "options": [
+    "لتجاوز الصنف وعدم تحميله في الذاكرة عند تشغيل البرنامج حتى يُستدعى",
+    "لجعل الصنف يرث تلقائياً كل خصائص الصنف الأب الذي عُرِّف قبله",
+    "لأن جسم الصنف لا يمكن أن يكون فارغاً، وpass تمنع حدوث خطأ",
+    "لحذف الصنف بعد إنشائه"
+   ],
+   "correct": 2,
+   "explanation": "لا يجوز أن يكون تعريف الصنف فارغاً، فتُدرج pass التي لا تفعل شيئاً لتجنب الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q011",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "خطأ: AttributeError",
+    "10 20",
+    "20 10",
+    "None 20"
+   ],
+   "correct": 1,
+   "explanation": "B ترث من A، فالكائن b يملك متغير الأب x = 10 إضافة إلى متغيره y = 20. هذه وراثة فردية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q012",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما نوع الوراثة في الشفرة class C(A, B):؟",
+   "options": [
+    "وراثة فردية",
+    "وراثة متعددة المستويات",
+    "وراثة هرمية",
+    "وراثة متعددة"
+   ],
+   "correct": 3,
+   "explanation": "الوراثة المتعددة: صنف ابن واحد يرث من أكثر من صنف أب، كما يرث C هنا من A وB معاً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q013",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "صنف أب واحد يرث منه عدة أصناف أبناء، مثل B(A) وC(A). ما نوع هذه الوراثة؟",
+   "options": [
+    "وراثة هرمية",
+    "وراثة متعددة",
+    "وراثة متعددة المستويات",
+    "وراثة فردية"
+   ],
+   "correct": 0,
+   "explanation": "الوراثة الهرمية: أب واحد يورّث مجموعة من الأبناء. أما المتعددة المستويات فسلسلة: ابن من أب من جد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q014",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True False",
+    "False True",
+    "True True",
+    "False False"
+   ],
+   "correct": 0,
+   "explanation": "C ترث من B التي ترث من A، فـ C صنف فرعي من A بشكل غير مباشر (True). أما A فليست صنفاً فرعياً من B (False).",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q015",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "الوراثة وأنواعها",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "True True",
+    "True False",
+    "False False",
+    "False True"
+   ],
+   "correct": 1,
+   "explanation": "obj كائن من C التي ترث من B، فهو ينتمي إلى B (True). وA صنف لا علاقة له بـ C، فالنتيجة False.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q016",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "أي وضع لفتح الملف ينشئ ملفاً جديداً ويُظهر خطأ إذا كان الملف موجوداً مسبقاً؟",
+   "options": [
+    "\"w\"",
+    "\"a\"",
+    "\"x\"",
+    "\"r\""
+   ],
+   "correct": 2,
+   "explanation": "الوضع \"x\" للإنشاء فقط، ويُظهر خطأ إذا كان الملف موجوداً. أما \"w\" فيكتب فوق المحتوى، و\"a\" يضيف إلى نهايته، و\"r\" للقراءة.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q017",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما الفرق بين الوضع \"w\" والوضع \"a\" عند الكتابة في ملف موجود؟",
+   "options": [
+    "\"a\" يستبدل المحتوى، و\"w\" يضيف إلى النهاية",
+    "\"w\" يستبدل كل محتوى الملف، و\"a\" يضيف النص إلى نهايته دون حذف المحتوى",
+    "كلاهما يضيف النص الجديد إلى نهاية الملف دون حذف أي جزء من المحتوى القديم",
+    "\"w\" يفتح الملف للقراءة فقط، و\"a\" يفتحه للكتابة فقط، ولا يمكن الكتابة بالوضع \"w\""
+   ],
+   "correct": 1,
+   "explanation": "في مثال الكتاب أضاف الوضع \"a\" جملة إلى نهاية الملف، بينما استبدل الوضع \"w\" كل المحتوى بالنص الجديد.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q018",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ماذا تعيد التعليمة file1.read(12)؟",
+   "options": [
+    "السطر رقم 12 من الملف",
+    "أول 12 سطراً",
+    "أول 12 حرفاً من الملف",
+    "أول 12 كلمة من محتوى الملف"
+   ],
+   "correct": 2,
+   "explanation": "read() تعيد محتوى الملف كاملاً، وإذا مُرِّر لها رقم أعادت ذلك العدد من الأحرف فقط. أما readline() فتعيد سطراً واحداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q019",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما ميزة فتح الملف باستخدام with open(...) as f:؟",
+   "options": [
+    "يُفتح الملف للكتابة والقراءة معاً دون الحاجة إلى تحديد الوضع",
+    "يُغلَق الملف تلقائياً بعد انتهاء الكتلة",
+    "يُنشأ الملف دائماً من جديد ويُحذف محتواه السابق",
+    "لا تحتاج إلى تحديد اسم الملف"
+   ],
+   "correct": 1,
+   "explanation": "يصف الكتاب with بأنها أفضل طريقة لأنها تغلق الملف تلقائياً بعد الانتهاء من معالجته، حتى لو حدث خطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P05-Q020",
+   "source": "bank",
+   "lecture": 5,
+   "lecture_title": "الأصناف والوراثة والملفات",
+   "topic": "التعامل مع الملفات",
+   "question": "ما الشفرة المستخدمة لحذف ملف في بايثون؟",
+   "options": [
+    "import os ثم os.delete_file(\"file.txt\")",
+    "import os ثم del os.file(\"file.txt\")",
+    "import os ثم os.remove(\"file.txt\")",
+    "open(\"file.txt\", \"d\")"
+   ],
+   "correct": 2,
+   "explanation": "يُحذف الملف بالدالة remove() من وحدة نظام التشغيل os، ويُتحقق من وجوده أولاً بـ os.path.exists(). أما المجلد الفارغ فيُحذف بـ os.rmdir().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q001",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "x",
+    "NameError",
+    "Variable x is not defined",
+    "لا يُطبع شيء"
+   ],
+   "correct": 2,
+   "explanation": "x غير معرَّف، فيحدث الخطأ NameError داخل try، وتلتقطه كتلة except NameError وتنفذ تعليماتها بدلاً من توقف البرنامج.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q002",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "ok",
+    "there is a mistake",
+    "ok\nno mistake",
+    "ok\nthere is a mistake"
+   ],
+   "correct": 2,
+   "explanation": "كتلة else تُنفَّذ فقط إذا لم يحدث أي خطأ في كتلة try.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q003",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "done",
+    "error",
+    "خطأ: NameError",
+    "error\ndone"
+   ],
+   "correct": 3,
+   "explanation": "يحدث خطأ فتُنفَّذ except، ثم تُنفَّذ finally في كل الأحوال سواء حدث خطأ أم لا.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q004",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما وظيفة الكلمة raise؟",
+   "options": [
+    "إصدار استثناء (خطأ) عمداً عند تحقق شرط معين",
+    "تجاهل الخطأ الذي حدث في try ومتابعة التنفيذ دون إظهار أي رسالة للمستخدم",
+    "إنهاء كتلة try والانتقال مباشرة إلى كتلة finally دون تنفيذ except",
+    "إعادة قيمة من الدالة"
+   ],
+   "correct": 0,
+   "explanation": "raise تُصدر استثناء بنوع محدد ورسالة، مثل raise TypeError(\"Only integers are permitted\")، فيتوقف البرنامج إن لم يُعالَج الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q005",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "معالجة الأخطاء",
+   "question": "ما نتيجة تنفيذ الشفرة التالية؟",
+   "options": [
+    "خطأ: TypeError",
+    "have a good Friday",
+    "False",
+    "لا يحدث شيء"
+   ],
+   "correct": 0,
+   "explanation": "y نص وليس عدداً صحيحاً، فالشرط not type(y) is int صحيح، فتُنفَّذ raise TypeError ويتوقف البرنامج برسالة الخطأ.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q006",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "لرسم شكل خماسي منتظم بـ turtle داخل حلقة تتكرر 5 مرات، بكم درجة ينبغي الدوران في كل مرة؟",
+   "options": [
+    "60",
+    "72",
+    "90",
+    "108"
+   ],
+   "correct": 1,
+   "explanation": "زاوية الدوران لأي مضلع منتظم = 360 ÷ عدد الأضلاع، وللخماسي 360 ÷ 5 = 72. وفي الكتاب: المربع 90، والمثلث 120، والسداسي 60.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q007",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "ماذا تفعل التعليمة x.fd(100) في turtle؟",
+   "options": [
+    "تدير السلحفاة 100 درجة إلى اليسار دون أن ترسم أي خط",
+    "ترسم دائرة كاملة نصف قطرها 100 حول موقع السلحفاة",
+    "تحرك السلحفاة إلى الأمام مسافة 100 وترسم خطاً",
+    "ترجع السلحفاة إلى الخلف 100"
+   ],
+   "correct": 2,
+   "explanation": "fd اختصار forward للتقدم إلى الأمام، وlt اختصار left للدوران يساراً بزاوية، وbk أو backward للرجوع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q008",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "الرسم بـ turtle",
+   "question": "ما الشكل الذي ترسمه الشفرة التالية؟",
+   "options": [
+    "مثلث",
+    "خماسي",
+    "مربع",
+    "مستطيل طوله ضعف عرضه"
+   ],
+   "correct": 2,
+   "explanation": "تتكرر الحلقة 4 مرات: تقدّم 100 ثم دوران 90 درجة، فينتج مربع.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q009",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما الترتيب الصحيح لخطوات التعامل مع قاعدة بيانات SQLite3 في بايثون؟",
+   "options": [
+    "import sqlite3 ثم connect() ثم cursor() ثم execute() ثم commit() ثم close()",
+    "connect() ثم import sqlite3 ثم commit() ثم cursor() ثم close()",
+    "import sqlite3 ثم cursor() ثم connect() ثم execute() ثم close() ثم commit()",
+    "import sqlite3 ثم connect() ثم execute() ثم cursor() ثم close() ثم commit()"
+   ],
+   "correct": 0,
+   "explanation": "نستورد المكتبة، ثم نتصل بقاعدة البيانات، ثم ننشئ المؤشر (Cursor) لتنفيذ أوامر SQL، ثم نحفظ التغييرات بـ commit()، ثم نغلق الاتصال بـ close().",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q010",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما وظيفة conn.commit()؟",
+   "options": [
+    "تأكيد العمليات وحفظ التعديلات في قاعدة البيانات",
+    "إغلاق الاتصال بقاعدة البيانات بعد الانتهاء من كل العمليات عليها",
+    "إنشاء جدول جديد",
+    "استرجاع كل السجلات من الجدول وعرضها في قائمة من المصفوفات"
+   ],
+   "correct": 0,
+   "explanation": "commit() تؤكد عمليات الإضافة والتعديل والحذف وتضمن حفظها، ومن دونها قد تضيع التغييرات عند إغلاق الاتصال.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q011",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما المقصود بعمليات CRUD؟",
+   "options": [
+    "Create وRetrieve وUpdate وDelete",
+    "Create وRun وUpdate وDrop",
+    "Connect وRead وUpdate وDelete",
+    "Create وRead وUnion وDrop"
+   ],
+   "correct": 0,
+   "explanation": "CRUD هي العمليات الأساسية في معالجة البيانات: الإنشاء والاسترجاع والتعديل والحذف.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q012",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "قواعد البيانات SQLite3",
+   "question": "ما ناتج الشفرة التالية؟",
+   "options": [
+    "[('sudan',), ('chad',)]",
+    "(1, 'sudan')",
+    "[(1, 'sudan'), (2, 'chad')]",
+    "['sudan', 'chad']"
+   ],
+   "correct": 2,
+   "explanation": "fetchall() تعيد كل السجلات في قائمة، وكل سجل مصفوفة (tuple) بحقوله. أما fetchone() فتعيد سجلاً واحداً.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q013",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "مكتبات بايثون في الذكاء الاصطناعي",
+   "question": "أي مكتبة متخصصة في الرؤية الحاسوبية ومعالجة الصور والفيديو؟",
+   "options": [
+    "Pandas",
+    "OpenCV",
+    "Requests",
+    "Seaborn"
+   ],
+   "correct": 1,
+   "explanation": "OpenCV للرؤية الحاسوبية ومعالجة الصور والفيديو. أما Pandas فلتحليل البيانات وتنظيمها، وRequests للتعامل مع HTTP، وSeaborn للرسوم البيانية.",
+   "had_math": false,
+   "fits_poll": true
+  },
+  {
+   "id": "B-P06-Q014",
+   "source": "bank",
+   "lecture": 6,
+   "lecture_title": "معالجة الأخطاء والرسم وقواعد البيانات",
+   "topic": "مكتبات بايثون في الذكاء الاصطناعي",
+   "question": "إلى أي مكتبة تنتمي الدالة train_test_split() التي تقسم البيانات إلى تدريب واختبار؟",
+   "options": [
+    "Pandas",
+    "TensorFlow",
+    "Matplotlib",
+    "Scikit-learn"
+   ],
+   "correct": 3,
+   "explanation": "train_test_split() من Scikit-learn، وread_csv() من Pandas، وSequential() من TensorFlow لبناء الشبكات العصبية.",
+   "had_math": false,
+   "fits_poll": true
+  }
+ ]
+}

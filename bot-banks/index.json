@@ -1,0 +1,203 @@
+{
+ "arabic": {
+  "course_ar": "اللغة العربية المتخصصة",
+  "lectures": 8,
+  "questions": 242,
+  "per_lecture": [
+   33,
+   35,
+   35,
+   30,
+   35,
+   31,
+   27,
+   16
+  ]
+ },
+ "data-structures": {
+  "course_ar": "data-structures",
+  "lectures": 10,
+  "questions": 241,
+  "per_lecture": [
+   22,
+   33,
+   19,
+   22,
+   24,
+   35,
+   24,
+   20,
+   27,
+   15
+  ]
+ },
+ "english": {
+  "course_ar": "اللغة الإنجليزية",
+  "lectures": 10,
+  "questions": 250,
+  "per_lecture": [
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25,
+   25
+  ]
+ },
+ "information-systems": {
+  "course_ar": "مبادئ نظام المعلومات (Introduction to IS)",
+  "lectures": 10,
+  "questions": 189,
+  "per_lecture": [
+   27,
+   23,
+   26,
+   21,
+   16,
+   12,
+   19,
+   20,
+   14,
+   11
+  ]
+ },
+ "islamic-thought": {
+  "course_ar": "الفكر الإسلامي والمفاهيم المعاصرة",
+  "lectures": 5,
+  "questions": 245,
+  "per_lecture": [
+   78,
+   46,
+   45,
+   52,
+   24
+  ]
+ },
+ "it-principles": {
+  "course_ar": "مبادئ تقانة المعلومات",
+  "lectures": 11,
+  "questions": 255,
+  "per_lecture": [
+   26,
+   21,
+   25,
+   23,
+   24,
+   24,
+   22,
+   21,
+   22,
+   22,
+   25
+  ]
+ },
+ "linear-algebra": {
+  "course_ar": "الجبر الخطي",
+  "lectures": 8,
+  "questions": 221,
+  "per_lecture": [
+   34,
+   40,
+   34,
+   26,
+   37,
+   30,
+   11,
+   9
+  ]
+ },
+ "logic": {
+  "course_ar": "المنطق الرياضي",
+  "lectures": 8,
+  "questions": 214,
+  "per_lecture": [
+   25,
+   25,
+   33,
+   28,
+   25,
+   28,
+   25,
+   25
+  ]
+ },
+ "management": {
+  "course_ar": "مبادئ الإدارة",
+  "lectures": 7,
+  "questions": 276,
+  "per_lecture": [
+   54,
+   55,
+   23,
+   71,
+   38,
+   14,
+   21
+  ]
+ },
+ "physics": {
+  "course_ar": "الفيزياء",
+  "lectures": 9,
+  "questions": 280,
+  "per_lecture": [
+   33,
+   29,
+   44,
+   34,
+   36,
+   20,
+   28,
+   20,
+   36
+  ]
+ },
+ "programming-methods": {
+  "course_ar": "طرائق البرمجة",
+  "lectures": 11,
+  "questions": 300,
+  "per_lecture": [
+   28,
+   32,
+   30,
+   20,
+   44,
+   26,
+   36,
+   32,
+   16,
+   16,
+   20
+  ]
+ },
+ "python": {
+  "course_ar": "البرمجة بلغة بايثون",
+  "lectures": 6,
+  "questions": 302,
+  "per_lecture": [
+   46,
+   56,
+   80,
+   52,
+   40,
+   28
+  ]
+ },
+ "statistics": {
+  "course_ar": "الإحصاء",
+  "lectures": 7,
+  "questions": 276,
+  "per_lecture": [
+   28,
+   61,
+   31,
+   38,
+   42,
+   37,
+   39
+  ]
+ }
+}
