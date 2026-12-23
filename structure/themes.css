@@ -1,0 +1,15 @@
+:root{--g:#00843d;--gt:#fff;--ac:#00632e;--mu:#3d5547;--bg:#eef5f0;--cd:#eef5f0e8;--fg:#0c2416;--pn:#fff}
+[data-th=silver]{--bg:#e6e9ed;--cd:#e6e9ede8;--fg:#16202a;--mu:#455260}
+[data-th=night]{--g:#3fe08c;--gt:#03170c;--ac:#7df0b3;--mu:#b4d3c1;--bg:#04140c;--cd:#04140ce0;--fg:#eafff3;--pn:#0b2a1b}
+[data-th=ocean]{--g:#5cc8ff;--gt:#04192a;--ac:#93dbff;--mu:#b5cfe0;--bg:#061a2b;--cd:#061a2be0;--fg:#eaf6ff;--pn:#0d2c45}
+[data-th=dusk]{--g:#ffab6b;--gt:#2a1204;--ac:#ffc79a;--mu:#dac6dd;--bg:#21102e;--cd:#21102ee0;--fg:#fff3ea;--pn:#381d4b}
+body{transition:background .6s,color .4s}dialog em{color:var(--ac)}.bt.p{color:var(--gt)}
+.ib{width:46px;padding:0!important;justify-content:center;flex:none}.ib svg{width:22px}
+#look ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}#look li button{display:block;border:2px solid #8886;border-radius:18px;padding:0 0 9px;overflow:hidden;text-align:center;font-weight:700}#look li button[aria-pressed=true]{border-color:var(--g);box-shadow:0 0 0 2px var(--g)}#look li i{display:grid;place-items:center;height:92px;margin-bottom:8px;background:var(--b)}#look li svg{width:50px;padding:0;background:none;border-radius:0;color:var(--c)}
+#in{position:fixed;inset:0;z-index:40;color:#eafff3;pointer-events:none;transition:opacity .7s}#in.off{opacity:0}#in div{position:absolute;inset:auto 18px max(8vh,40px);text-align:center;opacity:0;transform:translateY(18px);transition:opacity .9s,transform 1.1s cubic-bezier(.2,.8,.2,1)}#in.on div{opacity:1;transform:none}#in p{font:700 clamp(17px,1.7vw,23px)/1.6 Almarai,Tahoma;color:#8ff5bd}#in h2{font-size:clamp(31px,4.6vw,64px);line-height:1.35}#skip{pointer-events:auto;position:absolute;inset:max(14px,env(safe-area-inset-top)) auto auto 14px;min-height:44px;padding:0 22px;border-radius:99px;border:1px solid #ffffff66;background:#0006;color:#fff;font-weight:600}
+.top,main,#bar,#demo{transition:opacity .9s}.intro{overflow:hidden}.intro .top,.intro main,.intro #bar,.intro #demo{opacity:0;visibility:hidden}
+.hint{font-weight:600;color:var(--ac)}
+@media(max-width:760px){#in div{bottom:15vh}.top .bt{padding:0 13px;font-size:14.5px}#look ul{grid-template-columns:1fr 1fr;gap:10px}#look li i{height:70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* بديل ثابت للأجهزة التي لا تدعم العرض ثلاثي الأبعاد */
+.flat{position:fixed;inset:18vh auto auto 14vw;height:64vh}@media(max-width:760px){.flat{inset:100px 0 auto;height:36vh;margin:auto}}
